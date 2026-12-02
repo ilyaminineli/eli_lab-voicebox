@@ -81,6 +81,47 @@
       .vb-specs dd {
         margin: 0;
       }
+      .vb-spec-heading {
+        font-family: var(--font-heading);
+        font-size: 1.1rem;
+        margin: 1.5rem 0 0.75rem;
+      }
+      .vb-specs {
+        display: flex;
+        flex-direction: column;
+        gap: 0.55rem;
+        margin: 1rem 0 1.5rem;
+      }
+      .vb-specs > div {
+        display: grid;
+        grid-template-columns: minmax(7.5rem, 0.8fr) minmax(0, 1.2fr);
+        gap: 0.5rem 1rem;
+        align-items: start;
+      }
+      .vb-specs dt {
+        color: #6b6b6b;
+      }
+      .vb-specs dd {
+        margin: 0;
+        overflow-wrap: anywhere;
+      }
+      .vb-subbank-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 0.75rem 0 1rem;
+        text-align: left;
+      }
+      .vb-subbank-table th,
+      .vb-subbank-table td {
+        border-bottom: 1px solid rgba(26, 26, 26, 0.18);
+        padding: 0.55rem 0.7rem;
+        vertical-align: top;
+      }
+      .vb-technical-note {
+        padding-left: 0.8rem;
+        border-left: 2px solid #c7362d;
+        font-size: 0.9rem;
+      }
       .vb-desc {
         margin: 1.5rem 0;
         line-height: 1.8;
@@ -134,6 +175,18 @@
             <p id="vb-overview"></p>
             <h3>Features</h3>
             <ul id="vb-features"></ul>
+            <section id="vb-subbank-section" hidden>
+              <h3>Subbanks and configured pitch ranges</h3>
+              <table class="vb-subbank-table">
+                <thead><tr><th scope="col">Subbank</th><th scope="col">Tone range</th></tr></thead>
+                <tbody id="vb-subbanks"></tbody>
+              </table>
+            </section>
+            <p id="vb-technical-note" class="vb-technical-note" hidden></p>
+            <div data-optional-row hidden>
+              <h3>Recommended resamplers</h3>
+              <p id="vb-recommended-resamplers"></p>
+            </div>
             <h3>Recommended usage</h3>
             <p id="vb-usage"></p>
             <h3>Recording notes</h3>
@@ -142,29 +195,40 @@
             <p id="vb-license"></p>
             <div id="vb-gallery"></div>
             <div class="vb-external-links">
-              <a
-                id="vb-wiki-link"
-                href="#"
-                target="_blank"
-                rel="noopener noreferrer"
-                hidden
-                >Wiki</a
-              >
+              <a id="vb-wiki-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Wiki</a>
+              <a id="vb-release-link" href="#" target="_blank" rel="noopener noreferrer" hidden>GitHub release</a>
+              <a id="vb-bowlroll-link" href="#" target="_blank" rel="noopener noreferrer" hidden>BowlRoll</a>
+              <a id="vb-archive-link" href="#" target="_blank" rel="noopener noreferrer" hidden>JIHANKI archive</a>
+              <a id="vb-related-project-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Related voice project</a>
             </div>
           </div>
         </div>
         <div class="vb-info">
           <h2 id="vb-name">Name</h2>
           <span class="vb-version" id="vb-version">V1</span>
+          <h3 class="vb-spec-heading">Catalogue details</h3>
           <dl class="vb-specs">
-            <dt>Type</dt>
-            <dd id="vb-type"></dd>
-            <dt>Language</dt>
-            <dd id="vb-language"></dd>
-            <dt>Range</dt>
-            <dd id="vb-range"></dd>
-            <dt>Status</dt>
-            <dd id="vb-status"></dd>
+            <div><dt>Type</dt><dd id="vb-type"></dd></div>
+            <div><dt>Language</dt><dd id="vb-language"></dd></div>
+            <div><dt>Pitch map</dt><dd id="vb-range"></dd></div>
+            <div><dt>Status</dt><dd id="vb-status"></dd></div>
+            <div data-optional-row hidden><dt>Engine</dt><dd id="vb-engine"></dd></div>
+            <div data-optional-row hidden><dt>Recording</dt><dd id="vb-recording-method"></dd></div>
+            <div data-optional-row hidden><dt>Encoding</dt><dd id="vb-encoding"></dd></div>
+            <div data-optional-row hidden><dt>Aliases</dt><dd id="vb-aliases"></dd></div>
+            <div data-optional-row hidden><dt>Recording range</dt><dd id="vb-recording-range"></dd></div>
+            <div data-optional-row hidden><dt>Optimum range</dt><dd id="vb-optimum-range"></dd></div>
+            <div data-optional-row hidden><dt>Recommended tempo</dt><dd id="vb-tempo"></dd></div>
+            <div data-optional-row hidden><dt>Sample format</dt><dd id="vb-sample-format"></dd></div>
+            <div data-optional-row hidden><dt>Approx. sample size</dt><dd id="vb-sample-size"></dd></div>
+            <div data-optional-row hidden><dt>Release date</dt><dd id="vb-release-date"></dd></div>
+            <div data-optional-row hidden><dt>Package</dt><dd id="vb-package"></dd></div>
+            <div data-optional-row hidden><dt>Package size</dt><dd id="vb-package-size"></dd></div>
+            <div data-optional-row hidden><dt>Phonemizer</dt><dd id="vb-phonemizer"></dd></div>
+            <div data-optional-row hidden><dt>Text encoding</dt><dd id="vb-text-encoding"></dd></div>
+            <div data-optional-row hidden><dt>Recommended setup</dt><dd id="vb-recommended-setup"></dd></div>
+            <div data-optional-row hidden><dt>Bass setup</dt><dd id="vb-recommended-bass"></dd></div>
+            <div data-optional-row hidden><dt>Archive checksum</dt><dd id="vb-checksum"></dd></div>
           </dl>
           <p class="vb-desc" id="vb-desc"></p>
           <a href="#" class="download-btn" id="vb-download">Repository</a>

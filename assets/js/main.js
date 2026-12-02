@@ -257,7 +257,7 @@ const voicebanks = [
     encoding: "Romaji-encoded",
     aliases: "Kana-aliased",
     pitchConfiguration: "Monopitch (one pitch layer)",
-    recordingRange: "F3–D4 (published Range field)",
+    publishedRange: "F3–D4 (Wiki Range field)",
     optimumRange: "C#3–A4",
     optimumTempo: "80–150 BPM",
     genre: "Any",
@@ -454,6 +454,7 @@ function renderDetail() {
   setOptional("vb-genre", vb.genre);
   setOptional("vb-credits", vb.credits);
   setOptional("vb-recording-range", vb.recordingRange);
+  setOptional("vb-published-range", vb.publishedRange);
   setOptional("vb-optimum-range", vb.optimumRange);
   setOptional("vb-tempo", vb.optimumTempo);
   setOptional("vb-sample-format", vb.sampleFormat);

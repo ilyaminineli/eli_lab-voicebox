@@ -9,7 +9,7 @@ const voicebanks = [
     status: "released",
     statusText: "Legacy / Archived",
     description:
-      "The original イーライ voicebank preserved as a historical release. It remains available for reproducibility and reference.",
+      "The original イーライ release, kept available for older projects and reference.",
     link: "voicebank.html?id=iirai-v1",
     cover: "assets/img/covers/iirai_ver1.png",
     website: "https://ilyaminineli.github.io/Iirai/",
@@ -18,7 +18,7 @@ const voicebanks = [
     wikiLabel: "Original イーライ Wiki",
     wiki: {
       overview:
-        "The original version of Iirai. Akane Iirai is the updated revision and should be used for the current technical specification.",
+        "This is the original Iirai release. Use the Akane Iirai entry for the updated version and its current specifications.",
       features: [
         "Original Japanese CVVC voicebank",
         "Historical version preserved for reproducibility",
@@ -48,7 +48,7 @@ const voicebanks = [
     status: "released",
     statusText: "Released",
     description:
-      "Updated version of the original イーライ with improved phoneme clarity, three pitches, and a clearer, more confident upper range while retaining the warm bass-leaning core.",
+      "Updated version of the original イーライ, with three pitches, clearer phonemes and a more defined upper range.",
     link: "voicebank.html?id=iirai-v2",
     cover: "assets/img/covers/iirai_v2.png",
     website: "https://ilyaminineli.github.io/Iirai/",
@@ -57,12 +57,12 @@ const voicebanks = [
     wikiLabel: "Iirai Wiki / Original Reference",
     wiki: {
       overview:
-        "茜音イーライ is the updated version of the original イーライ. The current manual describes improved phoneme clarity, a warm bass-leaning core, and a clear upper range suited to expressive phrasing.",
+        "茜音イーライ is the updated version of the original イーライ. Its manual describes clearer phonemes, a warm low register and a more defined upper range.",
       features: [
         "Three pitches: A3 / F3 / C3",
         "Improved phoneme clarity compared with the first iteration",
         "Warm bass-leaning core with clearer upper range",
-        "Consonant clarity, high end and bass",
+        "Consonants, upper register and bass",
       ],
       usage:
         "Designed for expressive Japanese singing, including fast rambling lines, chant-like passages and subtle glitched ad-libs. Recommended: TIPS, Moresampler, WORLDLINE-R and wavtool4vcv.",
@@ -126,7 +126,7 @@ const voicebanks = [
     status: "released",
     statusText: "Released",
     description:
-      "A warm, intimate Japanese CVVC voicebank with a slightly uncanny edge, created from preserved fragments, reconstructed phonemes, and extensive post-production.",
+      "A Japanese CVVC voicebank with a warm, close tone and a slightly uncanny edge. It was assembled from preserved fragments and reconstructed phonemes, then processed extensively.",
     link: "voicebank.html?id=eugene",
     cover: "assets/img/covers/eugene.png",
     website: "https://ilyaminineli.github.io/eugene-utau/",
@@ -134,7 +134,7 @@ const voicebanks = [
     wikiLabel: "友人 Wiki",
     wiki: {
       overview:
-        "友人 (Eugene) is a Japanese CVVC UTAU voicebank for UTAU and OpenUtau. Its voice has a warm, intimate tone with a slightly uncanny edge and a lived-in quality shaped by preservation and reconstruction.",
+        "友人 (Eugene) is a Japanese CVVC voicebank for UTAU and OpenUtau. It has a warm, close tone with a slightly uncanny edge; the voicebank was assembled through preservation and reconstruction.",
       features: [
         "Three pitches: C3 / G3 / C4",
         "Romaji-encoded, CVVC aliased",
@@ -159,7 +159,7 @@ const voicebanks = [
     status: "upcoming",
     statusText: "05 Nov 2026",
     description:
-      "The second-generation 友人 voicebank, built around a substantially expanded recording set and a new technical foundation while keeping the identity of the original voice.",
+      "The second-generation 友人 voicebank, with an expanded recording set and a revised technical foundation.",
     link: "voicebank.html?id=eugene-re",
     cover: "assets/img/covers/eugene RE.png",
     website: "https://ilyaminineli.github.io/eugene-utau/",
@@ -175,7 +175,7 @@ const voicebanks = [
         "Additional consonant variants and expressive extras",
       ],
       usage:
-        "Designed for expressive Japanese singing and more detailed control over texture, articulation and character.",
+        "Intended for Japanese singing with control over texture and articulation.",
       recordingNotes:
         "Updated reclist optimisation by eikton and private enhanced base-model development by Yar / AI Singers support the new generation.",
       license: "Release terms will be published with the 友人RE release.",
@@ -195,7 +195,7 @@ const voicebanks = [
     status: "upcoming",
     statusText: "Metadata Pending",
     description:
-      "Takismana is part of the eli_lab voicebank collection. Technical and licensing metadata will be added from authoritative documentation.",
+      "Takismana is listed in the eli_lab voicebank catalog. Technical and licensing details have not yet been documented.",
     link: "voicebank.html?id=takismana",
     cover: "assets/img/covers/takismana.png",
     website: null,
@@ -203,15 +203,15 @@ const voicebanks = [
     wikiLabel: "Documentation pending",
     wiki: {
       overview:
-        "This entry is intentionally incomplete until the authoritative Takismana manual and release metadata are added.",
+        "Technical and release information for Takismana is not yet available in the catalog.",
       features: [
         "Metadata pending",
         "Documentation pending",
         "Release information pending",
       ],
-      usage: "Pending authoritative technical documentation.",
+      usage: "Usage information has not been published.",
       recordingNotes:
-        "Do not infer recording format, range or sample rate from the current draft site.",
+        "Recording format, range and sample rate have not been documented here.",
       license: "Pending authoritative terms.",
     },
     gallery: ["assets/img/covers/takismana.png"],
@@ -226,7 +226,7 @@ const voicebanks = [
     status: "upcoming",
     statusText: "Upcoming",
     description:
-      "An upcoming experimental voicebank represented by the SPIDER design. Technical format, language and release details will be announced separately.",
+      "An experimental voicebank in development. Its format, language and release details have not been announced.",
     link: "voicebank.html?id=spider",
     cover: "assets/img/covers/SPIDER.png",
     website: null,
@@ -234,16 +234,14 @@ const voicebanks = [
     wikiLabel: "Documentation pending",
     wiki: {
       overview:
-        "SPIDER is an upcoming experimental voicebank entry in the eli_lab collection. This catalog entry stays intentionally minimal until authoritative technical documentation is available.",
+        "SPIDER is an experimental voicebank in development. Technical details will be added when they are documented.",
       features: [
-        "Upcoming experimental voicebank",
-        "New character / visual identity",
-        "Technical specifications pending",
-        "Release information pending",
+        "Experimental voicebank in development",
+        "Technical specifications not yet published",
       ],
-      usage: "To be documented with the release.",
+      usage: "Usage information has not been published.",
       recordingNotes: "Not published yet.",
-      license: "Release terms pending.",
+      license: "License terms have not been published.",
     },
     gallery: ["assets/img/covers/SPIDER.png"],
   },

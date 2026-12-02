@@ -576,7 +576,7 @@ function renderDetail() {
   }
   const gallery = document.getElementById("vb-gallery");
   if (gallery && vb.gallery?.length) {
-    gallery.innerHTML = `<h3>Gallery</h3><div class="vb-gallery-scroll"><button class="vb-gallery-btn vb-gallery-btn-left" type="button" aria-label="Previous image">‹</button><div class="vb-gallery-track">${vb.gallery.map((src, i) => `<div class="vb-gallery-item"><img src="${escapeHTML(src)}" alt="${escapeHTML(vb.name)} gallery image ${i + 1}" loading="lazy" decoding="async"><p class="vb-gallery-caption">Image ${i + 1}</p></div>`).join("")}</div><button class="vb-gallery-btn vb-gallery-btn-right" type="button" aria-label="Next image">›</button></div>`;
+    gallery.innerHTML = `<h3>Gallery</h3><div class="vb-gallery-scroll"><button class="vb-gallery-btn vb-gallery-btn-left" type="button" aria-label="Previous image">‹</button><div class="vb-gallery-track" tabindex="0" role="region" aria-label="${escapeHTML(vb.name)} image gallery">${vb.gallery.map((src, i) => `<div class="vb-gallery-item"><img src="${escapeHTML(src)}" alt="${escapeHTML(vb.name)} gallery image ${i + 1}" loading="lazy" decoding="async"><p class="vb-gallery-caption">Image ${i + 1}</p></div>`).join("")}</div><button class="vb-gallery-btn vb-gallery-btn-right" type="button" aria-label="Next image">›</button></div>`;
     const track = gallery.querySelector(".vb-gallery-track");
     gallery.querySelector(".vb-gallery-btn-left")?.addEventListener("click", () => track.scrollBy({ left: -260, behavior: "smooth" }));
     gallery.querySelector(".vb-gallery-btn-right")?.addEventListener("click", () => track.scrollBy({ left: 260, behavior: "smooth" }));

@@ -1,8 +1,4 @@
-// SEO metadata for the static voicebox catalogue.
-// Keep this file in sync with the voicebank records in assets/js/main.js.
 const VOICEBOX_BASE = "https://ilyaminineli.github.io/eli_lab-voicebox/";
-const VOICEBOX_SOCIAL_IMAGE = VOICEBOX_BASE + "assets/img/social/voicebox-card.png";
-
 const voicebanks = [
   {
     id: "iirai-v1",
@@ -487,39 +483,99 @@ function applyDetailMetadata(record) {
   if (!schema) { schema = document.createElement("script"); schema.id = "voicebank-jsonld"; schema.type = "application/ld+json"; document.head.appendChild(schema); }
   schema.textContent = JSON.stringify(jsonLdFor(record, canonical, description));
 }
+;
+
+const escapeHTML = (value) => String(value ?? "").replace(/[&<>"']/g, (c) => ({
+  "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+})[c]);
+
+function ensureMeta(attr, key, value) {
+  if (!value) return;
+  let node = document.head.querySelector(`meta[${attr}="${CSS.escape(key)}"]`);
+  if (!node) {
+    node = document.createElement("meta");
+    node.setAttribute(attr, key);
+    document.head.appendChild(node);
+  }
+  node.content = value;
+}
+function ensureCanonical(href) {
+  let node = document.head.querySelector('link[rel="canonical"]');
+  if (!node) {
+    node = document.createElement("link");
+    node.rel = "canonical";
+    document.head.appendChild(node);
+  }
+  node.href = href;
+}
+function applyVoicebankMetadata(vb) {
+  const canonical = new URL(vb.link, VOICEBOX_BASE).href;
+  const title = `${vb.name} — ${vb.version} | eli_lab voicebox`;
+  const description = `${vb.name}: ${vb.description} ${vb.releaseDate ? `Released ${vb.releaseDate}. ` : ""}Individual specifications, recording notes and source links from the eli_lab voicebank catalogue.`.replace(/\\s+/g, " ").trim().slice(0, 300);
+  document.title = title;
+  ensureMeta("name", "description", description);
+  ensureMeta("name", "author", "Ilya Minin (Eli)");
+  ensureMeta("name", "robots", "index,follow");
+  ensureCanonical(canonical);
+  ensureMeta("property", "og:type", "website");
+  ensureMeta("property", "og:site_name", "eli_lab voicebox");
+  ensureMeta("property", "og:title", title);
+  ensureMeta("property", "og:description", description);
+  ensureMeta("property", "og:url", canonical);
+  ensureMeta("property", "og:image", new URL(vb.cover, VOICEBOX_BASE).href);
+  ensureMeta("property", "og:image:alt", `${vb.name} cover artwork`);
+  ensureMeta("property", "og:locale", "en_GB");
+  ensureMeta("name", "twitter:card", "summary_large_image");
+  ensureMeta("name", "twitter:title", title);
+  ensureMeta("name", "twitter:description", description);
+  ensureMeta("name", "twitter:image", new URL(vb.cover, VOICEBOX_BASE).href);
+  ensureMeta("name", "twitter:image:alt", `${vb.name} cover artwork`);
+  let schema = document.getElementById("voicebank-jsonld");
+  if (!schema) {
+    schema = document.createElement("script");
+    schema.id = "voicebank-jsonld";
+    schema.type = "application/ld+json";
+    document.head.appendChild(schema);
+  }
+  schema.textContent = JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "CreativeWork",
+    "@id": canonical + "#voicebank",
+    "name": vb.name,
+    "description": description,
+    "url": canonical,
+    "image": new URL(vb.cover, VOICEBOX_BASE).href,
+    "creator": { "@type": "Person", "name": "Ilya Minin (Eli)" },
+    "inLanguage": vb.language || "Japanese",
+    ...(vb.releaseDate ? { "datePublished": vb.releaseDate } : {}),
+    ...(vb.genre ? { "genre": vb.genre } : {})
+  });
+}
 
 function renderVoicebanks() {
   const grid = document.getElementById("voicebank-grid");
   if (!grid) return;
-  grid.innerHTML = voicebanks
-    .map(
-      (v) =>
-        `<a href="${esc(v.link)}" class="voicebank-card">
-          <img src="${esc(v.cover)}" alt="${esc(v.name)} cover" loading="lazy" decoding="async" style="width:100%;max-width:100%;aspect-ratio:1;object-fit:cover;">
-          <div class="card-header"><h2>${esc(v.name)}</h2><span class="version">${esc(v.version)}</span><span class="status-badge status-${esc(v.status)}">${esc(v.statusText)}</span></div>
-          <div class="card-meta"><span>Type: ${esc(v.type)}</span><span>Language: ${esc(v.language)}</span><span>Pitch map: ${esc(v.range)}</span></div><p class="card-desc">${esc(v.description)}</p>
-        </a>`,
-    )
-    .join("");
+  grid.innerHTML = voicebanks.map((v) => `
+    <a href="${escapeHTML(v.link)}" class="voicebank-card">
+      <img src="${escapeHTML(v.cover)}" alt="${escapeHTML(v.name)} cover" loading="lazy" decoding="async" style="width:100%;max-width:100%;aspect-ratio:1;object-fit:cover;">
+      <div class="card-header"><h2>${escapeHTML(v.name)}</h2><span class="version">${escapeHTML(v.version)}</span><span class="status-badge status-${escapeHTML(v.status)}">${escapeHTML(v.statusText)}</span></div>
+      <div class="card-meta"><span>Type: ${escapeHTML(v.type)}</span><span>Language: ${escapeHTML(v.language)}</span><span>Pitch map: ${escapeHTML(v.range)}</span></div>
+      <p class="card-desc">${escapeHTML(v.description)}</p>
+    </a>`).join("");
 }
 
 function renderDetail() {
-  const vbId = new URLSearchParams(window.location.search).get("id");
-  const vb = voicebanks.find((v) => v.id === vbId);
+  const id = new URLSearchParams(window.location.search).get("id");
+  const vb = voicebanks.find((v) => v.id === id);
   const main = document.querySelector("main");
   if (!vb) {
-    if (main) {
-      main.innerHTML = '<section class="not-found"><h2>Voicebank not found</h2><p>This catalogue entry does not exist. Browse the <a href="voicebanks.html">voicebank catalogue</a> instead.</p></section>';
-    }
+    if (main) main.innerHTML = '<section class="not-found"><h2>Voicebank not found</h2><p>This catalogue entry does not exist. Browse the <a href="voicebanks.html">voicebank catalogue</a>.</p></section>';
     document.title = "Voicebank not found — eli_lab voicebox";
-    setMeta("name", "robots", "noindex,follow");
+    ensureMeta("name", "robots", "noindex,follow");
     return;
   }
-  applyDetailMetadata(vb);
-  const set = (id, value) => {
-    const el = document.getElementById(id);
-    if (el) el.textContent = value || "—";
-  };
+  applyVoicebankMetadata(vb);
+  const set = (id, value) => { const el = document.getElementById(id); if (el) el.textContent = value || "—"; };
   const setOptional = (id, value) => {
     const el = document.getElementById(id);
     if (!el) return;
@@ -528,56 +584,39 @@ function renderDetail() {
     if (row) row.hidden = !value;
   };
 
-  set("vb-name", vb.name);
-  set("vb-version", vb.version);
-  set("vb-type", vb.type);
-  set("vb-language", vb.language);
-  set("vb-range", vb.range);
-  set("vb-status", vb.statusText);
+  set("vb-name", vb.name); set("vb-version", vb.version); set("vb-type", vb.type);
+  set("vb-language", vb.language); set("vb-range", vb.range); set("vb-status", vb.statusText);
   set("vb-desc", vb.description);
-  setOptional("vb-engine", vb.engine);
-  setOptional("vb-recording-method", vb.recordingMethod);
-  setOptional("vb-encoding", vb.encoding);
-  setOptional("vb-aliases", vb.aliases);
-  setOptional("vb-pitch-configuration", vb.pitchConfiguration);
-  setOptional("vb-genre", vb.genre);
-  setOptional("vb-credits", vb.credits);
-  setOptional("vb-recording-range", vb.recordingRange);
-  setOptional("vb-published-range", vb.publishedRange);
-  setOptional("vb-optimum-range", vb.optimumRange);
-  setOptional("vb-tempo", vb.optimumTempo);
-  setOptional("vb-sample-format", vb.sampleFormat);
-  setOptional("vb-sample-size", vb.approximateSampleSize);
-  setOptional("vb-release-date", vb.releaseDate);
-  setOptional("vb-package", vb.packageName);
-  setOptional("vb-package-size", vb.packageSize);
-  setOptional("vb-phonemizer", vb.phonemizer);
-  setOptional("vb-text-encoding", vb.textEncoding);
-  setOptional("vb-recommended-setup", vb.recommendedSetup);
-  setOptional("vb-recommended-bass", vb.recommendedBassSetup);
+  setOptional("vb-engine", vb.engine); setOptional("vb-recording-method", vb.recordingMethod);
+  setOptional("vb-encoding", vb.encoding); setOptional("vb-aliases", vb.aliases);
+  setOptional("vb-pitch-configuration", vb.pitchConfiguration); setOptional("vb-genre", vb.genre);
+  setOptional("vb-credits", vb.credits); setOptional("vb-recording-range", vb.recordingRange);
+  setOptional("vb-published-range", vb.publishedRange); setOptional("vb-optimum-range", vb.optimumRange);
+  setOptional("vb-tempo", vb.optimumTempo); setOptional("vb-sample-format", vb.sampleFormat);
+  setOptional("vb-sample-size", vb.approximateSampleSize); setOptional("vb-release-date", vb.releaseDate);
+  setOptional("vb-package", vb.packageName); setOptional("vb-package-size", vb.packageSize);
+  setOptional("vb-phonemizer", vb.phonemizer); setOptional("vb-text-encoding", vb.textEncoding);
+  setOptional("vb-recommended-setup", vb.recommendedSetup); setOptional("vb-recommended-bass", vb.recommendedBassSetup);
   setOptional("vb-checksum", vb.checksum);
 
-  const coverImg = document.getElementById("vb-cover-img");
-  if (coverImg) { coverImg.src = vb.cover; coverImg.alt = `${vb.name} cover artwork`; coverImg.loading = "eager"; }
-  set("vb-overview", vb.wiki?.overview);
-  set("vb-usage", vb.wiki?.usage);
-  set("vb-recording", vb.wiki?.recordingNotes);
-  set("vb-license", vb.wiki?.license);
+  const cover = document.getElementById("vb-cover-img");
+  if (cover) { cover.src = vb.cover; cover.alt = `${vb.name} cover artwork`; cover.loading = "eager"; }
+  set("vb-overview", vb.wiki?.overview); set("vb-usage", vb.wiki?.usage);
+  set("vb-recording", vb.wiki?.recordingNotes); set("vb-license", vb.wiki?.license);
 
-  const featuresEl = document.getElementById("vb-features");
-  if (featuresEl) featuresEl.innerHTML = (vb.wiki?.features || []).map((f) => `<li>${esc(f)}</li>`).join("");
+  const features = document.getElementById("vb-features");
+  if (features) features.innerHTML = (vb.wiki?.features || []).map((f) => `<li>${escapeHTML(f)}</li>`).join("");
 
-  const subbankSection = document.getElementById("vb-subbank-section");
-  const subbankBody = document.getElementById("vb-subbanks");
-  if (subbankSection && subbankBody) {
+  const section = document.getElementById("vb-subbank-section");
+  const tbody = document.getElementById("vb-subbanks");
+  if (section && tbody) {
     const rows = vb.subbanks || [];
-    subbankSection.hidden = rows.length === 0;
-    subbankBody.innerHTML = rows.map((bank) => {
+    section.hidden = !rows.length;
+    tbody.innerHTML = rows.map((bank) => {
       const label = bank.releaseLabel ? `${bank.suffix} (release summary: ${bank.releaseLabel})` : bank.suffix;
-      return `<tr><th scope="row">${esc(label)}</th><td>${esc(bank.range)}</td></tr>`;
+      return `<tr><th scope="row">${escapeHTML(label)}</th><td>${escapeHTML(bank.range)}</td></tr>`;
     }).join("");
   }
-
   const note = document.getElementById("vb-technical-note");
   if (note) { note.textContent = vb.technicalNote || ""; note.hidden = !vb.technicalNote; }
 
@@ -588,36 +627,33 @@ function renderDetail() {
     const row = recommended.closest("[data-optional-row]");
     if (row) row.hidden = !names;
   }
-
-  const external = [
+  const links = [
     ["vb-wiki-link", vb.wikiUrl, vb.wikiLabel || "Wiki"],
     ["vb-release-link", vb.releaseUrl, "GitHub release"],
     ["vb-project-link", vb.website, "Project site"],
     ["vb-repository-link", vb.repositoryUrl, "Source repository"],
     ["vb-bowlroll-link", vb.bowlrollUrl, "BowlRoll"],
-    ["vb-archive-link", vb.archiveUrl, "JIHANKI archive"],
+    ["vb-archive-link", vb.archiveUrl, "JIHANKI archive"]
   ];
-  external.forEach(([id, href, label]) => {
+  links.forEach(([id, href, label]) => {
     const el = document.getElementById(id);
     if (el) { el.href = href || "#"; el.hidden = !href; el.textContent = label; }
   });
   const related = document.getElementById("vb-related-project-link");
-  if (related) {
-    related.href = vb.relatedLinks?.[0] || "#";
-    related.hidden = !vb.relatedLinks?.length;
-  }
+  if (related) { related.href = vb.relatedLinks?.[0] || "#"; related.hidden = !vb.relatedLinks?.length; }
   const download = document.getElementById("vb-download");
-  if (download) { download.href = vb.website || vb.repositoryUrl || vb.releaseUrl || "#"; download.textContent = vb.website ? "Project website" : vb.repositoryUrl ? "Source repository" : "GitHub release"; }
-
-  const galleryEl = document.getElementById("vb-gallery");
-  if (galleryEl && vb.gallery?.length) {
-    galleryEl.innerHTML = `<h3>Gallery</h3><div class="vb-gallery-scroll"><button class="vb-gallery-btn vb-gallery-btn-left" type="button" aria-label="Previous image">‹</button><div class="vb-gallery-track">${vb.gallery.map((src, i) => `<div class="vb-gallery-item"><img src="${esc(src)}" alt="${esc(vb.name)} gallery image ${i + 1}" loading="lazy" decoding="async"><p class="vb-gallery-caption">Image ${i + 1}</p></div>`).join("")}</div><button class="vb-gallery-btn vb-gallery-btn-right" type="button" aria-label="Next image">›</button></div>`;
-    const track = galleryEl.querySelector(".vb-gallery-track");
-    galleryEl.querySelector(".vb-gallery-btn-left")?.addEventListener("click", () => track.scrollBy({ left: -260, behavior: "smooth" }));
-    galleryEl.querySelector(".vb-gallery-btn-right")?.addEventListener("click", () => track.scrollBy({ left: 260, behavior: "smooth" }));
+  if (download) {
+    download.href = vb.website || vb.repositoryUrl || vb.releaseUrl || "#";
+    download.textContent = vb.website ? "Project website" : vb.repositoryUrl ? "Source repository" : "GitHub release";
+  }
+  const gallery = document.getElementById("vb-gallery");
+  if (gallery && vb.gallery?.length) {
+    gallery.innerHTML = `<h3>Gallery</h3><div class="vb-gallery-scroll"><button class="vb-gallery-btn vb-gallery-btn-left" type="button" aria-label="Previous image">‹</button><div class="vb-gallery-track">${vb.gallery.map((src, i) => `<div class="vb-gallery-item"><img src="${escapeHTML(src)}" alt="${escapeHTML(vb.name)} gallery image ${i + 1}" loading="lazy" decoding="async"><p class="vb-gallery-caption">Image ${i + 1}</p></div>`).join("")}</div><button class="vb-gallery-btn vb-gallery-btn-right" type="button" aria-label="Next image">›</button></div>`;
+    const track = gallery.querySelector(".vb-gallery-track");
+    gallery.querySelector(".vb-gallery-btn-left")?.addEventListener("click", () => track.scrollBy({ left: -260, behavior: "smooth" }));
+    gallery.querySelector(".vb-gallery-btn-right")?.addEventListener("click", () => track.scrollBy({ left: 260, behavior: "smooth" }));
   }
 }
-
 document.addEventListener("DOMContentLoaded", () => {
   renderVoicebanks();
   if (document.getElementById("vb-name")) renderDetail();

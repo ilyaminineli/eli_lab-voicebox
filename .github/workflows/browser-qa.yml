@@ -1,0 +1,47 @@
+name: Browser quality assurance
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  browser-qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install browser test dependencies
+        run: |
+          npm init -y
+          npm install --no-save --no-package-lock playwright @axe-core/playwright
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Check JavaScript syntax
+        run: |
+          node --check assets/js/main.js
+          node --check scripts/generate-sitemap.mjs
+          node --check scripts/validate-site.mjs
+          node --check scripts/browser-qa.mjs
+      - name: Generate and validate sitemap
+        run: |
+          node scripts/generate-sitemap.mjs
+          node scripts/validate-site.mjs
+          git diff --exit-code -- sitemap.xml
+      - name: Run desktop and mobile browser QA
+        run: node scripts/browser-qa.mjs
+      - name: Upload browser QA report and screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: voicebox-browser-qa
+          path: qa-artifacts/
+          if-no-files-found: warn
+          retention-days: 14

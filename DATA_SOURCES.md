@@ -126,14 +126,28 @@ The per-subbank ranges come from the supplied `character.yaml`; the recording ra
 
 The sample rate and bit depth are **not verified** because WAV files and their headers were not supplied for the audit. The ~500 MB installed-size figure is a project estimate, not a measured extracted size. GitHub's release metadata lists the compressed ZIP as 57,145,747 bytes (about 54.5 MiB), with SHA-256 `3d84cd9e13e0dd9fbbe2a530848993eb820ec87a2f62250d0c6efe2f7a057f10`.
 
-## タキスマナ (Takismana) and JIHANKI
+## タキスマナ (Takismana)
 
+Primary voicebank sources:
+
+- [Takismana UTAU Wiki article](https://utau.fandom.com/wiki/Takismana)
+- [Official Takismana project page](https://visingers.github.io/Julia-Baranyuk/Takismana/)
+- [Official source repository](https://github.com/Julia-Baranyuk/Takismana)
+- [Takismana v1.0 release, tag `visinger`](https://github.com/Julia-Baranyuk/Takismana/releases/tag/visinger)
 - [JIHANKI archive](https://ilyaminineli.github.io/jihanki-site/)
 - [JIHANKI voicebank records](https://github.com/ilyaminineli/jihanki-site/blob/main/data/archive.js)
 - [JIHANKI relationship records](https://github.com/ilyaminineli/jihanki-site/blob/main/js/relationships.js)
 - [SPIDER project credits](https://github.com/ilyaminineli/SPIDER/blob/main/docs/VOICEBANK.md)
 
-JIHANKI contains the linked voice records `voice-iirai` (Akane Iirai · Akatsuki), `voice-eugene` (Eugene:RE), `voice-spider` (SPIDER / ガラス蜘蛛) and `voice-takismana` (Takismana). Its relationship records also connect these voices with archived works and shared vocal credits. The archive is useful for provenance and media context, not for technical voicebank specifications. No authoritative Takismana range, reclist, encoding, sample format or release date is established by the supplied links.
+The Wiki article identifies Takismana as a Japanese CVVC voicebank, with a CVVC reclist, Romaji-encoded input and Kana aliases. It lists **F3–D4** in the bank's Range field and **C#3–A4** as the Optimum range, with **80–150 BPM** and Genre **Any**. Its categories identify the bank as Monopitch. The catalogue keeps the published Range and Optimum fields separate and does not invent a multi-pitch subbank map.
+
+The article credits Julia Baranyuk and Ilya Minin (Eli) as creators, Ilya Minin (Eli) as illustrator, Julia Baranyuk as voice provider, and eikton for OTO / technical work. It allows R-18 content; commercial use of the voicebank and character is by contacting the creator; the article says the terms also apply to derivative characters / voices.
+
+GitHub's release metadata identifies the release as **Takismana voicebank v1.0**, published **12 April 2026**, with the `CVVC.zip` asset (92,661,565 bytes) and SHA-256 `4c16277f9d0e40085c5875314010db9f8d1fc6b01e0f913334368c0363806994`. These values come from the release record rather than an independent rebuild of the ZIP.
+
+The available Wiki article and repository landing README do not state a sample rate, bit depth, recommended resampler or phonemizer. The repository landing README points readers to a readme inside the voicebank package; that inner file was not independently inspected in this pass, so those fields remain unfilled rather than inferred.
+
+JIHANKI's `voice-takismana` record remains useful for archival and relationship context. It is no longer used as the basis for the bank's release status or technical metadata.
 
 ## Catalogue entries without published range data
 

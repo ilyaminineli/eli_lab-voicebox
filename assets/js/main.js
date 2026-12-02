@@ -193,7 +193,7 @@ const voicebanks = [
     language: "Japanese",
     range: "Details not yet published",
     status: "upcoming",
-    statusText: "Metadata Pending",
+    statusText: "Details not published",
     description:
       "Takismana is listed in the eli_lab voicebank catalog. Technical and licensing details have not yet been documented.",
     link: "voicebank.html?id=takismana",

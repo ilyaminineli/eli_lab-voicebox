@@ -88,7 +88,7 @@ const voicebanks = [
     status: "upcoming",
     statusText: "Upcoming",
     description:
-      "A new voicebank in the 茜音イーライ line. Recording and technical specifications have not yet been published.",
+      "A new voicebank in the 茜音イーライ line. Recording and technical details are not yet available.",
     link: "voicebank.html?id=iirai-akatsuki",
     cover: "assets/img/covers/Iirai v3.png",
     website: "https://ilyaminineli.github.io/Iirai/",
@@ -99,15 +99,15 @@ const voicebanks = [
       overview:
         "茜音イーライ・暁 is a new voicebank in the 茜音イーライ line. Technical specifications have not yet been published.",
       features: [
-        "Upcoming release",
+        "Release in preparation",
         "Part of the 茜音イーライ voicebank line",
         "New voicebank recording",
-        "Technical specifications not yet published",
+        "Technical specifications are not yet available",
       ],
       usage:
         "Release information and usage notes are not available yet.",
       recordingNotes: "Recording details have not been published.",
-      license: "License terms have not been published.",
+      license: "License terms are not yet available.",
     },
     gallery: [
       "assets/img/covers/Iirai v3.png",
@@ -191,7 +191,7 @@ const voicebanks = [
     version: "V1",
     type: "Voicebank",
     language: "Japanese",
-    range: "Metadata pending",
+    range: "Details not yet published",
     status: "upcoming",
     statusText: "Metadata Pending",
     description:
@@ -200,14 +200,14 @@ const voicebanks = [
     cover: "assets/img/covers/takismana.png",
     website: null,
     wikiUrl: null,
-    wikiLabel: "Documentation pending",
+    wikiLabel: "Documentation not yet available",
     wiki: {
       overview:
         "Technical and release information for Takismana is not yet available in the catalog.",
       features: [
         "Metadata pending",
         "Documentation pending",
-        "Release information not yet published",
+        "Release information is not yet available",
       ],
       usage: "No usage information has been published.",
       recordingNotes:
@@ -240,7 +240,7 @@ const voicebanks = [
         "Technical specifications not yet published",
       ],
       usage: "Usage information has not been published.",
-      recordingNotes: "Not published yet.",
+      recordingNotes: "Recording details are not yet available.",
       license: "License terms have not been published.",
     },
     gallery: ["assets/img/covers/SPIDER.png"],
@@ -265,7 +265,7 @@ const voicebanks = [
       overview:
         "ネラミ (Nerami) is an in-production eli_lab voicebank. This catalog entry will be expanded with confirmed technical and character information as the project develops.",
       features: [
-        "Voicebank in production",
+        "In production",
         "Japanese vocal synthesis",
         "Voicebank in production",
         "Technical specifications not yet published",
@@ -297,7 +297,7 @@ const voicebanks = [
         "新田 弘 (Hiroshi Nitta) is an eli_lab voicebank in production. Technical details will be added when confirmed.",
       features: [
         "Voicebank in production",
-        "Voicebank project in production",
+        "In production",
         "Technical specifications not yet published",
         "Release information not yet published",
       ],

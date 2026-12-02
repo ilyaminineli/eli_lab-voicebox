@@ -276,7 +276,7 @@ const voicebanks = [
       "Takismana v1.0 is a Japanese monopitch CVVC voicebank for UTAU, described as a clear, expressive voice suited to both introspective and confident singing.",
     link: "voicebank.html?id=takismana",
     cover: "assets/img/covers/takismana.png",
-    website: "https://visingers.github.io/Julia-Baranyuk/Takismana/",
+    website: null,
     wikiUrl: "https://utau.fandom.com/wiki/Takismana",
     wikiLabel: "Takismana UTAU Wiki",
     wiki: {

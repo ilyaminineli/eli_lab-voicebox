@@ -39,7 +39,7 @@ const voicebanks = [
         "Use this release for older projects or when referring to the original Iirai. The updated version is listed as Akane Iirai.",
       recordingNotes:
         "For technical details of this version, refer to the original release materials and Wiki. The Akane Iirai manual covers the updated version.",
-      license: "See the original release documentation and repository terms.",
+      license: "Free for non-commercial voicebank use; contact the creator for commercial use. Character merchandise and logos require permission from creator and illustrator.",
     },
     gallery: [
       "assets/img/covers/iirai_ver1.png",
@@ -143,7 +143,7 @@ const voicebanks = [
       usage:
         "Release information and usage notes are not yet available.",
       recordingNotes: "Recording details are not yet available.",
-      license: "No license terms are available.",
+      license: "Free for non-commercial voicebank use; contact the creator for commercial use. Character merchandise and logos require permission from creator and illustrator.",
     },
     relatedLinks: ["https://ilyaminineli.github.io/jihanki-site/"],
     gallery: [
@@ -192,7 +192,7 @@ const voicebanks = [
         "Works well with melancholic songs, slow vocal lines, dark pop, industrial and experimental arrangements. Recommended: TIPS, Moresampler, WORLDLINE-R and wavtool4vcv.",
       recordingNotes:
         "Built from preserved fragments, reconstructed phonemes and extensive post-production. Moresampler expression controls are documented in the Eugene manual/specification.",
-      license: "See the canonical TERMS.md in the Eugene repository.",
+      license: "Free for non-commercial voicebank use; contact the creator for commercial use. Character merchandise and logos require permission from creator and illustrator.",
     },
     gallery: ["assets/img/covers/eugene.png"],
   },
@@ -237,7 +237,7 @@ const voicebanks = [
         "For Japanese singing, with control over texture and articulation.",
       recordingNotes:
         "Updated reclist optimisation by eikton and private enhanced base-model development by Yar / AI Singers support the new generation.",
-      license: "License terms are not yet available.",
+      license: "Free for non-commercial voicebank use; contact the creator for commercial use. Character merchandise and logos require permission from creator and illustrator.",
     },
     relatedLinks: ["https://ilyaminineli.github.io/jihanki-site/"],
     gallery: [
@@ -343,7 +343,7 @@ const voicebanks = [
       ],
       usage: "Usage information is not yet available.",
       recordingNotes: "Recording details are not yet available.",
-      license: "License terms are not yet available.",
+      license: "Free for non-commercial voicebank use; contact the creator for commercial use. Character merchandise and logos require permission from creator and illustrator.",
     },
     relatedLinks: ["https://ilyaminineli.github.io/jihanki-site/"],
     gallery: ["assets/img/covers/SPIDER.png"],
@@ -375,7 +375,7 @@ const voicebanks = [
       ],
       usage: "Usage recommendations are not yet available.",
       recordingNotes: "Recording and technical details are not yet available.",
-      license: "License terms are not yet available.",
+      license: "Free for non-commercial voicebank use; contact the creator for commercial use. Character merchandise and logos require permission from creator and illustrator.",
     },
     gallery: ["assets/img/covers/nerami.png"],
   },
@@ -406,7 +406,7 @@ const voicebanks = [
       ],
       usage: "Usage recommendations are not yet available.",
       recordingNotes: "Recording and technical details are not yet available.",
-      license: "License terms are not yet available.",
+      license: "Free for non-commercial voicebank use; contact the creator for commercial use. Character merchandise and logos require permission from creator and illustrator.",
     },
     gallery: ["assets/img/covers/hiroshi_nitta.png"],
   },

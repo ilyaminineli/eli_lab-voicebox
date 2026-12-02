@@ -96,6 +96,12 @@ try {
       if (snapshot.skipLink?.visibleByDefault) failures.push(`${label}: skip link is visible before keyboard focus`);
 
       if (["/", "/voicebanks.html", "/releases.html", "/voicebank.html?id=iirai-v1"].includes(route)) {
+        // Full-page captures should include artwork that is lazy-loaded below the fold.
+        await page.evaluate(async () => {
+          const images = [...document.images];
+          images.forEach((image) => { image.loading = "eager"; });
+          await Promise.all(images.map((image) => image.decode().catch(() => undefined)));
+        });
         const safeName = route === "/" ? "home" : route === "/voicebanks.html" ? "voicebanks" : route.startsWith("/voicebank.html?") ? "voicebank-detail" : route.slice(1).replace(".html", "");
         await page.screenshot({ path: resolve(artifacts, `${safeName}-${viewport.name}.png`), fullPage: true });
       }

@@ -291,7 +291,7 @@ const voicebanks = [
     cover: "assets/img/covers/hiroshi_nitta.png",
     website: null,
     wikiUrl: null,
-    wikiLabel: "Documentation pending",
+    wikiLabel: "Documentation not yet available",
     wiki: {
       overview:
         "新田 弘 (Hiroshi Nitta) is an eli_lab voicebank in production. Technical details are not yet available.",

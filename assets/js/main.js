@@ -193,7 +193,7 @@ const voicebanks = [
     language: "Japanese",
     range: "Details are not yet available",
     status: "upcoming",
-    statusText: "Details not published",
+    statusText: "Details not yet available",
     description:
       "Takismana is listed in the eli_lab voicebank catalog. Technical details and license terms are not yet available.",
     link: "voicebank.html?id=takismana",
@@ -206,8 +206,8 @@ const voicebanks = [
         "Technical and release information for Takismana is not yet available in the catalog.",
       features: [
         "Details are not yet available",
-        "Documentation not yet available",
-        "Release information not yet available",
+        "Documentation is not yet available",
+        "Release information is not yet available",
       ],
       usage: "Usage information is not yet available.",
       recordingNotes:
@@ -301,7 +301,7 @@ const voicebanks = [
         "Technical specifications are not yet available",
         "Release information is not yet available",
       ],
-      usage: "Usage recommendations have not been published.",
+      usage: "Usage recommendations are not yet available.",
       recordingNotes: "Recording and technical details are not yet available.",
       license: "License terms are not yet available.",
     },

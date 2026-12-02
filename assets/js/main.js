@@ -16,7 +16,7 @@ const voicebanks = [
     packageName: "JPN.v_1.5.zip",
     packageSize: "38,271,335 bytes (ZIP)",
     technicalNote: "The C1–B7 range is the maintained project map; the public release notes do not list its endpoints.",
-    status: "released",
+    status: "archived",
     statusText: "Legacy / Archived",
     description:
       "The original Japanese CVVC release, maintained as a separate download for older projects and reference.",
@@ -303,7 +303,7 @@ const voicebanks = [
     bowlrollUrl: "https://bowlroll.net/file/361798",
     checksum: "SHA-256 3d84cd9e13e0dd9fbbe2a530848993eb820ec87a2f62250d0c6efe2f7a057f10",
     recommendedResamplers: ["Moresampler","TIPS","WORLDLINE-R"],
-    technicalNote: "The three subbank ranges come from character.yaml. The manual's recording range, optimum range and 80–150 BPM tempo are separate whole-bank fields. Sample rate and bit depth are not verified because WAV headers were not supplied.",
+    technicalNote: "The three subbank ranges come from character.yaml. The manual separately prints a whole-bank recording range of F2–D3, optimum range of C#2–A3, tempo of 80–150 BPM and a separate Range field of n/a. Sample rate and bit depth are not verified because WAV headers were not supplied.",
     status: "released",
     statusText: "Released · 2026-10-05",
     description:

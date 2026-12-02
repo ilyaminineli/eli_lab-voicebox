@@ -62,10 +62,10 @@ const voicebanks = [
         "Three pitches: A3 / F3 / C3",
         "Improved phoneme clarity compared with the first iteration",
         "Warm bass-leaning core with clearer upper range",
-        "Consonants, upper register and bass",
+        "Clear consonants, upper register and bass",
       ],
       usage:
-        "Designed for expressive Japanese singing, including fast rambling lines, chant-like passages and subtle glitched ad-libs. Recommended: TIPS, Moresampler, WORLDLINE-R and wavtool4vcv.",
+        "For Japanese vocals, from fast rambling lines and chant-like passages to glitched ad-libs. Recommended: TIPS, Moresampler, WORLDLINE-R and wavtool4vcv.",
       recordingNotes:
         "Romaji-encoded, CVVC aliased. Optimum tempo: 70–120 BPM.",
       license:
@@ -138,11 +138,11 @@ const voicebanks = [
       features: [
         "Three pitches: C3 / G3 / C4",
         "Romaji-encoded, CVVC aliased",
-        "Consonant clarity, high end and bass",
+        "Clear consonants, upper register and bass",
         "Optimum BPM: 70–120",
       ],
       usage:
-        "Especially suited to melancholic songs, slow emotional lines, lyrical arrangements, dark pop, industrial and experimental material. Recommended: TIPS, Moresampler, WORLDLINE-R and wavtool4vcv.",
+        "Works well with melancholic songs, slow vocal lines, dark pop, industrial and experimental arrangements. Recommended: TIPS, Moresampler, WORLDLINE-R and wavtool4vcv.",
       recordingNotes:
         "Built from preserved fragments, reconstructed phonemes and extensive post-production. Moresampler expression controls are documented in the Eugene manual/specification.",
       license: "See the canonical TERMS.md in the Eugene repository.",
@@ -209,10 +209,10 @@ const voicebanks = [
         "Documentation pending",
         "Release information pending",
       ],
-      usage: "Usage information has not been published.",
+      usage: "No usage information has been published.",
       recordingNotes:
         "Recording format, range and sample rate have not been documented here.",
-      license: "Pending authoritative terms.",
+      license: "License terms have not been published.",
     },
     gallery: ["assets/img/covers/takismana.png"],
   },

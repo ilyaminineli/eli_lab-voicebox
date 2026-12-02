@@ -102,11 +102,11 @@ const voicebanks = [
         "Release in preparation",
         "Part of the 茜音イーライ voicebank line",
         "New voicebank recording",
-        "Technical specifications are not yet available",
+        "Technical specifications not yet available",
       ],
       usage:
         "Release information and usage notes are not yet available.",
-      recordingNotes: "Recording details have not been published.",
+      recordingNotes: "Recording details are not yet available.",
       license: "No license terms are available.",
     },
     gallery: [
@@ -178,7 +178,7 @@ const voicebanks = [
         "For Japanese singing, with control over texture and articulation.",
       recordingNotes:
         "Updated reclist optimisation by eikton and private enhanced base-model development by Yar / AI Singers support the new generation.",
-      license: "License terms have not yet been published.",
+      license: "License terms are not yet available.",
     },
     gallery: [
       "assets/img/covers/eugene RE.png",
@@ -207,12 +207,12 @@ const voicebanks = [
       features: [
         "Details not yet published",
         "Documentation not yet available",
-        "Release information is not yet available",
+        "Release information not yet available",
       ],
-      usage: "No usage information has been published.",
+      usage: "Usage information is not yet available.",
       recordingNotes:
         "Recording format, range and sample rate are not documented in the available materials.",
-      license: "No license terms have been published.",
+      license: "License terms are not yet available.",
     },
     gallery: ["assets/img/covers/takismana.png"],
   },
@@ -240,7 +240,7 @@ const voicebanks = [
         "Technical specifications are not yet available",
       ],
       usage: "No usage information has been published.",
-      recordingNotes: "No recording details have been published.",
+      recordingNotes: "Recording details are not yet available.",
       license: "License terms have not been published.",
     },
     gallery: ["assets/img/covers/SPIDER.png"],
@@ -270,8 +270,8 @@ const voicebanks = [
         "Voicebank in production",
         "Technical specifications are not yet available",
       ],
-      usage: "Usage recommendations have not been published.",
-      recordingNotes: "Recording and technical details have not been published.",
+      usage: "Usage recommendations are not yet available.",
+      recordingNotes: "Recording and technical details are not yet available.",
       license: "License terms have not been published.",
     },
     gallery: ["assets/img/covers/nerami.png"],

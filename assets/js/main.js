@@ -205,8 +205,8 @@ const voicebanks = [
       overview:
         "Technical and release information for Takismana is not yet available in the catalog.",
       features: [
-        "Metadata pending",
-        "Documentation pending",
+        "Details not yet published",
+        "Documentation not yet available",
         "Release information is not yet available",
       ],
       usage: "No usage information has been published.",
@@ -303,7 +303,7 @@ const voicebanks = [
       ],
       usage: "Usage recommendations have not been published.",
       recordingNotes: "Recording and technical details have not been published.",
-      license: "Release terms pending.",
+      license: "License terms are not yet available.",
     },
     gallery: ["assets/img/covers/hiroshi_nitta.png"],
   },

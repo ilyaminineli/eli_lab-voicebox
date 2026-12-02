@@ -34,7 +34,7 @@ The C1–B7 endpoint map is the maintained project specification. The release no
 - [GitHub release](https://github.com/ilyaminineli/Iirai/releases/tag/%E8%8C%9C%E9%9F%B3%E3%82%A4%E3%83%BC%E3%83%A9%E3%82%A4)
 - [BowlRoll](https://bowlroll.net/file/350273)
 
-The release notes confirm three pitch labels, improved pronunciation and accent, included resamplers, an OpenUtau-ready setup and refined Moresampler configurations. The endpoints are the maintained project map. A README bundled with the release tag says “Single pitch”; that statement conflicts with the release notes and is treated as stale.
+The release notes confirm three pitch labels, improved pronunciation and accent, included resamplers, an OpenUtau-ready setup and refined Moresampler configurations. The endpoints are the maintained project map. A README bundled with the release tag says “Single pitch”; that statement conflicts with the release notes and is treated as stale. The release ledger and machine-readable generation manifest date the release to 13 March 2026; the separate `docs/VERSIONS.md` page says 15 March, so the catalogue follows the release ledger/manifest and records that date discrepancy here.
 
 ### Generation 3 — 茜音イーライ・暁 (Akane Iirai · Akatsuki) v3.0
 - Release date: 2026-10-05

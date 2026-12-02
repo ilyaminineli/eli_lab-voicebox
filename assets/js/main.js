@@ -265,11 +265,11 @@ const voicebanks = [
     wikiLabel: "Documentation is not yet available",
     wiki: {
       overview:
-        "Technical and release information for Takismana is not yet available in the catalog.",
+        "JIHANKI records Takismana as an earlier UTAU voicebank, and the SPIDER project credits Takismana as its voice provider. The available sources do not publish Takismana's own recording format, pitch ranges or release details.",
       features: [
-        "Details are not yet available",
-        "Documentation is not yet available",
-        "Release information is not yet available",
+        "Earlier UTAU voicebank represented in the JIHANKI archive",
+        "Credited as SPIDER's voice provider",
+        "Recording format and pitch ranges are not documented",
       ],
       usage: "Usage information is not yet available.",
       recordingNotes:

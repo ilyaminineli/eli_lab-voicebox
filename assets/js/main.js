@@ -248,34 +248,55 @@ const voicebanks = [
   {
     id: "takismana",
     name: "タキスマナ (Takismana)",
-    version: "Archive reference",
-    type: "UTAU voicebank",
-    language: "Not documented",
-    range: "Not documented",
-    relatedLinks: ["https://ilyaminineli.github.io/jihanki-site/","https://ilyaminineli.github.io/SPIDER/"],
-    technicalNote: "No authoritative Takismana voicebank manual or package specification was present in the supplied sources. Do not infer language, format, sample rate or pitch range from the JIHANKI media credits.",
-    status: "archived",
-    statusText: "Earlier recording · Archive",
+    version: "v1.0 · Monopitch",
+    type: "Japanese CVVC",
+    language: "Japanese",
+    range: "F3–D4 · Monopitch",
+    engine: "UTAU",
+    recordingMethod: "Japanese CVVC (CVVC reclist)",
+    encoding: "Romaji-encoded",
+    aliases: "Kana-aliased",
+    pitchConfiguration: "Monopitch (one pitch layer)",
+    recordingRange: "F3–D4 (published Range field)",
+    optimumRange: "C#3–A4",
+    optimumTempo: "80–150 BPM",
+    genre: "Any",
+    releaseDate: "2026-04-12",
+    releaseUrl: "https://github.com/Julia-Baranyuk/Takismana/releases/tag/visinger",
+    repositoryUrl: "https://github.com/Julia-Baranyuk/Takismana",
+    bowlrollUrl: null,
+    packageName: "CVVC.zip",
+    packageSize: "92,661,565 bytes (ZIP; about 88.4 MiB compressed)",
+    checksum: "SHA-256 4c16277f9d0e40085c5875314010db9f8d1fc6b01e0f913334368c0363806994",
+    credits: "Creators: Julia Baranyuk and Ilya Minin (Eli) · Illustrator: Ilya Minin (Eli) · Voice provider: Julia Baranyuk · OTO / technical: eikton",
+    technicalNote: "The Wiki lists F3–D4 as the bank's Range and C#3–A4 as its Optimum range; these are distinct fields. The bank is categorized as Monopitch. GitHub Release metadata confirms the CVVC.zip asset size and SHA-256. Sample rate, bit depth, phonemizer and recommended resampler are not stated in the Wiki. The internal readme referenced by the repository README was not independently inspected in this pass.",
+    status: "released",
+    statusText: "Released · 2026-04-12",
     description:
-      "An earlier UTAU voicebank represented in the JIHANKI archive. The linked sources establish its use in recorded work and its role as SPIDER's voice provider, but do not publish its recording format or pitch ranges.",
+      "Takismana v1.0 is a Japanese monopitch CVVC voicebank for UTAU, described as a clear, expressive voice suited to both introspective and confident singing.",
     link: "voicebank.html?id=takismana",
     cover: "assets/img/covers/takismana.png",
-    website: null,
-    wikiUrl: null,
-    wikiLabel: "Documentation is not yet available",
+    website: "https://visingers.github.io/Julia-Baranyuk/Takismana/",
+    wikiUrl: "https://utau.fandom.com/wiki/Takismana",
+    wikiLabel: "Takismana UTAU Wiki",
     wiki: {
       overview:
-        "JIHANKI records Takismana as an earlier UTAU voicebank, and the SPIDER project credits Takismana as its voice provider. The available sources do not publish Takismana's own recording format, pitch ranges or release details.",
+        "Takismana (タキスマナ) is a Japanese UTAU voicebank and a fictional spaceship pilot of presumed alien origin. Her voice is described as clear and expressive, with soft, introspective tones as well as strong, confident ones and a subtle otherworldly resonance. Her character profile describes a cool-headed, warm-hearted pilot with a sarcastic streak, accompanied by her glass-spider co-pilot Garasu Kumo (ガラス蜘蛛).",
       features: [
-        "Earlier UTAU voicebank represented in the JIHANKI archive",
-        "Credited as SPIDER's voice provider",
-        "Recording format and pitch ranges are not documented",
+        "Japanese CVVC reclist; Romaji-encoded with Kana aliases",
+        "Monopitch recording; published range F3–D4",
+        "Optimum range C#3–A4; tempo 80–150 BPM",
+        "Genre listed as Any",
+        "Character profile: female, 39 years old, 175 cm; spaceship pilot accompanied by Garasu Kumo",
       ],
-      usage: "Usage information is not yet available.",
+      usage:
+        "Published genre: Any. The Wiki lists an optimum range of C#3–A4 and a tempo range of 80–150 BPM. It does not name a preferred resampler or phonemizer.",
       recordingNotes:
-        "Recording format, range and sample rate are not documented in the available materials.",
-      license: "License terms are not yet available.",
+        "Japanese CVVC reclist, Romaji-encoded with Kana aliases, and a monopitch configuration. The Wiki's Range field is F3–D4. Julia Baranyuk is credited as creator and voice provider; Ilya Minin (Eli) as co-creator and illustrator; eikton for OTO / technical work. Sample rate and bit depth are not stated.",
+      license:
+        "R-18 content is allowed. Commercial use of the voicebank and of the character: contact the creator. The listed terms also apply to derivative characters / voices. The full terms of use are available by contacting the creator.",
     },
+    relatedLinks: ["https://ilyaminineli.github.io/jihanki-site/","https://ilyaminineli.github.io/SPIDER/"],
     gallery: ["assets/img/covers/takismana.png"],
   },
   {
@@ -429,6 +450,9 @@ function renderDetail() {
   setOptional("vb-recording-method", vb.recordingMethod);
   setOptional("vb-encoding", vb.encoding);
   setOptional("vb-aliases", vb.aliases);
+  setOptional("vb-pitch-configuration", vb.pitchConfiguration);
+  setOptional("vb-genre", vb.genre);
+  setOptional("vb-credits", vb.credits);
   setOptional("vb-recording-range", vb.recordingRange);
   setOptional("vb-optimum-range", vb.optimumRange);
   setOptional("vb-tempo", vb.optimumTempo);
@@ -498,6 +522,7 @@ function renderDetail() {
     ["vb-wiki-link", vb.wikiUrl, vb.wikiLabel || "Wiki"],
     ["vb-release-link", vb.releaseUrl, "GitHub release"],
     ["vb-project-link", vb.website, "Project site"],
+    ["vb-repository-link", vb.repositoryUrl, "Source repository"],
     ["vb-bowlroll-link", vb.bowlrollUrl, "BowlRoll"],
     ["vb-archive-link", vb.relatedLinks?.[0], "JIHANKI archive"],
     ["vb-related-project-link", vb.relatedLinks?.[1], "Related voice project"],

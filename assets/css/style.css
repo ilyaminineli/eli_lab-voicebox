@@ -504,13 +504,40 @@ footer {
   }
 }
 
-:where(a,button,input,select,textarea,[tabindex]):focus-visible{outline:3px solid #c7362d;outline-offset:3px}
-body{line-height:1.75}
-main p,main li{max-width:72ch}
-main p+p{margin-top:.8rem}
-img{max-width:100%;height:auto}
-.not-found{max-width:48rem;margin:2rem auto;padding:1rem;border:var(--border-thin)}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}}
+:where(a, button, input, select, textarea, [tabindex]):focus-visible {
+  outline: 3px solid #c7362d;
+  outline-offset: 3px;
+}
+body {
+  line-height: 1.75;
+}
+main p,
+main li {
+  max-width: 72ch;
+}
+main p + p {
+  margin-top: 0.8rem;
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
+.not-found {
+  max-width: 48rem;
+  margin: 2rem auto;
+  padding: 1rem;
+  border: var(--border-thin);
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
 
 /* Keep the skip link fully outside the viewport until keyboard focus. */
 .skip-link {

@@ -2,10 +2,14 @@ import { readFile, writeFile } from "node:fs/promises";
 import { runInNewContext } from "node:vm";
 
 const base = "https://ilyaminineli.github.io/eli_lab-voicebox/";
-const source = await readFile(new URL("../assets/js/main.js", import.meta.url), "utf8");
+const source = await readFile(
+  new URL("../assets/js/main.js", import.meta.url),
+  "utf8",
+);
 const start = source.indexOf("const voicebanks = [");
 const close = source.indexOf("\n];", start);
-if (start < 0 || close < 0) throw new Error("Voicebank manifest was not found in assets/js/main.js.");
+if (start < 0 || close < 0)
+  throw new Error("Voicebank manifest was not found in assets/js/main.js.");
 
 const literal = source.slice(start + "const voicebanks = ".length, close + 2);
 const voicebanks = runInNewContext("(" + literal + ")");
@@ -20,9 +24,15 @@ const locations = [
 ];
 const uniqueLocations = [...new Set(locations)];
 if (uniqueLocations.length !== locations.length) {
-  throw new Error("Duplicate canonical URLs found in the public voicebank manifest.");
+  throw new Error(
+    "Duplicate canonical URLs found in the public voicebank manifest.",
+  );
 }
-const xmlEscape = (value) => String(value).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const xmlEscape = (value) =>
+  String(value)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;");
 const xml = [
   '<?xml version="1.0" encoding="UTF-8"?>',
   '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
@@ -31,4 +41,6 @@ const xml = [
   "",
 ].join("\n");
 await writeFile(new URL("../sitemap.xml", import.meta.url), xml, "utf8");
-console.log(`Generated sitemap.xml with ${uniqueLocations.length} canonical URLs (${voicebanks.length} voicebank records).`);
+console.log(
+  `Generated sitemap.xml with ${uniqueLocations.length} canonical URLs (${voicebanks.length} voicebank records).`,
+);

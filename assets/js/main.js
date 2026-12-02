@@ -10,13 +10,15 @@ const voicebanks = [
     engine: "UTAU / OpenUtau",
     recordingMethod: "Japanese CVVC",
     encoding: "Not specified in the available release notes",
-    subbanks: [{"suffix":"_C4","range":"C1–B7"}],
+    subbanks: [{ suffix: "_C4", range: "C1–B7" }],
     releaseDate: "2026-03-02",
-    releaseUrl: "https://github.com/ilyaminineli/Iirai/releases/tag/%E3%82%A4%E3%83%BC%E3%83%A9%E3%82%A4",
+    releaseUrl:
+      "https://github.com/ilyaminineli/Iirai/releases/tag/%E3%82%A4%E3%83%BC%E3%83%A9%E3%82%A4",
     bowlrollUrl: "https://bowlroll.net/file/349204",
     packageName: "JPN.v_1.5.zip",
     packageSize: "38,271,335 bytes (ZIP)",
-    technicalNote: "The C1–B7 range is the maintained project map; the public release notes do not list its endpoints.",
+    technicalNote:
+      "The C1–B7 range is the maintained project map; the public release notes do not list its endpoints.",
     status: "archived",
     statusText: "Legacy / Archived",
     description:
@@ -40,7 +42,8 @@ const voicebanks = [
         "Use this release for older projects or when referring to the original Iirai. The updated version is listed as Akane Iirai.",
       recordingNotes:
         "For technical details of this version, refer to the original release materials and Wiki. The Akane Iirai manual covers the updated version.",
-      license: "Free for non-commercial voicebank use; contact the creator for commercial use. Character merchandise and logos require permission from creator and illustrator.",
+      license:
+        "Free for non-commercial voicebank use; contact the creator for commercial use. Character merchandise and logos require permission from creator and illustrator.",
     },
     gallery: [
       "assets/img/covers/iirai_ver1.png",
@@ -59,15 +62,21 @@ const voicebanks = [
     engine: "UTAU / OpenUtau",
     recordingMethod: "Japanese CVVC",
     encoding: "Romaji-encoded; CVVC aliases",
-    subbanks: [{"suffix":"_A3","range":"G#3–B7"},{"suffix":"_F3","range":"D#3–G3"},{"suffix":"_C3","range":"C1–D3"}],
+    subbanks: [
+      { suffix: "_A3", range: "G#3–B7" },
+      { suffix: "_F3", range: "D#3–G3" },
+      { suffix: "_C3", range: "C1–D3" },
+    ],
     optimumTempo: "70–120 BPM",
     releaseDate: "2026-03-13",
-    releaseUrl: "https://github.com/ilyaminineli/Iirai/releases/tag/%E8%8C%9C%E9%9F%B3%E3%82%A4%E3%83%BC%E3%83%A9%E3%82%A4",
+    releaseUrl:
+      "https://github.com/ilyaminineli/Iirai/releases/tag/%E8%8C%9C%E9%9F%B3%E3%82%A4%E3%83%BC%E3%83%A9%E3%82%A4",
     bowlrollUrl: "https://bowlroll.net/file/350273",
     packageName: "Akane_Iirai_JPN.zip",
     packageSize: "105,058,603 bytes (ZIP)",
-    recommendedResamplers: ["TIPS","Moresampler","WORLDLINE-R"],
-    technicalNote: "The release notes confirm the three pitch labels. The per-subbank endpoints are the maintainer-confirmed map in the project's current technical specification.",
+    recommendedResamplers: ["TIPS", "Moresampler", "WORLDLINE-R"],
+    technicalNote:
+      "The release notes confirm the three pitch labels. The per-subbank endpoints are the maintainer-confirmed map in the project's current technical specification.",
     status: "released",
     statusText: "Released",
     description:
@@ -111,17 +120,24 @@ const voicebanks = [
     engine: "UTAU / OpenUtau",
     recordingMethod: "Japanese CVVC",
     encoding: "Romaji-encoded; CVVC-aliased",
-    subbanks: [{"suffix":"_C4","range":"A#3–B7"},{"suffix":"_G3","range":"G3–A3"},{"suffix":"_F3","range":"D3–F#3"},{"suffix":"_C3","range":"C1–C#3"}],
+    subbanks: [
+      { suffix: "_C4", range: "A#3–B7" },
+      { suffix: "_G3", range: "G3–A3" },
+      { suffix: "_F3", range: "D3–F#3" },
+      { suffix: "_C3", range: "C1–C#3" },
+    ],
     sampleFormat: "44.1 kHz / 16-bit",
     approximateSampleSize: "~500 MB (generation-manifest figure)",
     releaseDate: "2026-10-05",
-    releaseUrl: "https://github.com/ilyaminineli/Iirai/releases/tag/%E8%8C%9C%E9%9F%B3%E3%82%A4%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%BB%E6%9A%81",
+    releaseUrl:
+      "https://github.com/ilyaminineli/Iirai/releases/tag/%E8%8C%9C%E9%9F%B3%E3%82%A4%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%BB%E6%9A%81",
     bowlrollUrl: "https://bowlroll.net/file/361799",
     packageName: "AkaneIiraiAkatsuki.zip",
     packageSize: "139,705,502 bytes (ZIP)",
-    recommendedResamplers: ["Moresampler","TIPS","WORLDLINE-R"],
+    recommendedResamplers: ["Moresampler", "TIPS", "WORLDLINE-R"],
     recommendedBassSetup: "g-30 MG40 Mb20",
-    technicalNote: "The four ranges and sample specifications are recorded in the generation manifest committed with the v3.0 release. The ~500 MB figure is distinct from the compressed ZIP size.",
+    technicalNote:
+      "The four ranges and sample specifications are recorded in the generation manifest committed with the v3.0 release. The ~500 MB figure is distinct from the compressed ZIP size.",
     status: "released",
     statusText: "Released · 2026-10-05",
     description:
@@ -141,10 +157,10 @@ const voicebanks = [
         "Recording for the new voicebank",
         "Technical specifications not yet available",
       ],
-      usage:
-        "Release information and usage notes are not yet available.",
+      usage: "Release information and usage notes are not yet available.",
       recordingNotes: "Recording details are not yet available.",
-      license: "Free for non-commercial voicebank use; contact the creator for commercial use. Character merchandise and logos require permission from creator and illustrator.",
+      license:
+        "Free for non-commercial voicebank use; contact the creator for commercial use. Character merchandise and logos require permission from creator and illustrator.",
     },
     relatedLinks: ["https://ilyaminineli.github.io/jihanki-site/"],
     gallery: [
@@ -164,13 +180,24 @@ const voicebanks = [
     engine: "UTAU / OpenUtau",
     recordingMethod: "Japanese CVVC",
     encoding: "Romaji-encoded; CVVC aliases",
-    subbanks: [{"suffix":"_A4","range":"G4–B7"},{"suffix":"_A3","range":"G#3–B7"},{"suffix":"F3","releaseLabel":"_F3","range":"C1–F#4"}],
+    subbanks: [
+      { suffix: "_A4", range: "G4–B7" },
+      { suffix: "_A3", range: "G#3–B7" },
+      { suffix: "F3", releaseLabel: "_F3", range: "C1–F#4" },
+    ],
     optimumTempo: "70–120 BPM",
     releaseDate: "2026-06-12",
-    releaseUrl: "https://github.com/ilyaminineli/eugene-utau/releases/tag/release",
+    releaseUrl:
+      "https://github.com/ilyaminineli/eugene-utau/releases/tag/release",
     bowlrollUrl: "https://bowlroll.net/file/354839",
-    recommendedResamplers: ["TIPS","Moresampler","WORLDLINE-R","wavtool4vcv"],
-    technicalNote: "The creator-confirmed specification records the third suffix as F3 (without an underscore); the public release summary labels it _F3. The original archive metadata is not tracked in the repository, so this spelling difference remains unresolved. The old aggregate range G#3–D3 is not a valid substitute for the three subbank ranges.",
+    recommendedResamplers: [
+      "TIPS",
+      "Moresampler",
+      "WORLDLINE-R",
+      "wavtool4vcv",
+    ],
+    technicalNote:
+      "The creator-confirmed specification records the third suffix as F3 (without an underscore); the public release summary labels it _F3. The original archive metadata is not tracked in the repository, so this spelling difference remains unresolved. The old aggregate range G#3–D3 is not a valid substitute for the three subbank ranges.",
     status: "released",
     statusText: "Released · 2026-06-12",
     description:
@@ -193,7 +220,8 @@ const voicebanks = [
         "Works well with melancholic songs, slow vocal lines, dark pop, industrial and experimental arrangements. Recommended: TIPS, Moresampler, WORLDLINE-R and wavtool4vcv.",
       recordingNotes:
         "Built from preserved fragments, reconstructed phonemes and extensive post-production. Moresampler expression controls are documented in the Eugene manual/specification.",
-      license: "Free for non-commercial voicebank use; contact the creator for commercial use. Character merchandise and logos require permission from creator and illustrator.",
+      license:
+        "Free for non-commercial voicebank use; contact the creator for commercial use. Character merchandise and logos require permission from creator and illustrator.",
     },
     gallery: ["assets/img/covers/eugene.png"],
   },
@@ -207,15 +235,21 @@ const voicebanks = [
     engine: "UTAU / OpenUtau",
     recordingMethod: "Japanese CVVC",
     encoding: "Romaji-encoded",
-    subbanks: [{"suffix":"_G4","range":"F4–B7"},{"suffix":"_F3","range":"D#3–E4"},{"suffix":"_B2","range":"C1–D3"}],
+    subbanks: [
+      { suffix: "_G4", range: "F4–B7" },
+      { suffix: "_F3", range: "D#3–E4" },
+      { suffix: "_B2", range: "C1–D3" },
+    ],
     sampleFormat: "44.1 kHz / 16-bit",
     approximateSampleSize: "~500 MB",
     releaseDate: "2026-10-05",
-    releaseUrl: "https://github.com/ilyaminineli/eugene-utau/releases/tag/%E5%8F%8B%E4%BA%BARE",
+    releaseUrl:
+      "https://github.com/ilyaminineli/eugene-utau/releases/tag/%E5%8F%8B%E4%BA%BARE",
     bowlrollUrl: "https://bowlroll.net/file/361801",
-    recommendedResamplers: ["Moresampler","TIPS","WORLDLINE-R"],
+    recommendedResamplers: ["Moresampler", "TIPS", "WORLDLINE-R"],
     recommendedSetup: "OpenUtau 0.10+ · Windows/Linux · 4 GB+ RAM",
-    technicalNote: "Subbank suffixes and ranges are confirmed against the v2.0 package's character.yaml and readme.txt. Audio folder names omit the leading underscore; the table uses the configured metadata suffixes.",
+    technicalNote:
+      "Subbank suffixes and ranges are confirmed against the v2.0 package's character.yaml and readme.txt. Audio folder names omit the leading underscore; the table uses the configured metadata suffixes.",
     status: "released",
     statusText: "Released · 2026-10-05",
     description:
@@ -238,7 +272,8 @@ const voicebanks = [
         "For Japanese singing, with control over texture and articulation.",
       recordingNotes:
         "Updated reclist optimisation by eikton and private enhanced base-model development by Yar / AI Singers support the new generation.",
-      license: "Free for non-commercial voicebank use; contact the creator for commercial use. Character merchandise and logos require permission from creator and illustrator.",
+      license:
+        "Free for non-commercial voicebank use; contact the creator for commercial use. Character merchandise and logos require permission from creator and illustrator.",
     },
     relatedLinks: ["https://ilyaminineli.github.io/jihanki-site/"],
     gallery: [
@@ -263,14 +298,18 @@ const voicebanks = [
     optimumTempo: "80–150 BPM",
     genre: "Any",
     releaseDate: "2026-04-12",
-    releaseUrl: "https://github.com/Julia-Baranyuk/Takismana/releases/tag/visinger",
+    releaseUrl:
+      "https://github.com/Julia-Baranyuk/Takismana/releases/tag/visinger",
     repositoryUrl: "https://github.com/Julia-Baranyuk/Takismana",
     bowlrollUrl: null,
     packageName: "CVVC.zip",
     packageSize: "92,661,565 bytes (ZIP; about 88.4 MiB compressed)",
-    checksum: "SHA-256 4c16277f9d0e40085c5875314010db9f8d1fc6b01e0f913334368c0363806994",
-    credits: "Creators: Julia Baranyuk and Ilya Minin (Eli) · Illustrator: Ilya Minin (Eli) · Voice provider: Julia Baranyuk · OTO / technical: eikton",
-    technicalNote: "The Wiki lists F3–D4 as the bank's Range and C#3–A4 as its Optimum range; these are distinct fields. The bank is categorized as Monopitch. GitHub Release metadata confirms the CVVC.zip asset size and SHA-256. Sample rate, bit depth, phonemizer and recommended resampler are not stated in the Wiki. The internal readme referenced by the repository README was not independently inspected in this pass.",
+    checksum:
+      "SHA-256 4c16277f9d0e40085c5875314010db9f8d1fc6b01e0f913334368c0363806994",
+    credits:
+      "Creators: Julia Baranyuk and Ilya Minin (Eli) · Illustrator: Ilya Minin (Eli) · Voice provider: Julia Baranyuk · OTO / technical: eikton",
+    technicalNote:
+      "The Wiki lists F3–D4 as the bank's Range and C#3–A4 as its Optimum range; these are distinct fields. The bank is categorized as Monopitch. GitHub Release metadata confirms the CVVC.zip asset size and SHA-256. Sample rate, bit depth, phonemizer and recommended resampler are not stated in the Wiki. The internal readme referenced by the repository README was not independently inspected in this pass.",
     status: "released",
     statusText: "Released · 2026-04-12",
     description:
@@ -297,7 +336,10 @@ const voicebanks = [
       license:
         "R-18 content is allowed. Commercial use of the voicebank and of the character: contact the creator. The listed terms also apply to derivative characters / voices. The full terms of use are available by contacting the creator.",
     },
-    relatedLinks: ["https://ilyaminineli.github.io/jihanki-site/","https://ilyaminineli.github.io/SPIDER/"],
+    relatedLinks: [
+      "https://ilyaminineli.github.io/jihanki-site/",
+      "https://ilyaminineli.github.io/SPIDER/",
+    ],
     gallery: ["assets/img/covers/takismana.png"],
   },
   {
@@ -311,21 +353,28 @@ const voicebanks = [
     recordingMethod: "Japanese CVVC",
     encoding: "Romaji-encoded",
     aliases: "CVVC and Kana",
-    subbanks: [{"suffix":"_A4","range":"G4–B7"},{"suffix":"_A3","range":"G#3–B7"},{"suffix":"_F3","range":"C1–F#4"}],
+    subbanks: [
+      { suffix: "_A4", range: "G4–B7" },
+      { suffix: "_A3", range: "G#3–B7" },
+      { suffix: "_F3", range: "C1–F#4" },
+    ],
     recordingRange: "F2–D3 (manual)",
     optimumRange: "C#2–A3 (manual)",
     optimumTempo: "80–150 BPM (manual)",
     phonemizer: "Japanese Presamp (OpenUtau)",
     textEncoding: "Shift-JIS",
-    approximateSampleSize: "~500 MB installed-size estimate; not independently measured",
+    approximateSampleSize:
+      "~500 MB installed-size estimate; not independently measured",
     packageName: "SPIDER.zip",
     packageSize: "57,145,747 bytes (about 54.5 MiB compressed)",
     releaseDate: "2026-10-05",
     releaseUrl: "https://github.com/ilyaminineli/SPIDER/releases/tag/Release",
     bowlrollUrl: "https://bowlroll.net/file/361798",
-    checksum: "SHA-256 3d84cd9e13e0dd9fbbe2a530848993eb820ec87a2f62250d0c6efe2f7a057f10",
-    recommendedResamplers: ["Moresampler","TIPS","WORLDLINE-R"],
-    technicalNote: "The three subbank ranges come from character.yaml. The manual separately prints a whole-bank recording range of F2–D3, optimum range of C#2–A3, tempo of 80–150 BPM and a separate Range field of n/a. Sample rate and bit depth are not verified because WAV headers were not supplied.",
+    checksum:
+      "SHA-256 3d84cd9e13e0dd9fbbe2a530848993eb820ec87a2f62250d0c6efe2f7a057f10",
+    recommendedResamplers: ["Moresampler", "TIPS", "WORLDLINE-R"],
+    technicalNote:
+      "The three subbank ranges come from character.yaml. The manual separately prints a whole-bank recording range of F2–D3, optimum range of C#2–A3, tempo of 80–150 BPM and a separate Range field of n/a. Sample rate and bit depth are not verified because WAV headers were not supplied.",
     status: "released",
     statusText: "Released · 2026-10-05",
     description:
@@ -344,7 +393,8 @@ const voicebanks = [
       ],
       usage: "Usage information is not yet available.",
       recordingNotes: "Recording details are not yet available.",
-      license: "Free for non-commercial voicebank use; contact the creator for commercial use. Character merchandise and logos require permission from creator and illustrator.",
+      license:
+        "Free for non-commercial voicebank use; contact the creator for commercial use. Character merchandise and logos require permission from creator and illustrator.",
     },
     relatedLinks: ["https://ilyaminineli.github.io/jihanki-site/"],
     gallery: ["assets/img/covers/SPIDER.png"],
@@ -376,7 +426,8 @@ const voicebanks = [
       ],
       usage: "Usage recommendations are not yet available.",
       recordingNotes: "Recording and technical details are not yet available.",
-      license: "Free for non-commercial voicebank use; contact the creator for commercial use. Character merchandise and logos require permission from creator and illustrator.",
+      license:
+        "Free for non-commercial voicebank use; contact the creator for commercial use. Character merchandise and logos require permission from creator and illustrator.",
     },
     gallery: ["assets/img/covers/nerami.png"],
   },
@@ -407,15 +458,25 @@ const voicebanks = [
       ],
       usage: "Usage recommendations are not yet available.",
       recordingNotes: "Recording and technical details are not yet available.",
-      license: "Free for non-commercial voicebank use; contact the creator for commercial use. Character merchandise and logos require permission from creator and illustrator.",
+      license:
+        "Free for non-commercial voicebank use; contact the creator for commercial use. Character merchandise and logos require permission from creator and illustrator.",
     },
     gallery: ["assets/img/covers/hiroshi_nitta.png"],
   },
 ];
 
-const escapeHTML = (value) => String(value ?? "").replace(/[&<>"']/g, (c) => ({
-  "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
-})[c]);
+const escapeHTML = (value) =>
+  String(value ?? "").replace(
+    /[&<>"']/g,
+    (c) =>
+      ({
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#39;",
+      })[c],
+  );
 
 function ensureMeta(attr, key, value) {
   if (!value) return;
@@ -439,7 +500,11 @@ function ensureCanonical(href) {
 function applyVoicebankMetadata(vb) {
   const canonical = new URL(vb.link, VOICEBOX_BASE).href;
   const title = `${vb.name} — ${vb.version} | eli_lab voicebox`;
-  const description = `${vb.name}: ${vb.description} ${vb.releaseDate ? `Released ${vb.releaseDate}. ` : ""}Individual specifications, recording notes and source links from the eli_lab voicebank catalogue.`.replace(/\s+/g, " ").trim().slice(0, 300);
+  const description =
+    `${vb.name}: ${vb.description} ${vb.releaseDate ? `Released ${vb.releaseDate}. ` : ""}Individual specifications, recording notes and source links from the eli_lab voicebank catalogue.`
+      .replace(/\s+/g, " ")
+      .trim()
+      .slice(0, 300);
   document.title = title;
   ensureMeta("name", "description", description);
   ensureMeta("name", "author", "Ilya Minin (Eli)");
@@ -469,27 +534,31 @@ function applyVoicebankMetadata(vb) {
     "@context": "https://schema.org",
     "@type": "CreativeWork",
     "@id": canonical + "#voicebank",
-    "name": vb.name,
-    "description": description,
-    "url": canonical,
-    "image": new URL(vb.cover, VOICEBOX_BASE).href,
-    "creator": { "@type": "Person", "name": "Ilya Minin (Eli)" },
-    "inLanguage": vb.language || "Japanese",
-    ...(vb.releaseDate ? { "datePublished": vb.releaseDate } : {}),
-    ...(vb.genre ? { "genre": vb.genre } : {})
+    name: vb.name,
+    description: description,
+    url: canonical,
+    image: new URL(vb.cover, VOICEBOX_BASE).href,
+    creator: { "@type": "Person", name: "Ilya Minin (Eli)" },
+    inLanguage: vb.language || "Japanese",
+    ...(vb.releaseDate ? { datePublished: vb.releaseDate } : {}),
+    ...(vb.genre ? { genre: vb.genre } : {}),
   });
 }
 
 function renderVoicebanks() {
   const grid = document.getElementById("voicebank-grid");
   if (!grid) return;
-  grid.innerHTML = voicebanks.map((v) => `
+  grid.innerHTML = voicebanks
+    .map(
+      (v) => `
     <a href="${escapeHTML(v.link)}" class="voicebank-card">
       <img src="${escapeHTML(v.cover)}" alt="${escapeHTML(v.name)} cover" loading="lazy" decoding="async" style="width:100%;max-width:100%;aspect-ratio:1;object-fit:cover;">
       <div class="card-header"><h2>${escapeHTML(v.name)}</h2><span class="version">${escapeHTML(v.version)}</span><span class="status-badge status-${escapeHTML(v.status)}">${escapeHTML(v.statusText)}</span></div>
       <div class="card-meta"><span>Type: ${escapeHTML(v.type)}</span><span>Language: ${escapeHTML(v.language)}</span><span>Pitch map: ${escapeHTML(v.range)}</span></div>
       <p class="card-desc">${escapeHTML(v.description)}</p>
-    </a>`).join("");
+    </a>`,
+    )
+    .join("");
 }
 
 function renderDetail() {
@@ -497,13 +566,18 @@ function renderDetail() {
   const vb = voicebanks.find((v) => v.id === id);
   const main = document.querySelector("main");
   if (!vb) {
-    if (main) main.innerHTML = '<section class="not-found"><h2>Voicebank not found</h2><p>This catalogue entry does not exist. Browse the <a href="voicebanks.html">voicebank catalogue</a>.</p></section>';
+    if (main)
+      main.innerHTML =
+        '<section class="not-found"><h2>Voicebank not found</h2><p>This catalogue entry does not exist. Browse the <a href="voicebanks.html">voicebank catalogue</a>.</p></section>';
     document.title = "Voicebank not found — eli_lab voicebox";
     ensureMeta("name", "robots", "noindex,follow");
     return;
   }
   applyVoicebankMetadata(vb);
-  const set = (id, value) => { const el = document.getElementById(id); if (el) el.textContent = value || "—"; };
+  const set = (id, value) => {
+    const el = document.getElementById(id);
+    if (el) el.textContent = value || "—";
+  };
   const setOptional = (id, value) => {
     const el = document.getElementById(id);
     if (!el) return;
@@ -512,41 +586,71 @@ function renderDetail() {
     if (row) row.hidden = !value;
   };
 
-  set("vb-name", vb.name); set("vb-version", vb.version); set("vb-type", vb.type);
-  set("vb-language", vb.language); set("vb-range", vb.range); set("vb-status", vb.statusText);
+  set("vb-name", vb.name);
+  set("vb-version", vb.version);
+  set("vb-type", vb.type);
+  set("vb-language", vb.language);
+  set("vb-range", vb.range);
+  set("vb-status", vb.statusText);
   set("vb-desc", vb.description);
-  setOptional("vb-engine", vb.engine); setOptional("vb-recording-method", vb.recordingMethod);
-  setOptional("vb-encoding", vb.encoding); setOptional("vb-aliases", vb.aliases);
-  setOptional("vb-pitch-configuration", vb.pitchConfiguration); setOptional("vb-genre", vb.genre);
-  setOptional("vb-credits", vb.credits); setOptional("vb-recording-range", vb.recordingRange);
-  setOptional("vb-published-range", vb.publishedRange); setOptional("vb-optimum-range", vb.optimumRange);
-  setOptional("vb-tempo", vb.optimumTempo); setOptional("vb-sample-format", vb.sampleFormat);
-  setOptional("vb-sample-size", vb.approximateSampleSize); setOptional("vb-release-date", vb.releaseDate);
-  setOptional("vb-package", vb.packageName); setOptional("vb-package-size", vb.packageSize);
-  setOptional("vb-phonemizer", vb.phonemizer); setOptional("vb-text-encoding", vb.textEncoding);
-  setOptional("vb-recommended-setup", vb.recommendedSetup); setOptional("vb-recommended-bass", vb.recommendedBassSetup);
+  setOptional("vb-engine", vb.engine);
+  setOptional("vb-recording-method", vb.recordingMethod);
+  setOptional("vb-encoding", vb.encoding);
+  setOptional("vb-aliases", vb.aliases);
+  setOptional("vb-pitch-configuration", vb.pitchConfiguration);
+  setOptional("vb-genre", vb.genre);
+  setOptional("vb-credits", vb.credits);
+  setOptional("vb-recording-range", vb.recordingRange);
+  setOptional("vb-published-range", vb.publishedRange);
+  setOptional("vb-optimum-range", vb.optimumRange);
+  setOptional("vb-tempo", vb.optimumTempo);
+  setOptional("vb-sample-format", vb.sampleFormat);
+  setOptional("vb-sample-size", vb.approximateSampleSize);
+  setOptional("vb-release-date", vb.releaseDate);
+  setOptional("vb-package", vb.packageName);
+  setOptional("vb-package-size", vb.packageSize);
+  setOptional("vb-phonemizer", vb.phonemizer);
+  setOptional("vb-text-encoding", vb.textEncoding);
+  setOptional("vb-recommended-setup", vb.recommendedSetup);
+  setOptional("vb-recommended-bass", vb.recommendedBassSetup);
   setOptional("vb-checksum", vb.checksum);
 
   const cover = document.getElementById("vb-cover-img");
-  if (cover) { cover.src = vb.cover; cover.alt = `${vb.name} cover artwork`; cover.loading = "eager"; }
-  set("vb-overview", vb.wiki?.overview); set("vb-usage", vb.wiki?.usage);
-  set("vb-recording", vb.wiki?.recordingNotes); set("vb-license", vb.wiki?.license);
+  if (cover) {
+    cover.src = vb.cover;
+    cover.alt = `${vb.name} cover artwork`;
+    cover.loading = "eager";
+  }
+  set("vb-overview", vb.wiki?.overview);
+  set("vb-usage", vb.wiki?.usage);
+  set("vb-recording", vb.wiki?.recordingNotes);
+  set("vb-license", vb.wiki?.license);
 
   const features = document.getElementById("vb-features");
-  if (features) features.innerHTML = (vb.wiki?.features || []).map((f) => `<li>${escapeHTML(f)}</li>`).join("");
+  if (features)
+    features.innerHTML = (vb.wiki?.features || [])
+      .map((f) => `<li>${escapeHTML(f)}</li>`)
+      .join("");
 
   const section = document.getElementById("vb-subbank-section");
   const tbody = document.getElementById("vb-subbanks");
   if (section && tbody) {
     const rows = vb.subbanks || [];
     section.hidden = !rows.length;
-    tbody.innerHTML = rows.map((bank) => {
-      const label = bank.releaseLabel ? `${bank.suffix} (release summary: ${bank.releaseLabel})` : bank.suffix;
-      return `<tr><th scope="row">${escapeHTML(label)}</th><td>${escapeHTML(bank.range)}</td></tr>`;
-    }).join("");
+    tbody.innerHTML = rows
+      .map((bank) => {
+        const label = bank.releaseLabel
+          ? `${bank.suffix} (release summary: ${bank.releaseLabel})`
+          : bank.suffix;
+        return `<tr><th scope="row">${escapeHTML(label)}</th><td>${escapeHTML(bank.range)}</td></tr>`;
+      })
+      .join("");
   }
   const note = document.getElementById("vb-technical-note");
-  if (note) { note.textContent = vb.technicalNote || ""; note.hidden = !vb.technicalNote; }
+  if (note) {
+    note.textContent = vb.technicalNote || "";
+    note.hidden = !vb.technicalNote;
+  }
 
   const recommended = document.getElementById("vb-recommended-resamplers");
   if (recommended) {
@@ -561,25 +665,44 @@ function renderDetail() {
     ["vb-project-link", vb.website, "Project site"],
     ["vb-repository-link", vb.repositoryUrl, "Source repository"],
     ["vb-bowlroll-link", vb.bowlrollUrl, "BowlRoll"],
-    ["vb-archive-link", vb.archiveUrl, "JIHANKI archive"]
+    ["vb-archive-link", vb.archiveUrl, "JIHANKI archive"],
   ];
   links.forEach(([id, href, label]) => {
     const el = document.getElementById(id);
-    if (el) { el.href = href || "#"; el.hidden = !href; el.textContent = label; }
+    if (el) {
+      el.href = href || "#";
+      el.hidden = !href;
+      el.textContent = label;
+    }
   });
   const related = document.getElementById("vb-related-project-link");
-  if (related) { related.href = vb.relatedLinks?.[0] || "#"; related.hidden = !vb.relatedLinks?.length; }
+  if (related) {
+    related.href = vb.relatedLinks?.[0] || "#";
+    related.hidden = !vb.relatedLinks?.length;
+  }
   const download = document.getElementById("vb-download");
   if (download) {
     download.href = vb.website || vb.repositoryUrl || vb.releaseUrl || "#";
-    download.textContent = vb.website ? "Project website" : vb.repositoryUrl ? "Source repository" : "GitHub release";
+    download.textContent = vb.website
+      ? "Project website"
+      : vb.repositoryUrl
+        ? "Source repository"
+        : "GitHub release";
   }
   const gallery = document.getElementById("vb-gallery");
   if (gallery && vb.gallery?.length) {
     gallery.innerHTML = `<h3>Gallery</h3><div class="vb-gallery-scroll"><button class="vb-gallery-btn vb-gallery-btn-left" type="button" aria-label="Previous image">‹</button><div class="vb-gallery-track" tabindex="0" role="region" aria-label="${escapeHTML(vb.name)} image gallery">${vb.gallery.map((src, i) => `<div class="vb-gallery-item"><img src="${escapeHTML(src)}" alt="${escapeHTML(vb.name)} gallery image ${i + 1}" loading="lazy" decoding="async"><p class="vb-gallery-caption">Image ${i + 1}</p></div>`).join("")}</div><button class="vb-gallery-btn vb-gallery-btn-right" type="button" aria-label="Next image">›</button></div>`;
     const track = gallery.querySelector(".vb-gallery-track");
-    gallery.querySelector(".vb-gallery-btn-left")?.addEventListener("click", () => track.scrollBy({ left: -260, behavior: "smooth" }));
-    gallery.querySelector(".vb-gallery-btn-right")?.addEventListener("click", () => track.scrollBy({ left: 260, behavior: "smooth" }));
+    gallery
+      .querySelector(".vb-gallery-btn-left")
+      ?.addEventListener("click", () =>
+        track.scrollBy({ left: -260, behavior: "smooth" }),
+      );
+    gallery
+      .querySelector(".vb-gallery-btn-right")
+      ?.addEventListener("click", () =>
+        track.scrollBy({ left: 260, behavior: "smooth" }),
+      );
   }
 }
 document.addEventListener("DOMContentLoaded", () => {

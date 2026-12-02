@@ -4,23 +4,50 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1.0" />
     <title>Voicebank — eli_lab voicebox</title>
-    <meta name="description" content="Individual UTAU voicebank specifications, pitch maps, recording notes, releases and usage information from the eli_lab voicebox catalogue." />
+    <meta
+      name="description"
+      content="Individual UTAU voicebank specifications, pitch maps, recording notes, releases and usage information from the eli_lab voicebox catalogue."
+    />
     <meta name="author" content="Ilya Minin (Eli)" />
     <meta name="robots" content="index,follow" />
-    <link rel="canonical" href="https://ilyaminineli.github.io/eli_lab-voicebox/voicebank.html" />
+    <link
+      rel="canonical"
+      href="https://ilyaminineli.github.io/eli_lab-voicebox/voicebank.html"
+    />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="eli_lab voicebox" />
     <meta property="og:title" content="Voicebank — eli_lab voicebox" />
-    <meta property="og:description" content="Individual UTAU voicebank specifications, pitch maps, recording notes, releases and usage information from the eli_lab voicebox catalogue." />
-    <meta property="og:url" content="https://ilyaminineli.github.io/eli_lab-voicebox/voicebank.html" />
-    <meta property="og:image" content="https://ilyaminineli.github.io/eli_lab-voicebox/assets/img/social/voicebox-card.png" />
-    <meta property="og:image:alt" content="eli_lab voicebox voicebank catalogue" />
+    <meta
+      property="og:description"
+      content="Individual UTAU voicebank specifications, pitch maps, recording notes, releases and usage information from the eli_lab voicebox catalogue."
+    />
+    <meta
+      property="og:url"
+      content="https://ilyaminineli.github.io/eli_lab-voicebox/voicebank.html"
+    />
+    <meta
+      property="og:image"
+      content="https://ilyaminineli.github.io/eli_lab-voicebox/assets/img/social/voicebox-card.png"
+    />
+    <meta
+      property="og:image:alt"
+      content="eli_lab voicebox voicebank catalogue"
+    />
     <meta property="og:locale" content="en_GB" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Voicebank — eli_lab voicebox" />
-    <meta name="twitter:description" content="Individual UTAU voicebank specifications, pitch maps, recording notes, releases and usage information from the eli_lab voicebox catalogue." />
-    <meta name="twitter:image" content="https://ilyaminineli.github.io/eli_lab-voicebox/assets/img/social/voicebox-card.png" />
-    <meta name="twitter:image:alt" content="eli_lab voicebox voicebank catalogue" />
+    <meta
+      name="twitter:description"
+      content="Individual UTAU voicebank specifications, pitch maps, recording notes, releases and usage information from the eli_lab voicebox catalogue."
+    />
+    <meta
+      name="twitter:image"
+      content="https://ilyaminineli.github.io/eli_lab-voicebox/assets/img/social/voicebox-card.png"
+    />
+    <meta
+      name="twitter:image:alt"
+      content="eli_lab voicebox voicebank catalogue"
+    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -38,10 +65,18 @@
         max-width: 1000px;
         margin: 0 auto;
       }
-      .vb-cover { grid-area: cover; }
-      .vb-title { grid-area: title; }
-      .vb-wiki { grid-area: wiki; }
-      .vb-info { grid-area: info; }
+      .vb-cover {
+        grid-area: cover;
+      }
+      .vb-title {
+        grid-area: title;
+      }
+      .vb-wiki {
+        grid-area: wiki;
+      }
+      .vb-info {
+        grid-area: info;
+      }
       .vb-title h2 {
         font-family: var(--font-heading);
         font-size: 2rem;
@@ -184,7 +219,11 @@
         }
       }
     </style>
-      <link rel="sitemap" type="application/xml" href="https://ilyaminineli.github.io/eli_lab-voicebox/sitemap.xml" />
+    <link
+      rel="sitemap"
+      type="application/xml"
+      href="https://ilyaminineli.github.io/eli_lab-voicebox/sitemap.xml"
+    />
   </head>
   <body>
     <header>
@@ -199,7 +238,9 @@
     </header>
     <main id="main-content">
       <div class="vb-detail">
-        <div class="vb-cover"><img id="vb-cover-img" alt="" decoding="async" /></div>
+        <div class="vb-cover">
+          <img id="vb-cover-img" alt="" decoding="async" />
+        </div>
         <div class="vb-title">
           <h2 id="vb-name">Name</h2>
           <span class="vb-version" id="vb-version">V1</span>
@@ -212,7 +253,12 @@
           <section id="vb-subbank-section" hidden>
             <h2>Subbanks and configured pitch ranges</h2>
             <table class="vb-subbank-table">
-              <thead><tr><th scope="col">Subbank</th><th scope="col">Tone range</th></tr></thead>
+              <thead>
+                <tr>
+                  <th scope="col">Subbank</th>
+                  <th scope="col">Tone range</th>
+                </tr>
+              </thead>
               <tbody id="vb-subbanks"></tbody>
             </table>
           </section>
@@ -229,43 +275,167 @@
           <p id="vb-license"></p>
           <div id="vb-gallery"></div>
           <div class="vb-external-links">
-            <a id="vb-wiki-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Wiki</a>
-            <a id="vb-release-link" href="#" target="_blank" rel="noopener noreferrer" hidden>GitHub release</a>
-            <a id="vb-project-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Project site</a>
-            <a id="vb-repository-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Source repository</a>
-            <a id="vb-bowlroll-link" href="#" target="_blank" rel="noopener noreferrer" hidden>BowlRoll</a>
-            <a id="vb-archive-link" href="#" target="_blank" rel="noopener noreferrer" hidden>JIHANKI archive</a>
-            <a id="vb-related-project-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Related voice project</a>
+            <a
+              id="vb-wiki-link"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              hidden
+              >Wiki</a
+            >
+            <a
+              id="vb-release-link"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              hidden
+              >GitHub release</a
+            >
+            <a
+              id="vb-project-link"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              hidden
+              >Project site</a
+            >
+            <a
+              id="vb-repository-link"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              hidden
+              >Source repository</a
+            >
+            <a
+              id="vb-bowlroll-link"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              hidden
+              >BowlRoll</a
+            >
+            <a
+              id="vb-archive-link"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              hidden
+              >JIHANKI archive</a
+            >
+            <a
+              id="vb-related-project-link"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              hidden
+              >Related voice project</a
+            >
           </div>
         </div>
         <div class="vb-info">
           <h3 class="vb-spec-heading">Catalogue details</h3>
           <dl class="vb-specs">
-            <div><dt>Type</dt><dd id="vb-type"></dd></div>
-            <div><dt>Language</dt><dd id="vb-language"></dd></div>
-            <div><dt>Pitch map</dt><dd id="vb-range"></dd></div>
-            <div><dt>Status</dt><dd id="vb-status"></dd></div>
-            <div data-optional-row hidden><dt>Engine</dt><dd id="vb-engine"></dd></div>
-            <div data-optional-row hidden><dt>Recording</dt><dd id="vb-recording-method"></dd></div>
-            <div data-optional-row hidden><dt>Encoding</dt><dd id="vb-encoding"></dd></div>
-            <div data-optional-row hidden><dt>Aliases</dt><dd id="vb-aliases"></dd></div>
-            <div data-optional-row hidden><dt>Pitch configuration</dt><dd id="vb-pitch-configuration"></dd></div>
-            <div data-optional-row hidden><dt>Genre</dt><dd id="vb-genre"></dd></div>
-            <div data-optional-row hidden><dt>Credits</dt><dd id="vb-credits"></dd></div>
-            <div data-optional-row hidden><dt>Recording range</dt><dd id="vb-recording-range"></dd></div>
-            <div data-optional-row hidden><dt>Published range</dt><dd id="vb-published-range"></dd></div>
-            <div data-optional-row hidden><dt>Optimum range</dt><dd id="vb-optimum-range"></dd></div>
-            <div data-optional-row hidden><dt>Recommended tempo</dt><dd id="vb-tempo"></dd></div>
-            <div data-optional-row hidden><dt>Sample format</dt><dd id="vb-sample-format"></dd></div>
-            <div data-optional-row hidden><dt>Approx. sample size</dt><dd id="vb-sample-size"></dd></div>
-            <div data-optional-row hidden><dt>Release date</dt><dd id="vb-release-date"></dd></div>
-            <div data-optional-row hidden><dt>Package</dt><dd id="vb-package"></dd></div>
-            <div data-optional-row hidden><dt>Package size</dt><dd id="vb-package-size"></dd></div>
-            <div data-optional-row hidden><dt>Phonemizer</dt><dd id="vb-phonemizer"></dd></div>
-            <div data-optional-row hidden><dt>Text encoding</dt><dd id="vb-text-encoding"></dd></div>
-            <div data-optional-row hidden><dt>Recommended setup</dt><dd id="vb-recommended-setup"></dd></div>
-            <div data-optional-row hidden><dt>Bass setup</dt><dd id="vb-recommended-bass"></dd></div>
-            <div data-optional-row hidden><dt>Archive checksum</dt><dd id="vb-checksum"></dd></div>
+            <div>
+              <dt>Type</dt>
+              <dd id="vb-type"></dd>
+            </div>
+            <div>
+              <dt>Language</dt>
+              <dd id="vb-language"></dd>
+            </div>
+            <div>
+              <dt>Pitch map</dt>
+              <dd id="vb-range"></dd>
+            </div>
+            <div>
+              <dt>Status</dt>
+              <dd id="vb-status"></dd>
+            </div>
+            <div data-optional-row hidden>
+              <dt>Engine</dt>
+              <dd id="vb-engine"></dd>
+            </div>
+            <div data-optional-row hidden>
+              <dt>Recording</dt>
+              <dd id="vb-recording-method"></dd>
+            </div>
+            <div data-optional-row hidden>
+              <dt>Encoding</dt>
+              <dd id="vb-encoding"></dd>
+            </div>
+            <div data-optional-row hidden>
+              <dt>Aliases</dt>
+              <dd id="vb-aliases"></dd>
+            </div>
+            <div data-optional-row hidden>
+              <dt>Pitch configuration</dt>
+              <dd id="vb-pitch-configuration"></dd>
+            </div>
+            <div data-optional-row hidden>
+              <dt>Genre</dt>
+              <dd id="vb-genre"></dd>
+            </div>
+            <div data-optional-row hidden>
+              <dt>Credits</dt>
+              <dd id="vb-credits"></dd>
+            </div>
+            <div data-optional-row hidden>
+              <dt>Recording range</dt>
+              <dd id="vb-recording-range"></dd>
+            </div>
+            <div data-optional-row hidden>
+              <dt>Published range</dt>
+              <dd id="vb-published-range"></dd>
+            </div>
+            <div data-optional-row hidden>
+              <dt>Optimum range</dt>
+              <dd id="vb-optimum-range"></dd>
+            </div>
+            <div data-optional-row hidden>
+              <dt>Recommended tempo</dt>
+              <dd id="vb-tempo"></dd>
+            </div>
+            <div data-optional-row hidden>
+              <dt>Sample format</dt>
+              <dd id="vb-sample-format"></dd>
+            </div>
+            <div data-optional-row hidden>
+              <dt>Approx. sample size</dt>
+              <dd id="vb-sample-size"></dd>
+            </div>
+            <div data-optional-row hidden>
+              <dt>Release date</dt>
+              <dd id="vb-release-date"></dd>
+            </div>
+            <div data-optional-row hidden>
+              <dt>Package</dt>
+              <dd id="vb-package"></dd>
+            </div>
+            <div data-optional-row hidden>
+              <dt>Package size</dt>
+              <dd id="vb-package-size"></dd>
+            </div>
+            <div data-optional-row hidden>
+              <dt>Phonemizer</dt>
+              <dd id="vb-phonemizer"></dd>
+            </div>
+            <div data-optional-row hidden>
+              <dt>Text encoding</dt>
+              <dd id="vb-text-encoding"></dd>
+            </div>
+            <div data-optional-row hidden>
+              <dt>Recommended setup</dt>
+              <dd id="vb-recommended-setup"></dd>
+            </div>
+            <div data-optional-row hidden>
+              <dt>Bass setup</dt>
+              <dd id="vb-recommended-bass"></dd>
+            </div>
+            <div data-optional-row hidden>
+              <dt>Archive checksum</dt>
+              <dd id="vb-checksum"></dd>
+            </div>
           </dl>
           <p class="vb-desc" id="vb-desc"></p>
           <a href="#" class="download-btn" id="vb-download">Repository</a>

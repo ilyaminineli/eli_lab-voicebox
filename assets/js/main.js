@@ -88,7 +88,7 @@ const voicebanks = [
     status: "upcoming",
     statusText: "Upcoming",
     description:
-      "An upcoming new voicebank in the 茜音イーライ line. Further recording and technical specifications will be published with its release documentation.",
+      "A new voicebank in the 茜音イーライ line. Recording and technical specifications have not yet been published.",
     link: "voicebank.html?id=iirai-akatsuki",
     cover: "assets/img/covers/Iirai v3.png",
     website: "https://ilyaminineli.github.io/Iirai/",
@@ -267,7 +267,7 @@ const voicebanks = [
       features: [
         "Voicebank in production",
         "Japanese vocal synthesis",
-        "Voicebank project in development",
+        "Voicebank in production",
         "Technical specifications not yet published",
       ],
       usage: "Usage recommendations have not been published.",
@@ -296,10 +296,10 @@ const voicebanks = [
       overview:
         "新田 弘 (Hiroshi Nitta) is an in-production eli_lab voicebank. This entry intentionally stays limited to confirmed project information until development and release documentation are ready.",
       features: [
-        "In-production voicebank",
+        "Voicebank in production",
         "Voicebank project in production",
-        "Technical specifications pending",
-        "Release information pending",
+        "Technical specifications not yet published",
+        "Release information not yet published",
       ],
       usage: "Usage recommendations will be documented with the release.",
       recordingNotes: "Recording and technical details are not published yet.",

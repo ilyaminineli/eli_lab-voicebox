@@ -49,7 +49,8 @@ const browser = await chromium.launch({ headless: true });
 try {
   for (const route of routes) {
     for (const viewport of viewports) {
-      const page = await browser.newPage({ viewport: { width: viewport.width, height: viewport.height }, deviceScaleFactor: 1 });
+      const context = await browser.newContext({ viewport: { width: viewport.width, height: viewport.height }, deviceScaleFactor: 1 });
+      const page = await context.newPage();
       page.on("pageerror", (error) => report.consoleErrors.push({ route, viewport: viewport.name, message: error.message }));
       page.on("console", (message) => {
         if (message.type() === "error" && message.location().url.startsWith(base)) {
@@ -118,7 +119,7 @@ try {
         await page.screenshot({ path: resolve(artifacts, `${safeName}-${viewport.name}.png`), fullPage: true });
       }
       report.pageChecks.push({ route, viewport: viewport.name, status: response?.status(), ...snapshot, skipFocused: focusedSkip });
-      await page.close();
+      await context.close();
     }
   }
 } finally {

@@ -95,6 +95,11 @@ try {
       if (snapshot.documentWidth > snapshot.viewportWidth + 1) failures.push(`${label}: horizontal page overflow ${snapshot.documentWidth}px > ${snapshot.viewportWidth}px`);
       if (snapshot.skipLink?.visibleByDefault) failures.push(`${label}: skip link is visible before keyboard focus`);
 
+      if (["/", "/voicebanks.html", "/releases.html", "/voicebank.html?id=iirai-v1"].includes(route)) {
+        const safeName = route === "/" ? "home" : route === "/voicebanks.html" ? "voicebanks" : route.startsWith("/voicebank.html?") ? "voicebank-detail" : route.slice(1).replace(".html", "");
+        await page.screenshot({ path: resolve(artifacts, `${safeName}-${viewport.name}.png`), fullPage: true });
+      }
+
       // Confirm that the skip link is the first keyboard stop and reveals completely.
       await page.keyboard.press("Tab");
       const focusedSkip = await page.evaluate(() => {
@@ -114,10 +119,6 @@ try {
       });
       for (const violation of axe.violations) failures.push(`${label}: axe ${violation.impact || "unknown"} ${violation.id} (${violation.nodes.length} nodes)`);
 
-      if (["/", "/voicebanks.html", "/releases.html", "/voicebank.html?id=iirai-v1"].includes(route)) {
-        const safeName = route === "/" ? "home" : route === "/voicebanks.html" ? "voicebanks" : route.startsWith("/voicebank.html?") ? "voicebank-detail" : route.slice(1).replace(".html", "");
-        await page.screenshot({ path: resolve(artifacts, `${safeName}-${viewport.name}.png`), fullPage: true });
-      }
       report.pageChecks.push({ route, viewport: viewport.name, status: response?.status(), ...snapshot, skipFocused: focusedSkip });
       await context.close();
     }

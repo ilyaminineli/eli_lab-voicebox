@@ -131,7 +131,7 @@ The sample rate and bit depth are **not verified** because WAV files and their h
 Primary voicebank sources:
 
 - [Takismana UTAU Wiki article](https://utau.fandom.com/wiki/Takismana)
-- [Official Takismana project page](https://visingers.github.io/Julia-Baranyuk/Takismana/)
+- [Wiki-listed Takismana project page](https://visingers.github.io/Julia-Baranyuk/Takismana/) — returned HTTP 404 in the browser check on 2 December 2026; it is recorded as a source URL, not presented as a verified live project page.
 - [Official source repository](https://github.com/Julia-Baranyuk/Takismana)
 - [Takismana v1.0 release, tag `visinger`](https://github.com/Julia-Baranyuk/Takismana/releases/tag/visinger)
 - [JIHANKI archive](https://ilyaminineli.github.io/jihanki-site/)

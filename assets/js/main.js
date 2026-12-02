@@ -101,8 +101,8 @@ const voicebanks = [
       features: [
         "Release in preparation",
         "Part of the 茜音イーライ voicebank line",
-        "New voicebank recording",
-        "Technical specifications are not yet available",
+        "New recording for this voicebank",
+        "Technical specifications are not yet published",
       ],
       usage:
         "Release information and usage notes are not available yet.",
@@ -211,7 +211,7 @@ const voicebanks = [
       ],
       usage: "No usage information has been published.",
       recordingNotes:
-        "Recording format, range and sample rate have not been documented here.",
+        "Recording format, range and sample rate are not documented in the available materials.",
       license: "License terms have not been published.",
     },
     gallery: ["assets/img/covers/takismana.png"],
@@ -226,7 +226,7 @@ const voicebanks = [
     status: "upcoming",
     statusText: "Upcoming",
     description:
-      "An experimental voicebank in development. Its format, language and release details have not been announced.",
+      "SPIDER is an experimental voicebank in development. Its format, language and release details have not been announced.",
     link: "voicebank.html?id=spider",
     cover: "assets/img/covers/SPIDER.png",
     website: null,
@@ -237,7 +237,7 @@ const voicebanks = [
         "SPIDER is an experimental voicebank in development. Technical details will be added when they are documented.",
       features: [
         "Experimental voicebank in development",
-        "Technical specifications not yet published",
+        "Technical specifications have not been published",
       ],
       usage: "Usage information has not been published.",
       recordingNotes: "Recording details are not yet available.",

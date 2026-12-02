@@ -97,11 +97,11 @@ const voicebanks = [
     wikiLabel: "Iirai Wiki / Character Reference",
     wiki: {
       overview:
-        "茜音イーライ・暁 is an upcoming voicebank. This entry is reserved for the new release and intentionally avoids publishing unconfirmed technical specifications.",
+        "茜音イーライ・暁 is a new voicebank in the 茜音イーライ line. Technical specifications have not yet been published.",
       features: [
         "Upcoming release",
         "Part of the 茜音イーライ voicebank line",
-        "New recording / voicebank configuration",
+        "New voicebank recording",
         "Technical specifications not yet published",
       ],
       usage:
@@ -294,15 +294,15 @@ const voicebanks = [
     wikiLabel: "Documentation pending",
     wiki: {
       overview:
-        "新田 弘 (Hiroshi Nitta) is an in-production eli_lab voicebank. This entry intentionally stays limited to confirmed project information until development and release documentation are ready.",
+        "新田 弘 (Hiroshi Nitta) is an eli_lab voicebank in production. Technical details will be added when confirmed.",
       features: [
         "Voicebank in production",
         "Voicebank project in production",
         "Technical specifications not yet published",
         "Release information not yet published",
       ],
-      usage: "Usage recommendations will be documented with the release.",
-      recordingNotes: "Recording and technical details are not published yet.",
+      usage: "Usage recommendations have not been published.",
+      recordingNotes: "Recording and technical details have not been published.",
       license: "Release terms pending.",
     },
     gallery: ["assets/img/covers/hiroshi_nitta.png"],

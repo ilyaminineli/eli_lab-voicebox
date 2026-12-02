@@ -101,8 +101,8 @@ const voicebanks = [
       features: [
         "Release in preparation",
         "Part of the 茜音イーライ voicebank line",
-        "New recording for this voicebank",
-        "Technical specifications are not yet published",
+        "New voicebank recording",
+        "Technical specifications are not yet available",
       ],
       usage:
         "Release information and usage notes are not available yet.",
@@ -231,13 +231,13 @@ const voicebanks = [
     cover: "assets/img/covers/SPIDER.png",
     website: null,
     wikiUrl: null,
-    wikiLabel: "Documentation pending",
+    wikiLabel: "Documentation not yet available",
     wiki: {
       overview:
-        "SPIDER is an experimental voicebank in development. Technical details will be added when they are documented.",
+        "SPIDER is an experimental voicebank in development. Technical details are not yet available.",
       features: [
         "Experimental voicebank in development",
-        "Technical specifications have not been published",
+        "Technical specifications are not yet available",
       ],
       usage: "No usage information has been published.",
       recordingNotes: "No recording details have been published.",
@@ -263,12 +263,12 @@ const voicebanks = [
     wikiLabel: "Documentation pending",
     wiki: {
       overview:
-        "ネラミ (Nerami) is an in-production eli_lab voicebank. This catalog entry will be expanded with confirmed technical and character information as the project develops.",
+        "ネラミ (Nerami) is an eli_lab voicebank in production. Technical and character details are not yet available.",
       features: [
         "In production",
         "Japanese vocal synthesis",
         "Voicebank in production",
-        "Technical specifications not yet published",
+        "Technical specifications are not yet available",
       ],
       usage: "Usage recommendations have not been published.",
       recordingNotes: "Recording and technical details have not been published.",

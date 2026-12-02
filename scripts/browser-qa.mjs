@@ -115,7 +115,7 @@ try {
       for (const violation of axe.violations) failures.push(`${label}: axe ${violation.impact || "unknown"} ${violation.id} (${violation.nodes.length} nodes)`);
 
       if (["/", "/voicebanks.html", "/releases.html", "/voicebank.html?id=iirai-v1"].includes(route)) {
-        const safeName = route === "/" ? "home" : route.startsWith("/voicebank") ? "voicebank-detail" : route.slice(1).replace(".html", "");
+        const safeName = route === "/" ? "home" : route === "/voicebanks.html" ? "voicebanks" : route.startsWith("/voicebank.html?") ? "voicebank-detail" : route.slice(1).replace(".html", "");
         await page.screenshot({ path: resolve(artifacts, `${safeName}-${viewport.name}.png`), fullPage: true });
       }
       report.pageChecks.push({ route, viewport: viewport.name, status: response?.status(), ...snapshot, skipFocused: focusedSkip });

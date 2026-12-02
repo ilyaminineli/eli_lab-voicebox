@@ -105,9 +105,9 @@ const voicebanks = [
         "Technical specifications are not yet available",
       ],
       usage:
-        "Release information and usage notes are not available yet.",
+        "Release information and usage notes are not yet available.",
       recordingNotes: "Recording details have not been published.",
-      license: "License terms are not yet available.",
+      license: "No license terms are available.",
     },
     gallery: [
       "assets/img/covers/Iirai v3.png",
@@ -260,7 +260,7 @@ const voicebanks = [
     cover: "assets/img/covers/nerami.png",
     website: null,
     wikiUrl: null,
-    wikiLabel: "Documentation pending",
+    wikiLabel: "Documentation not yet available",
     wiki: {
       overview:
         "ネラミ (Nerami) is an eli_lab voicebank in production. Technical and character details are not yet available.",
@@ -294,7 +294,7 @@ const voicebanks = [
     wikiLabel: "Documentation pending",
     wiki: {
       overview:
-        "新田 弘 (Hiroshi Nitta) is an eli_lab voicebank in production. Technical details will be added when confirmed.",
+        "新田 弘 (Hiroshi Nitta) is an eli_lab voicebank in production. Technical details are not yet available.",
       features: [
         "Voicebank in production",
         "In production",
@@ -351,7 +351,7 @@ function renderDetail() {
     downloadEl.href = vb.website ? `${vb.website}/releases` : "#";
     downloadEl.textContent = vb.website
       ? "Open Repository / Releases"
-      : "Documentation Pending";
+      : "Documentation not yet available";
   }
   const wikiLink = document.getElementById("vb-wiki-link");
   if (wikiLink) {

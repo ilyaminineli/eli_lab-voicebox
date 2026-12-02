@@ -25,9 +25,16 @@ The Iirai line has three released generations:
 - The manual separately lists a recording range of F2–D3, an optimum range of C#2–A3 and a tempo of 80–150 BPM. These are not substitutes for the three subbank ranges.
 - Sample rate and bit depth have not been verified from WAV headers. The published ~500 MB installed-size figure is an estimate.
 
-## Archive references and projects in development
+### タキスマナ (Takismana)
 
-- **タキスマナ (Takismana)** is retained as an earlier voicebank/archive reference in JIHANKI. The available archive and SPIDER credit material do not establish its technical format, release date or pitch range.
+- **Takismana v1.0 — 12 April 2026.** Japanese CVVC for UTAU; monopitch; Romaji-encoded with Kana aliases.
+- The Wiki lists the bank's range as F3–D4, its optimum range as C#3–A4, its tempo as 80–150 BPM and its genre as Any. The range and optimum range are separate source fields.
+- Release asset: `CVVC.zip` (92,661,565 bytes; about 88.4 MiB compressed). SHA-256: `4c16277f9d0e40085c5875314010db9f8d1fc6b01e0f913334368c0363806994`.
+- R-18 use is allowed. Commercial use of the voicebank or character requires contacting the creator; the published terms also apply to derivative characters / voices.
+- Credits: Julia Baranyuk and Ilya Minin (Eli), creators; Ilya Minin (Eli), illustrator; Julia Baranyuk, voice provider; eikton, OTO / technical.
+
+## Projects in development
+
 - **ネラミ (Nerami)** and **新田 弘 (Hiroshi Nitta)** remain in production; their technical ranges are not yet documented here.
 
 ## Documentation

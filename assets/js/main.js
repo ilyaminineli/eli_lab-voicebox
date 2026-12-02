@@ -105,9 +105,9 @@ const voicebanks = [
         "Technical specifications not yet published",
       ],
       usage:
-        "Release information and recommended usage will be added when the voicebank is published.",
-      recordingNotes: "Technical recording details are not published yet.",
-      license: "Release terms will be published with the voicebank.",
+        "Release information and usage notes are not available yet.",
+      recordingNotes: "Recording details have not been published.",
+      license: "License terms have not been published.",
     },
     gallery: [
       "assets/img/covers/Iirai v3.png",
@@ -255,7 +255,7 @@ const voicebanks = [
     status: "production",
     statusText: "In Production",
     description:
-      "A new voicebank currently in production. Recording, technical specifications and release information will be published as development progresses.",
+      "A voicebank in production. Recording, technical specifications and release details have not yet been published.",
     link: "voicebank.html?id=nerami",
     cover: "assets/img/covers/nerami.png",
     website: null,
@@ -270,9 +270,9 @@ const voicebanks = [
         "Voicebank project in development",
         "Technical specifications not yet published",
       ],
-      usage: "Usage recommendations will be documented with the release.",
-      recordingNotes: "Recording and technical details are not published yet.",
-      license: "Release terms pending.",
+      usage: "Usage recommendations have not been published.",
+      recordingNotes: "Recording and technical details have not been published.",
+      license: "License terms have not been published.",
     },
     gallery: ["assets/img/covers/nerami.png"],
   },
@@ -286,7 +286,7 @@ const voicebanks = [
     status: "production",
     statusText: "In Production",
     description:
-      "A new voicebank currently in production. Character, recording format and release details will be published as development progresses.",
+      "A voicebank in production. Character, recording format and release details have not yet been published.",
     link: "voicebank.html?id=hiroshi-nitta",
     cover: "assets/img/covers/hiroshi_nitta.png",
     website: null,
@@ -297,7 +297,7 @@ const voicebanks = [
         "新田 弘 (Hiroshi Nitta) is an in-production eli_lab voicebank. This entry intentionally stays limited to confirmed project information until development and release documentation are ready.",
       features: [
         "In-production voicebank",
-        "New character / voicebank project",
+        "Voicebank project in production",
         "Technical specifications pending",
         "Release information pending",
       ],

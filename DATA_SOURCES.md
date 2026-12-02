@@ -133,7 +133,7 @@ The sample rate and bit depth are **not verified** because WAV files and their h
 - [JIHANKI relationship records](https://github.com/ilyaminineli/jihanki-site/blob/main/js/relationships.js)
 - [SPIDER project credits](https://github.com/ilyaminineli/SPIDER/blob/main/docs/VOICEBANK.md)
 
-JIHANKI includes archive entries and media credits for Iirai, Eugene, SPIDER and Takismana. Its records also identify Takismana as an earlier voicebank/archive entry, while the SPIDER project credits Takismana as its voice provider. These are useful provenance and media-context sources, not technical voicebank specifications. No authoritative Takismana range, reclist, encoding, sample format or release date is established by the supplied links.
+JIHANKI contains the linked voice records `voice-iirai` (Akane Iirai · Akatsuki), `voice-eugene` (Eugene:RE), `voice-spider` (SPIDER / ガラス蜘蛛) and `voice-takismana` (Takismana). Its relationship records also connect these voices with archived works and shared vocal credits. The archive is useful for provenance and media context, not for technical voicebank specifications. No authoritative Takismana range, reclist, encoding, sample format or release date is established by the supplied links.
 
 ## Catalogue entries without published range data
 

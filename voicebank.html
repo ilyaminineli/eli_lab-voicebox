@@ -32,10 +32,20 @@
       .vb-detail {
         display: grid;
         grid-template-columns: 1.1fr 0.9fr;
+        grid-template-areas: "cover title" "wiki info";
         gap: 3rem;
         align-items: start;
         max-width: 1000px;
         margin: 0 auto;
+      }
+      .vb-cover { grid-area: cover; }
+      .vb-title { grid-area: title; }
+      .vb-wiki { grid-area: wiki; }
+      .vb-info { grid-area: info; }
+      .vb-title h2 {
+        font-family: var(--font-heading);
+        font-size: 2rem;
+        margin-bottom: 0.5rem;
       }
       .vb-cover {
         border: var(--border-thin);
@@ -166,6 +176,8 @@
       @media (max-width: 768px) {
         .vb-detail {
           grid-template-columns: 1fr;
+          grid-template-areas: "title" "cover" "info" "wiki";
+          gap: 1.75rem;
         }
         .vb-info {
           position: static;
@@ -187,46 +199,46 @@
     </header>
     <main id="main-content">
       <div class="vb-detail">
-        <div>
-          <div class="vb-cover"><img id="vb-cover-img" alt="" decoding="async" /></div>
-          <div class="vb-wiki">
-            <h2>Overview</h2>
-            <p id="vb-overview"></p>
-            <h2>Features</h2>
-            <ul id="vb-features"></ul>
-            <section id="vb-subbank-section" hidden>
-              <h2>Subbanks and configured pitch ranges</h2>
-              <table class="vb-subbank-table">
-                <thead><tr><th scope="col">Subbank</th><th scope="col">Tone range</th></tr></thead>
-                <tbody id="vb-subbanks"></tbody>
-              </table>
-            </section>
-            <p id="vb-technical-note" class="vb-technical-note" hidden></p>
-            <div data-optional-row hidden>
-              <h3>Recommended resamplers</h3>
-              <p id="vb-recommended-resamplers"></p>
-            </div>
-            <h2>Recommended usage</h2>
-            <p id="vb-usage"></p>
-            <h2>Recording notes</h2>
-            <p id="vb-recording"></p>
-            <h2>License</h2>
-            <p id="vb-license"></p>
-            <div id="vb-gallery"></div>
-            <div class="vb-external-links">
-              <a id="vb-wiki-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Wiki</a>
-              <a id="vb-release-link" href="#" target="_blank" rel="noopener noreferrer" hidden>GitHub release</a>
-              <a id="vb-project-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Project site</a>
-              <a id="vb-repository-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Source repository</a>
-              <a id="vb-bowlroll-link" href="#" target="_blank" rel="noopener noreferrer" hidden>BowlRoll</a>
-              <a id="vb-archive-link" href="#" target="_blank" rel="noopener noreferrer" hidden>JIHANKI archive</a>
-              <a id="vb-related-project-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Related voice project</a>
-            </div>
+        <div class="vb-cover"><img id="vb-cover-img" alt="" decoding="async" /></div>
+        <div class="vb-title">
+          <h2 id="vb-name">Name</h2>
+          <span class="vb-version" id="vb-version">V1</span>
+        </div>
+        <div class="vb-wiki">
+          <h2>Overview</h2>
+          <p id="vb-overview"></p>
+          <h2>Features</h2>
+          <ul id="vb-features"></ul>
+          <section id="vb-subbank-section" hidden>
+            <h2>Subbanks and configured pitch ranges</h2>
+            <table class="vb-subbank-table">
+              <thead><tr><th scope="col">Subbank</th><th scope="col">Tone range</th></tr></thead>
+              <tbody id="vb-subbanks"></tbody>
+            </table>
+          </section>
+          <p id="vb-technical-note" class="vb-technical-note" hidden></p>
+          <div data-optional-row hidden>
+            <h3>Recommended resamplers</h3>
+            <p id="vb-recommended-resamplers"></p>
+          </div>
+          <h2>Recommended usage</h2>
+          <p id="vb-usage"></p>
+          <h2>Recording notes</h2>
+          <p id="vb-recording"></p>
+          <h2>License</h2>
+          <p id="vb-license"></p>
+          <div id="vb-gallery"></div>
+          <div class="vb-external-links">
+            <a id="vb-wiki-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Wiki</a>
+            <a id="vb-release-link" href="#" target="_blank" rel="noopener noreferrer" hidden>GitHub release</a>
+            <a id="vb-project-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Project site</a>
+            <a id="vb-repository-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Source repository</a>
+            <a id="vb-bowlroll-link" href="#" target="_blank" rel="noopener noreferrer" hidden>BowlRoll</a>
+            <a id="vb-archive-link" href="#" target="_blank" rel="noopener noreferrer" hidden>JIHANKI archive</a>
+            <a id="vb-related-project-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Related voice project</a>
           </div>
         </div>
         <div class="vb-info">
-          <h2 id="vb-name">Name</h2>
-          <span class="vb-version" id="vb-version">V1</span>
           <h3 class="vb-spec-heading">Catalogue details</h3>
           <dl class="vb-specs">
             <div><dt>Type</dt><dd id="vb-type"></dd></div>

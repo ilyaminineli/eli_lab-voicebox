@@ -1,21 +1,22 @@
 // Build one crawlable static HTML document per voicebank record.
 // Run with: node scripts/generate-voicebank-pages.mjs
 import { readFile, writeFile, mkdir } from "node:fs/promises";
-import { pathToFileURL } from "node:url";
 
 const root = new URL("../", import.meta.url);
 const base = "https://ilyaminineli.github.io/eli_lab-voicebox/";
 const source = await readFile(new URL("assets/js/main.js", root), "utf8");
-const match = source.match(/const voicebanks = (\[[\s\S]*?\n\]);\s*\nfunction renderVoicebanks/);
-if (!match) throw new Error("Could not locate the voicebank data array in assets/js/main.js");
-const voicebanks = Function('"use strict"; return (' + match[1] + ')')();
+const start = source.indexOf("const voicebanks = [");
+const end = source.indexOf("\\nfunction renderVoicebanks", start);
+if (start < 0 || end < 0) throw new Error("Could not locate the voicebank data array in assets/js/main.js");
+const data = source.slice(start + "const voicebanks = ".length, end).trim().replace(/;$/, "");
+const voicebanks = Function('"use strict"; return (' + data + ')')();
 
 const template = await readFile(new URL("voicebank.html", root), "utf8");
 const esc = (value) => String(value ?? "").replace(/[&<>"']/g, (c) => ({
   "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
 })[c]);
 const metadata = (vb) => {
-  const canonical = new URL(vb.link, base).href;
+  const canonical = new URL(`voicebanks/${vb.id}.html`, base).href;
   const title = `${vb.name} — ${vb.version} | eli_lab voicebox`;
   const description = `${vb.name}: ${vb.description} ${vb.releaseDate ? `Released ${vb.releaseDate}. ` : ""}Individual specifications, recording notes and source links from the eli_lab voicebank catalogue.`.replace(/\s+/g, " ").trim().slice(0, 300);
   const image = new URL(vb.cover, base).href;
@@ -54,7 +55,7 @@ const metadata = (vb) => {
 };
 await mkdir(new URL("voicebanks/", root), { recursive: true });
 for (const vb of voicebanks) {
-  const canonical = new URL(vb.link, base).href;
+  const canonical = new URL(`voicebanks/${vb.id}.html`, base).href;
   const filename = `${vb.id}.html`;
   const meta = metadata(vb);
   let html = template.replace(/<title>[\s\S]*?<\/title>[\s\S]*?(?=<link rel="preconnect")/, meta + "\n    ");

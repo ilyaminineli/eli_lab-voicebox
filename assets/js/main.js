@@ -439,7 +439,7 @@ function ensureCanonical(href) {
 function applyVoicebankMetadata(vb) {
   const canonical = new URL(vb.link, VOICEBOX_BASE).href;
   const title = `${vb.name} — ${vb.version} | eli_lab voicebox`;
-  const description = `${vb.name}: ${vb.description} ${vb.releaseDate ? `Released ${vb.releaseDate}. ` : ""}Individual specifications, recording notes and source links from the eli_lab voicebank catalogue.`.replace(/\\s+/g, " ").trim().slice(0, 300);
+  const description = `${vb.name}: ${vb.description} ${vb.releaseDate ? `Released ${vb.releaseDate}. ` : ""}Individual specifications, recording notes and source links from the eli_lab voicebank catalogue.`.replace(/\s+/g, " ").trim().slice(0, 300);
   document.title = title;
   ensureMeta("name", "description", description);
   ensureMeta("name", "author", "Ilya Minin (Eli)");

@@ -30,6 +30,7 @@ const server = createServer(async (req, res) => {
 await new Promise((resolveListen) => server.listen(4173, "127.0.0.1", resolveListen));
 
 const base = "http://127.0.0.1:4173/";
+const productionBase = "https://ilyaminineli.github.io/eli_lab-voicebox/";
 const dataSource = await readFile(resolve(root, "assets/js/main.js"), "utf8");
 const start = dataSource.indexOf("const voicebanks = [");
 const close = dataSource.indexOf("\n];", start);
@@ -43,6 +44,8 @@ const viewports = [
   { name: "mobile", width: 390, height: 844 }
 ];
 const failures = [];
+const seenCanonicals = new Set();
+const seenDescriptions = new Set();
 const report = { testedAt: new Date().toISOString(), routes: routes.length, viewports: viewports.map((v) => v.name), pageChecks: [], accessibility: [], consoleErrors: [], failedLocalResponses: [] };
 const browser = await chromium.launch({ headless: true });
 
@@ -71,6 +74,10 @@ try {
         const skipRect = skip?.getBoundingClientRect();
         return {
           title: document.title,
+          description: document.querySelector('meta[name="description"]')?.content || "",
+          descriptionCount: document.querySelectorAll('meta[name="description"]').length,
+          canonical: document.querySelector('link[rel="canonical"]')?.href || "",
+          canonicalCount: document.querySelectorAll('link[rel="canonical"]').length,
           language: document.documentElement.lang,
           mainCount: document.querySelectorAll("main").length,
           h1Count: document.querySelectorAll("h1").length,
@@ -89,6 +96,16 @@ try {
       const label = `${route} @ ${viewport.name}`;
       if (!response || response.status() !== 200) failures.push(`${label}: HTTP ${response?.status() ?? "no response"}`);
       if (!snapshot.title) failures.push(`${label}: missing document title`);
+      if (!snapshot.description || snapshot.descriptionCount !== 1) failures.push(`${label}: expected exactly one non-empty meta description, found ${snapshot.descriptionCount}`);
+      if (snapshot.canonicalCount !== 1) failures.push(`${label}: expected exactly one canonical declaration, found ${snapshot.canonicalCount}`);
+      const expectedCanonical = productionBase + (route === "/" ? "" : route.slice(1));
+      if (snapshot.canonical !== expectedCanonical) failures.push(`${label}: canonical mismatch: expected ${expectedCanonical}, got ${snapshot.canonical || "(missing)"}`);
+      if (viewport.name === "desktop") {
+        if (seenCanonicals.has(snapshot.canonical)) failures.push(`${label}: canonical URL is not unique across rendered routes`);
+        if (seenDescriptions.has(snapshot.description)) failures.push(`${label}: meta description is not unique across rendered routes`);
+        seenCanonicals.add(snapshot.canonical);
+        seenDescriptions.add(snapshot.description);
+      }
       if (snapshot.mainCount !== 1) failures.push(`${label}: expected one main landmark, found ${snapshot.mainCount}`);
       if (snapshot.h1Count !== 1) failures.push(`${label}: expected one h1, found ${snapshot.h1Count}`);
       if (snapshot.duplicateIds.length) failures.push(`${label}: duplicate IDs ${snapshot.duplicateIds.join(", ")}`);

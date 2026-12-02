@@ -512,18 +512,26 @@ img{max-width:100%;height:auto}
 .not-found{max-width:48rem;margin:2rem auto;padding:1rem;border:var(--border-thin)}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}}
 
-/* Framed skip-to-content link: hidden until reached by keyboard navigation. */
+/* Keep the skip link fully outside the viewport until keyboard focus. */
 .skip-link {
-  position: absolute;
-  top: 0.5rem;
-  left: 0.5rem;
-  z-index: 20;
+  position: fixed;
+  top: -5rem;
+  left: 1rem;
+  z-index: 1000;
+  display: inline-block;
+  width: max-content;
+  max-width: calc(100vw - 2rem);
   padding: 0.65rem 0.9rem;
+  border: 2px solid #c7362d;
   background: #f7f4ed;
   color: #1a1a1a;
-  border: 2px solid #c7362d;
-  transform: translateY(-180%);
+  font-size: 0.95rem;
+  line-height: 1.25;
+  letter-spacing: 0.01em;
+  text-decoration: none;
+  white-space: normal;
+  box-shadow: 0 2px 8px rgba(26, 26, 26, 0.12);
 }
 .skip-link:focus {
-  transform: translateY(0);
+  top: 1rem;
 }

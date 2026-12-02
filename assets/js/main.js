@@ -3,7 +3,7 @@ const voicebanks = [
   {
     id: "iirai-v1",
     name: "イーライ (Iirai)",
-    version: "v1.5 · Generation 1",
+    version: "v1.5 · Gen1",
     type: "Japanese CVVC",
     language: "Japanese",
     range: "C1–B7 · 1 subbank",
@@ -52,7 +52,7 @@ const voicebanks = [
   {
     id: "iirai-v2",
     name: "茜音イーライ (Akane Iirai)",
-    version: "Generation 2",
+    version: "Gen2",
     type: "Japanese CVVC",
     language: "Japanese",
     range: "3 pitch layers",
@@ -104,7 +104,7 @@ const voicebanks = [
   {
     id: "iirai-akatsuki",
     name: "茜音イーライ・暁 (Akane Iirai · Akatsuki)",
-    version: "v3.0 · Generation 3",
+    version: "v3.0 · Gen3",
     type: "Japanese CVVC",
     language: "Japanese",
     range: "4 pitch layers",
@@ -125,7 +125,7 @@ const voicebanks = [
     status: "released",
     statusText: "Released · 2026-10-05",
     description:
-      "Generation 3 of the 茜音イーライ line, released as v3.0 with four Japanese CVVC pitch layers, additional samples and consonant releases.",
+      "Gen3 of the 茜音イーライ line, released as v3.0 with four Japanese CVVC pitch layers, additional samples and consonant releases.",
     link: "voicebank.html?id=iirai-akatsuki",
     cover: "assets/img/covers/Iirai v3.png",
     website: "https://ilyaminineli.github.io/Iirai/",
@@ -157,7 +157,7 @@ const voicebanks = [
   {
     id: "eugene",
     name: "友人 (Eugene)",
-    version: "Generation 1",
+    version: "Gen1",
     type: "Japanese CVVC",
     language: "Japanese",
     range: "3 subbanks",
@@ -200,7 +200,7 @@ const voicebanks = [
   {
     id: "eugene-re",
     name: "友人RE (Eugene RE)",
-    version: "v2.0 · Generation 2",
+    version: "v2.0 · Gen2",
     type: "Japanese CVVC",
     language: "Japanese",
     range: "3 subbanks",

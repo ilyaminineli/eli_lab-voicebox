@@ -511,3 +511,19 @@ main p+p{margin-top:.8rem}
 img{max-width:100%;height:auto}
 .not-found{max-width:48rem;margin:2rem auto;padding:1rem;border:var(--border-thin)}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}}
+
+/* Framed skip-to-content link: hidden until reached by keyboard navigation. */
+.skip-link {
+  position: absolute;
+  top: 0.5rem;
+  left: 0.5rem;
+  z-index: 20;
+  padding: 0.65rem 0.9rem;
+  background: #f7f4ed;
+  color: #1a1a1a;
+  border: 2px solid #c7362d;
+  transform: translateY(-180%);
+}
+.skip-link:focus {
+  transform: translateY(0);
+}

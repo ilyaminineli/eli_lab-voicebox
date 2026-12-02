@@ -175,10 +175,10 @@ const voicebanks = [
         "Additional consonant variants and expressive extras",
       ],
       usage:
-        "Intended for Japanese singing with control over texture and articulation.",
+        "For Japanese singing, with control over texture and articulation.",
       recordingNotes:
         "Updated reclist optimisation by eikton and private enhanced base-model development by Yar / AI Singers support the new generation.",
-      license: "Release terms will be published with the 友人RE release.",
+      license: "License terms have not yet been published.",
     },
     gallery: [
       "assets/img/covers/eugene RE.png",
@@ -212,7 +212,7 @@ const voicebanks = [
       usage: "No usage information has been published.",
       recordingNotes:
         "Recording format, range and sample rate are not documented in the available materials.",
-      license: "License terms have not been published.",
+      license: "No license terms have been published.",
     },
     gallery: ["assets/img/covers/takismana.png"],
   },
@@ -239,8 +239,8 @@ const voicebanks = [
         "Experimental voicebank in development",
         "Technical specifications have not been published",
       ],
-      usage: "Usage information has not been published.",
-      recordingNotes: "Recording details are not yet available.",
+      usage: "No usage information has been published.",
+      recordingNotes: "No recording details have been published.",
       license: "License terms have not been published.",
     },
     gallery: ["assets/img/covers/SPIDER.png"],

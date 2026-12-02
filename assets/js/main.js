@@ -101,7 +101,7 @@ const voicebanks = [
       features: [
         "Release in preparation",
         "Part of the 茜音イーライ voicebank line",
-        "New voicebank recording",
+        "Recording for the new voicebank",
         "Technical specifications not yet available",
       ],
       usage:
@@ -302,7 +302,7 @@ const voicebanks = [
         "Release information is not yet available",
       ],
       usage: "Usage recommendations have not been published.",
-      recordingNotes: "Recording and technical details have not been published.",
+      recordingNotes: "Recording and technical details are not yet available.",
       license: "License terms are not yet available.",
     },
     gallery: ["assets/img/covers/hiroshi_nitta.png"],

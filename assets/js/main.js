@@ -308,9 +308,9 @@ const voicebanks = [
       "SPIDER v1.0 is a Japanese CVVC voicebank for UTAU and OpenUtau, with Romaji and Kana aliases and three configured pitch subbanks.",
     link: "voicebank.html?id=spider",
     cover: "assets/img/covers/SPIDER.png",
-    website: null,
+    website: "https://ilyaminineli.github.io/SPIDER/",
     wikiUrl: null,
-    wikiLabel: "Documentation not yet available",
+    wikiLabel: "SPIDER project documentation",
     wiki: {
       overview:
         "SPIDER is an experimental voicebank in development. Technical details are not yet available.",
@@ -494,6 +494,7 @@ function renderDetail() {
   const linkSet = [
     ["vb-wiki-link", vb.wikiUrl, vb.wikiLabel || "Wiki"],
     ["vb-release-link", vb.releaseUrl, "GitHub release"],
+    ["vb-project-link", vb.website, "Project site"],
     ["vb-bowlroll-link", vb.bowlrollUrl, "BowlRoll"],
     ["vb-archive-link", vb.relatedLinks?.[0], "JIHANKI archive"],
     ["vb-related-project-link", vb.relatedLinks?.[1], "Related voice project"],

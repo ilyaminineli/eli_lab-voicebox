@@ -407,6 +407,13 @@ function renderDetail() {
     const el = document.getElementById(id);
     if (el) el.textContent = value || "—";
   };
+  const setOptional = (id, value) => {
+    const el = document.getElementById(id);
+    if (!el) return;
+    el.textContent = value || "";
+    const row = el.closest("[data-optional-row]");
+    if (row) row.hidden = !value;
+  };
 
   set("vb-name", vb.name);
   set("vb-version", vb.version);
@@ -415,23 +422,23 @@ function renderDetail() {
   set("vb-range", vb.range);
   set("vb-status", vb.statusText);
   set("vb-desc", vb.description);
-  set("vb-engine", vb.engine);
-  set("vb-recording-method", vb.recordingMethod);
-  set("vb-encoding", vb.encoding);
-  set("vb-aliases", vb.aliases);
-  set("vb-recording-range", vb.recordingRange);
-  set("vb-optimum-range", vb.optimumRange);
-  set("vb-tempo", vb.optimumTempo);
-  set("vb-sample-format", vb.sampleFormat);
-  set("vb-sample-size", vb.approximateSampleSize);
-  set("vb-release-date", vb.releaseDate);
-  set("vb-package", vb.packageName);
-  set("vb-package-size", vb.packageSize);
-  set("vb-phonemizer", vb.phonemizer);
-  set("vb-text-encoding", vb.textEncoding);
-  set("vb-recommended-setup", vb.recommendedSetup);
-  set("vb-recommended-bass", vb.recommendedBassSetup);
-  set("vb-checksum", vb.checksum);
+  setOptional("vb-engine", vb.engine);
+  setOptional("vb-recording-method", vb.recordingMethod);
+  setOptional("vb-encoding", vb.encoding);
+  setOptional("vb-aliases", vb.aliases);
+  setOptional("vb-recording-range", vb.recordingRange);
+  setOptional("vb-optimum-range", vb.optimumRange);
+  setOptional("vb-tempo", vb.optimumTempo);
+  setOptional("vb-sample-format", vb.sampleFormat);
+  setOptional("vb-sample-size", vb.approximateSampleSize);
+  setOptional("vb-release-date", vb.releaseDate);
+  setOptional("vb-package", vb.packageName);
+  setOptional("vb-package-size", vb.packageSize);
+  setOptional("vb-phonemizer", vb.phonemizer);
+  setOptional("vb-text-encoding", vb.textEncoding);
+  setOptional("vb-recommended-setup", vb.recommendedSetup);
+  setOptional("vb-recommended-bass", vb.recommendedBassSetup);
+  setOptional("vb-checksum", vb.checksum);
 
   const coverImg = document.getElementById("vb-cover-img");
   if (coverImg) coverImg.src = vb.cover;
@@ -470,9 +477,10 @@ function renderDetail() {
 
   const recommended = document.getElementById("vb-recommended-resamplers");
   if (recommended) {
-    recommended.textContent = (vb.recommendedResamplers || []).join(" · ");
+    const names = (vb.recommendedResamplers || []).join(" · ");
+    recommended.textContent = names;
     const row = recommended.closest("[data-optional-row]");
-    if (row) row.hidden = !(vb.recommendedResamplers || []).length;
+    if (row) row.hidden = !names;
   }
 
   const downloadEl = document.getElementById("vb-download");

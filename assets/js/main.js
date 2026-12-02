@@ -145,6 +145,7 @@ const voicebanks = [
       recordingNotes: "Recording details are not yet available.",
       license: "No license terms are available.",
     },
+    relatedLinks: ["https://ilyaminineli.github.io/jihanki-site/"],
     gallery: [
       "assets/img/covers/Iirai v3.png",
       "https://raw.githubusercontent.com/ilyaminineli/Iirai/main/assets/promotional/%E8%8C%9C%E9%9F%B3%E3%82%A4%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%BB%E6%9A%81Official%20Art.png",
@@ -238,6 +239,7 @@ const voicebanks = [
         "Updated reclist optimisation by eikton and private enhanced base-model development by Yar / AI Singers support the new generation.",
       license: "License terms are not yet available.",
     },
+    relatedLinks: ["https://ilyaminineli.github.io/jihanki-site/"],
     gallery: [
       "assets/img/covers/eugene RE.png",
       "assets/img/covers/eugene.png",
@@ -322,6 +324,7 @@ const voicebanks = [
       recordingNotes: "Recording details are not yet available.",
       license: "License terms are not yet available.",
     },
+    relatedLinks: ["https://ilyaminineli.github.io/jihanki-site/"],
     gallery: ["assets/img/covers/SPIDER.png"],
   },
   {

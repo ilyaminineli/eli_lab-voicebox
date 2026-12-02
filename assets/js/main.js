@@ -2,14 +2,24 @@ const voicebanks = [
   {
     id: "iirai-v1",
     name: "イーライ (Iirai)",
-    version: "Original",
+    version: "v1.5 · Generation 1",
     type: "Japanese CVVC",
     language: "Japanese",
-    range: "Legacy — see original Wiki",
+    range: "C1–B7 · 1 subbank",
+    engine: "UTAU / OpenUtau",
+    recordingMethod: "Japanese CVVC",
+    encoding: "Not specified in the available release notes",
+    subbanks: [{"suffix":"_C4","range":"C1–B7"}],
+    releaseDate: "2026-03-02",
+    releaseUrl: "https://github.com/ilyaminineli/Iirai/releases/tag/%E3%82%A4%E3%83%BC%E3%83%A9%E3%82%A4",
+    bowlrollUrl: "https://bowlroll.net/file/349204",
+    packageName: "JPN.v_1.5.zip",
+    packageSize: "38,271,335 bytes (ZIP)",
+    technicalNote: "The C1–B7 range is the maintained project map; the public release notes do not list its endpoints.",
     status: "released",
     statusText: "Legacy / Archived",
     description:
-      "The original イーライ release, kept available for older projects and reference.",
+      "The original Japanese CVVC release, maintained as a separate download for older projects and reference.",
     link: "voicebank.html?id=iirai-v1",
     cover: "assets/img/covers/iirai_ver1.png",
     website: "https://ilyaminineli.github.io/Iirai/",
@@ -41,10 +51,22 @@ const voicebanks = [
   {
     id: "iirai-v2",
     name: "茜音イーライ (Akane Iirai)",
-    version: "Updated",
+    version: "Generation 2",
     type: "Japanese CVVC",
     language: "Japanese",
-    range: "G#3–D3",
+    range: "3 pitch layers",
+    engine: "UTAU / OpenUtau",
+    recordingMethod: "Japanese CVVC",
+    encoding: "Romaji-encoded; CVVC aliases",
+    subbanks: [{"suffix":"_A3","range":"G#3–B7"},{"suffix":"_F3","range":"D#3–G3"},{"suffix":"_C3","range":"C1–D3"}],
+    optimumTempo: "70–120 BPM",
+    releaseDate: "2026-03-13",
+    releaseUrl: "https://github.com/ilyaminineli/Iirai/releases/tag/%E8%8C%9C%E9%9F%B3%E3%82%A4%E3%83%BC%E3%83%A9%E3%82%A4",
+    bowlrollUrl: "https://bowlroll.net/file/350273",
+    packageName: "Akane_Iirai_JPN.zip",
+    packageSize: "105,058,603 bytes (ZIP)",
+    recommendedResamplers: ["TIPS","Moresampler","WORLDLINE-R"],
+    technicalNote: "The release notes confirm the three pitch labels. The per-subbank endpoints are the maintainer-confirmed map in the project's current technical specification.",
     status: "released",
     statusText: "Released",
     description:
@@ -81,14 +103,28 @@ const voicebanks = [
   {
     id: "iirai-akatsuki",
     name: "茜音イーライ・暁 (Akane Iirai · Akatsuki)",
-    version: "Upcoming",
-    type: "Japanese UTAU",
+    version: "v3.0 · Generation 3",
+    type: "Japanese CVVC",
     language: "Japanese",
-    range: "To be announced",
-    status: "upcoming",
-    statusText: "Upcoming",
+    range: "4 pitch layers",
+    engine: "UTAU / OpenUtau",
+    recordingMethod: "Japanese CVVC",
+    encoding: "Romaji-encoded; CVVC-aliased",
+    subbanks: [{"suffix":"_C4","range":"A#3–B7"},{"suffix":"_G3","range":"G3–A3"},{"suffix":"_F3","range":"D3–F#3"},{"suffix":"_C3","range":"C1–C#3"}],
+    sampleFormat: "44.1 kHz / 16-bit",
+    approximateSampleSize: "~500 MB (generation-manifest figure)",
+    releaseDate: "2026-10-05",
+    releaseUrl: "https://github.com/ilyaminineli/Iirai/releases/tag/%E8%8C%9C%E9%9F%B3%E3%82%A4%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%BB%E6%9A%81",
+    bowlrollUrl: "https://bowlroll.net/file/361799",
+    packageName: "AkaneIiraiAkatsuki.zip",
+    packageSize: "139,705,502 bytes (ZIP)",
+    recommendedResamplers: ["Moresampler","TIPS","WORLDLINE-R"],
+    recommendedBassSetup: "g-30 MG40 Mb20",
+    technicalNote: "The four ranges and sample specifications are recorded in the generation manifest committed with the v3.0 release. The ~500 MB figure is distinct from the compressed ZIP size.",
+    status: "released",
+    statusText: "Released · 2026-10-05",
     description:
-      "A new voicebank in the 茜音イーライ line. Recording and technical details are not yet available.",
+      "Generation 3 of the 茜音イーライ line, released as v3.0 with four Japanese CVVC pitch layers, additional samples and consonant releases.",
     link: "voicebank.html?id=iirai-akatsuki",
     cover: "assets/img/covers/Iirai v3.png",
     website: "https://ilyaminineli.github.io/Iirai/",
@@ -119,12 +155,22 @@ const voicebanks = [
   {
     id: "eugene",
     name: "友人 (Eugene)",
-    version: "Current",
+    version: "Generation 1",
     type: "Japanese CVVC",
     language: "Japanese",
-    range: "G#3–D3",
+    range: "3 subbanks",
+    engine: "UTAU / OpenUtau",
+    recordingMethod: "Japanese CVVC",
+    encoding: "Romaji-encoded; CVVC aliases",
+    subbanks: [{"suffix":"_A4","range":"G4–B7"},{"suffix":"_A3","range":"G#3–B7"},{"suffix":"F3","releaseLabel":"_F3","range":"C1–F#4"}],
+    optimumTempo: "70–120 BPM",
+    releaseDate: "2026-06-12",
+    releaseUrl: "https://github.com/ilyaminineli/eugene-utau/releases/tag/release",
+    bowlrollUrl: "https://bowlroll.net/file/354839",
+    recommendedResamplers: ["TIPS","Moresampler","WORLDLINE-R","wavtool4vcv"],
+    technicalNote: "The creator-confirmed specification records the third suffix as F3 (without an underscore); the public release summary labels it _F3. The original archive metadata is not tracked in the repository, so this spelling difference remains unresolved. The old aggregate range G#3–D3 is not a valid substitute for the three subbank ranges.",
     status: "released",
-    statusText: "Released",
+    statusText: "Released · 2026-06-12",
     description:
       "A Japanese CVVC voicebank with a warm, close tone and a slightly uncanny edge. It was assembled from preserved fragments and reconstructed phonemes, then processed extensively.",
     link: "voicebank.html?id=eugene",
@@ -152,12 +198,24 @@ const voicebanks = [
   {
     id: "eugene-re",
     name: "友人RE (Eugene RE)",
-    version: "Upcoming",
+    version: "v2.0 · Generation 2",
     type: "Japanese CVVC",
     language: "Japanese",
-    range: "To be announced",
-    status: "upcoming",
-    statusText: "05 Nov 2026",
+    range: "3 subbanks",
+    engine: "UTAU / OpenUtau",
+    recordingMethod: "Japanese CVVC",
+    encoding: "Romaji-encoded",
+    subbanks: [{"suffix":"_G4","range":"F4–B7"},{"suffix":"_F3","range":"D#3–E4"},{"suffix":"_B2","range":"C1–D3"}],
+    sampleFormat: "44.1 kHz / 16-bit",
+    approximateSampleSize: "~500 MB",
+    releaseDate: "2026-10-05",
+    releaseUrl: "https://github.com/ilyaminineli/eugene-utau/releases/tag/%E5%8F%8B%E4%BA%BARE",
+    bowlrollUrl: "https://bowlroll.net/file/361801",
+    recommendedResamplers: ["Moresampler","TIPS","WORLDLINE-R"],
+    recommendedSetup: "OpenUtau 0.10+ · Windows/Linux · 4 GB+ RAM",
+    technicalNote: "Subbank suffixes and ranges are confirmed against the v2.0 package's character.yaml and readme.txt. Audio folder names omit the leading underscore; the table uses the configured metadata suffixes.",
+    status: "released",
+    statusText: "Released · 2026-10-05",
     description:
       "The second-generation 友人 voicebank, with an expanded recording set and a revised technical foundation.",
     link: "voicebank.html?id=eugene-re",
@@ -188,14 +246,16 @@ const voicebanks = [
   {
     id: "takismana",
     name: "タキスマナ (Takismana)",
-    version: "V1",
-    type: "Voicebank",
-    language: "Japanese",
-    range: "Details are not yet available",
-    status: "upcoming",
-    statusText: "Details not yet available",
+    version: "Archive reference",
+    type: "UTAU voicebank",
+    language: "Not documented",
+    range: "Not documented",
+    relatedLinks: ["https://ilyaminineli.github.io/jihanki-site/","https://ilyaminineli.github.io/SPIDER/"],
+    technicalNote: "No authoritative Takismana voicebank manual or package specification was present in the supplied sources. Do not infer language, format, sample rate or pitch range from the JIHANKI media credits.",
+    status: "archived",
+    statusText: "Earlier recording · Archive",
     description:
-      "Takismana is listed in the eli_lab voicebank catalog. Technical details and license terms are not yet available.",
+      "An earlier UTAU voicebank represented in the JIHANKI archive. The linked sources establish its use in recorded work and its role as SPIDER's voice provider, but do not publish its recording format or pitch ranges.",
     link: "voicebank.html?id=takismana",
     cover: "assets/img/covers/takismana.png",
     website: null,
@@ -219,14 +279,33 @@ const voicebanks = [
   {
     id: "spider",
     name: "SPIDER",
-    version: "Upcoming",
-    type: "Experimental Voicebank",
-    language: "To be announced",
-    range: "To be announced",
-    status: "upcoming",
-    statusText: "Upcoming",
+    version: "v1.0",
+    type: "Japanese CVVC",
+    language: "Japanese",
+    range: "3 configured subbanks",
+    engine: "UTAU / OpenUtau",
+    recordingMethod: "Japanese CVVC",
+    encoding: "Romaji-encoded",
+    aliases: "CVVC and Kana",
+    subbanks: [{"suffix":"_A4","range":"G4–B7"},{"suffix":"_A3","range":"G#3–B7"},{"suffix":"_F3","range":"C1–F#4"}],
+    recordingRange: "F2–D3 (manual)",
+    optimumRange: "C#2–A3 (manual)",
+    optimumTempo: "80–150 BPM (manual)",
+    phonemizer: "Japanese Presamp (OpenUtau)",
+    textEncoding: "Shift-JIS",
+    approximateSampleSize: "~500 MB installed-size estimate; not independently measured",
+    packageName: "SPIDER.zip",
+    packageSize: "57,145,747 bytes (about 54.5 MiB compressed)",
+    releaseDate: "2026-10-05",
+    releaseUrl: "https://github.com/ilyaminineli/SPIDER/releases/tag/Release",
+    bowlrollUrl: "https://bowlroll.net/file/361798",
+    checksum: "SHA-256 3d84cd9e13e0dd9fbbe2a530848993eb820ec87a2f62250d0c6efe2f7a057f10",
+    recommendedResamplers: ["Moresampler","TIPS","WORLDLINE-R"],
+    technicalNote: "The three subbank ranges come from character.yaml. The manual's recording range, optimum range and 80–150 BPM tempo are separate whole-bank fields. Sample rate and bit depth are not verified because WAV headers were not supplied.",
+    status: "released",
+    statusText: "Released · 2026-10-05",
     description:
-      "SPIDER is an experimental voicebank in development. Its format, language and release details have not been announced.",
+      "SPIDER v1.0 is a Japanese CVVC voicebank for UTAU and OpenUtau, with Romaji and Kana aliases and three configured pitch subbanks.",
     link: "voicebank.html?id=spider",
     cover: "assets/img/covers/SPIDER.png",
     website: null,
@@ -315,7 +394,7 @@ function renderVoicebanks() {
   grid.innerHTML = voicebanks
     .map(
       (v) =>
-        `<a href="${v.link}" class="voicebank-card"><div style="margin-bottom:1rem;text-align:center;"><img src="${v.cover}" alt="${v.name} cover" style="max-width:100%;height:auto;border:1px solid #1a1a1a;aspect-ratio:1;object-fit:cover;"></div><div class="card-header"><h2>${v.name}</h2><span class="version">${v.version}</span><span class="status-badge status-${v.status}">${v.statusText}</span></div><div class="card-meta"><span>Type: ${v.type}</span><span>Language: ${v.language}</span><span>Range: ${v.range}</span></div><p class="card-desc">${v.description}</p></a>`,
+        `<a href="${v.link}" class="voicebank-card"><div style="margin-bottom:1rem;text-align:center;"><img src="${v.cover}" alt="${v.name} cover" style="max-width:100%;height:auto;border:1px solid #1a1a1a;aspect-ratio:1;object-fit:cover;"></div><div class="card-header"><h2>${v.name}</h2><span class="version">${v.version}</span><span class="status-badge status-${v.status}">${v.statusText}</span></div><div class="card-meta"><span>Type: ${v.type}</span><span>Language: ${v.language}</span><span>Pitch map: ${v.range}</span></div><p class="card-desc">${v.description}</p></a>`,
     )
     .join("");
 }
@@ -328,6 +407,7 @@ function renderDetail() {
     const el = document.getElementById(id);
     if (el) el.textContent = value || "—";
   };
+
   set("vb-name", vb.name);
   set("vb-version", vb.version);
   set("vb-type", vb.type);
@@ -335,32 +415,91 @@ function renderDetail() {
   set("vb-range", vb.range);
   set("vb-status", vb.statusText);
   set("vb-desc", vb.description);
+  set("vb-engine", vb.engine);
+  set("vb-recording-method", vb.recordingMethod);
+  set("vb-encoding", vb.encoding);
+  set("vb-aliases", vb.aliases);
+  set("vb-recording-range", vb.recordingRange);
+  set("vb-optimum-range", vb.optimumRange);
+  set("vb-tempo", vb.optimumTempo);
+  set("vb-sample-format", vb.sampleFormat);
+  set("vb-sample-size", vb.approximateSampleSize);
+  set("vb-release-date", vb.releaseDate);
+  set("vb-package", vb.packageName);
+  set("vb-package-size", vb.packageSize);
+  set("vb-phonemizer", vb.phonemizer);
+  set("vb-text-encoding", vb.textEncoding);
+  set("vb-recommended-setup", vb.recommendedSetup);
+  set("vb-recommended-bass", vb.recommendedBassSetup);
+  set("vb-checksum", vb.checksum);
+
   const coverImg = document.getElementById("vb-cover-img");
   if (coverImg) coverImg.src = vb.cover;
   set("vb-overview", vb.wiki?.overview);
   set("vb-usage", vb.wiki?.usage);
   set("vb-recording", vb.wiki?.recordingNotes);
   set("vb-license", vb.wiki?.license);
+
   const featuresEl = document.getElementById("vb-features");
-  if (featuresEl)
+  if (featuresEl) {
     featuresEl.innerHTML = (vb.wiki?.features || [])
       .map((f) => `<li>${f}</li>`)
       .join("");
+  }
+
+  const subbankSection = document.getElementById("vb-subbank-section");
+  const subbankBody = document.getElementById("vb-subbanks");
+  if (subbankSection && subbankBody) {
+    const rows = vb.subbanks || [];
+    subbankSection.hidden = rows.length === 0;
+    subbankBody.innerHTML = rows
+      .map((bank) => {
+        const label = bank.releaseLabel
+          ? `${bank.suffix} (release summary: ${bank.releaseLabel})`
+          : bank.suffix;
+        return `<tr><th scope="row">${label}</th><td>${bank.range}</td></tr>`;
+      })
+      .join("");
+  }
+
+  const note = document.getElementById("vb-technical-note");
+  if (note) {
+    note.textContent = vb.technicalNote || "";
+    note.hidden = !vb.technicalNote;
+  }
+
+  const recommended = document.getElementById("vb-recommended-resamplers");
+  if (recommended) {
+    recommended.textContent = (vb.recommendedResamplers || []).join(" · ");
+    const row = recommended.closest("[data-optional-row]");
+    if (row) row.hidden = !(vb.recommendedResamplers || []).length;
+  }
+
   const downloadEl = document.getElementById("vb-download");
   if (downloadEl) {
-    downloadEl.href = vb.website ? `${vb.website}/releases` : "#";
-    downloadEl.textContent = vb.website
-      ? "Open Repository / Releases"
+    downloadEl.href = vb.releaseUrl || (vb.website ? `${vb.website}/releases` : "#");
+    downloadEl.textContent = vb.releaseUrl || vb.website
+      ? "Open Release / Repository"
       : "Documentation not yet available";
   }
-  const wikiLink = document.getElementById("vb-wiki-link");
-  if (wikiLink) {
-    wikiLink.hidden = !vb.wikiUrl;
-    if (vb.wikiUrl) {
-      wikiLink.href = vb.wikiUrl;
-      wikiLink.textContent = vb.wikiLabel || "Wiki";
+
+  const linkSet = [
+    ["vb-wiki-link", vb.wikiUrl, vb.wikiLabel || "Wiki"],
+    ["vb-release-link", vb.releaseUrl, "GitHub release"],
+    ["vb-bowlroll-link", vb.bowlrollUrl, "BowlRoll"],
+    ["vb-archive-link", vb.relatedLinks?.[0], "JIHANKI archive"],
+    ["vb-related-project-link", vb.relatedLinks?.[1], "Related voice project"],
+  ];
+  for (const [id, url, label] of linkSet) {
+    const link = document.getElementById(id);
+    if (!link) continue;
+    link.hidden = !url;
+    if (url) {
+      link.href = url;
+      link.textContent = label;
     }
   }
+
   const galleryEl = document.getElementById("vb-gallery");
   if (galleryEl && vb.gallery?.length) {
     galleryEl.innerHTML = `<div class="vb-gallery-scroll"><button class="vb-gallery-btn vb-gallery-btn-left" aria-label="Previous image">‹</button><div class="vb-gallery-track">${vb.gallery.map((src) => `<div class="vb-gallery-item"><img src="${src}" alt="${vb.name} image"><div class="vb-gallery-caption">${vb.name}</div></div>`).join("")}</div><button class="vb-gallery-btn vb-gallery-btn-right" aria-label="Next image">›</button></div>`;

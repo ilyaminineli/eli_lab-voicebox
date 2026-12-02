@@ -26,9 +26,9 @@ const voicebanks = [
         "Legacy artwork and documentation retained",
       ],
       usage:
-        "Use this release when reproducing older projects or studying the original Iirai voicebank. For the current revision, use Akane Iirai.",
+        "Use this release for older projects or when referring to the original Iirai. The updated version is listed as Akane Iirai.",
       recordingNotes:
-        "Historical technical details should be taken from the original release materials and Wiki rather than the Akane Iirai manual.",
+        "For technical details of this version, refer to the original release materials and Wiki. The Akane Iirai manual covers the updated version.",
       license: "See the original release documentation and repository terms.",
     },
     gallery: [
@@ -102,7 +102,7 @@ const voicebanks = [
         "Upcoming release",
         "Part of the 茜音イーライ voicebank line",
         "New recording / voicebank configuration",
-        "Technical specifications to be announced",
+        "Technical specifications not yet published",
       ],
       usage:
         "Release information and recommended usage will be added when the voicebank is published.",
@@ -207,7 +207,7 @@ const voicebanks = [
       features: [
         "Metadata pending",
         "Documentation pending",
-        "Release information pending",
+        "Release information not yet published",
       ],
       usage: "No usage information has been published.",
       recordingNotes:
@@ -265,10 +265,10 @@ const voicebanks = [
       overview:
         "ネラミ (Nerami) is an in-production eli_lab voicebank. This catalog entry will be expanded with confirmed technical and character information as the project develops.",
       features: [
-        "In-production voicebank",
+        "Voicebank in production",
         "Japanese vocal synthesis",
-        "New character / voicebank project",
-        "Technical specifications pending",
+        "Voicebank project in development",
+        "Technical specifications not yet published",
       ],
       usage: "Usage recommendations will be documented with the release.",
       recordingNotes: "Recording and technical details are not published yet.",

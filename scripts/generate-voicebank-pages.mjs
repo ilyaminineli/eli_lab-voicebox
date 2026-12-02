@@ -6,7 +6,7 @@ const root = new URL("../", import.meta.url);
 const base = "https://ilyaminineli.github.io/eli_lab-voicebox/";
 const source = await readFile(new URL("assets/js/main.js", root), "utf8");
 const start = source.indexOf("const voicebanks = [");
-const end = source.indexOf("\\nfunction renderVoicebanks", start);
+const end = source.indexOf("\nfunction renderVoicebanks", start);
 if (start < 0 || end < 0) throw new Error("Could not locate the voicebank data array in assets/js/main.js");
 const data = source.slice(start + "const voicebanks = ".length, end).trim().replace(/;$/, "");
 const voicebanks = Function('"use strict"; return (' + data + ')')();

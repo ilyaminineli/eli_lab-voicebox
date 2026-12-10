@@ -556,15 +556,25 @@ function renderVoicebanks() {
   const grid = document.getElementById("voicebank-grid");
   if (!grid) return;
   grid.innerHTML = voicebanks
-    .map(
-      (v) => `
-    <a href="${escapeHTML(v.link)}" class="voicebank-card">
-      <img src="${escapeHTML(v.cover)}" alt="${escapeHTML(v.name)} cover" loading="lazy" decoding="async" style="width:100%;max-width:100%;aspect-ratio:1;object-fit:cover;">
-      <div class="card-header"><h2>${escapeHTML(v.name)}</h2><span class="version">${escapeHTML(v.version)}</span><span class="status-badge status-${escapeHTML(v.status)}">${escapeHTML(v.statusText)}</span></div>
-      <div class="card-meta"><span>Type: ${escapeHTML(v.type)}</span><span>Language: ${escapeHTML(v.language)}</span><span>Pitch map: ${escapeHTML(v.range)}</span></div>
-      <p class="card-desc">${escapeHTML(v.description)}</p>
-    </a>`,
-    )
+    .map((v) => {
+      const meta = [
+        ["Type", v.type],
+        ["Language", v.language],
+        ["Pitch map", v.range],
+      ].filter(([, value]) => value !== null && value !== undefined && String(value).trim());
+
+      return `
+        <a href="${escapeHTML(v.link)}" class="voicebank-card">
+          <img src="${escapeHTML(v.cover)}" alt="${escapeHTML(v.name)} cover" loading="lazy" decoding="async" style="width:100%;max-width:100%;aspect-ratio:1;object-fit:cover;">
+          <div class="card-header">
+            <h2>${escapeHTML(v.name)}</h2>
+            <span class="version">${escapeHTML(v.version)}</span>
+            <span class="status-badge status-${escapeHTML(v.status)}">${escapeHTML(v.statusText)}</span>
+          </div>
+          ${meta.length ? `<div class="card-meta">${meta.map(([label, value]) => `<span>${escapeHTML(label)}: ${escapeHTML(value)}</span>`).join("")}</div>` : ""}
+          <p class="card-desc">${escapeHTML(v.description)}</p>
+        </a>`;
+    })
     .join("");
 }
 

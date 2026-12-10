@@ -601,6 +601,15 @@ function renderDetail() {
   set("vb-range", vb.range);
   set("vb-status", vb.statusText);
   set("vb-desc", vb.description);
+  const creditNode = document.getElementById("vb-credits");
+  if (creditNode) {
+    const creditLines = vb.credits
+      ? [vb.credits.primary, vb.credits.secondary].filter(Boolean)
+      : [];
+    creditNode.textContent = creditLines.join("\\n");
+    const creditRow = creditNode.closest("[data-optional-row]");
+    if (creditRow) creditRow.hidden = !creditLines.length;
+  }
   setOptional("vb-engine", vb.engine);
   setOptional("vb-recording-method", vb.recordingMethod);
   setOptional("vb-encoding", vb.encoding);
@@ -608,18 +617,18 @@ function renderDetail() {
   setOptional("vb-pitch-configuration", vb.pitchConfiguration);
   setOptional("vb-genre", vb.genre);
   setOptional("vb-credits", vb.credits);
-  setOptional("vb-recording-range", vb.recordingRange);
+  // Detailed bank-specific ranges remain on the individual project pages.
 
   setOptional("vb-tempo", vb.optimumTempo);
   setOptional("vb-sample-format", vb.sampleFormat);
 
-  setOptional("vb-release-date", vb.releaseDate);
-  setOptional("vb-package", vb.packageName);
-  setOptional("vb-package-size", vb.packageSize);
-  setOptional("vb-phonemizer", vb.phonemizer);
 
-  setOptional("vb-recommended-setup", vb.recommendedSetup);
-  setOptional("vb-recommended-bass", vb.recommendedBassSetup);
+
+
+
+
+
+
 
   const cover = document.getElementById("vb-cover-img");
   if (cover) {

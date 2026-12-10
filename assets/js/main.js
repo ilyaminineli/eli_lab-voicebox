@@ -14,7 +14,7 @@ const voicebanks = [
     range: "C1–B7 · 1 subbank",
     engine: "UTAU / OpenUtau",
     recordingMethod: "Japanese CVVC",
-    encoding: "Not specified in the available release notes",
+    // Encoding is omitted because the available release notes do not specify it.
     subbanks: [{ suffix: "_C4", range: "C1–B7" }],
     releaseDate: "2025-03-02",
     releaseUrl:
@@ -156,7 +156,7 @@ const voicebanks = [
     status: "released",
     statusText: "Released · 2026-10-05",
     description:
-      "Gen3 of the 茜音イーライ line, released as v3.0 with four Japanese CVVC pitch layers, additional samples and consonant releases.",
+      "Third generation of the 茜音イーライ line. v3.0 has four Japanese CVVC pitch layers, additional samples and consonant releases.",
     link: "voicebank.html?id=iirai-akatsuki",
     cover: "assets/img/covers/Iirai v3.png",
     website: "https://ilyaminineli.github.io/Iirai/",
@@ -165,12 +165,10 @@ const voicebanks = [
     wikiLabel: "Iirai Wiki / Character Reference",
     wiki: {
       overview:
-        "茜音イーライ・暁 is a new voicebank in the 茜音イーライ line. Technical specifications have not yet been published.",
+        "茜音イーライ・暁 is the third voicebank in the 茜音イーライ line. Its v3.0 release and technical specifications are documented above.",
       features: [
-        "Release in preparation",
-        "Part of the 茜音イーライ voicebank line",
-        "Recording for the new voicebank",
-        "Technical specifications not yet available",
+        "Four Japanese CVVC pitch layers",
+        "Additional samples and consonant releases",
       ],
       // usage: "Release information and usage notes are not yet available.",
       // recordingNotes: "Recording details are not yet available.",
@@ -220,7 +218,7 @@ const voicebanks = [
     status: "released",
     statusText: "Released · 2026-06-12",
     description:
-      "A Japanese CVVC voicebank with a warm, close tone and a slightly uncanny edge. It was assembled from preserved fragments and reconstructed phonemes, then processed extensively.",
+      "Japanese CVVC voicebank with a warm, close tone and a slightly uncanny edge, assembled from preserved fragments and reconstructed phonemes.",
     link: "voicebank.html?id=eugene",
     cover: "assets/img/covers/eugene.png",
     website: "https://ilyaminineli.github.io/eugene-utau/",
@@ -276,7 +274,7 @@ const voicebanks = [
     status: "released",
     statusText: "Released · 2026-10-05",
     description:
-      "The second-generation 友人 voicebank, with an expanded recording set and a revised technical foundation.",
+      "Second-generation 友人 voicebank with an expanded Japanese CVVC recording set.",
     link: "voicebank.html?id=eugene-re",
     cover: "assets/img/covers/eugene RE.png",
     website: "https://ilyaminineli.github.io/eugene-utau/",
@@ -292,9 +290,9 @@ const voicebanks = [
         "Additional consonant variants and expressive extras",
       ],
       usage:
-        "For Japanese singing, with control over texture and articulation.",
+        "For Japanese singing, with added control over texture and articulation.",
       recordingNotes:
-        "Updated reclist optimisation by eikton and private enhanced base-model development by Yar / AI Singers support the new generation.",
+        "The reclist was updated by eikton. Yar / AI Singers supported private development of the enhanced base model.",
       license:
         "Free for non-commercial voicebank use; contact the creator for commercial use. Character merchandise and logos require permission from creator and illustrator.",
     },
@@ -340,7 +338,7 @@ const voicebanks = [
     status: "released",
     statusText: "Released · 2026-04-12",
     description:
-      "Takismana v1.0 is a Japanese monopitch CVVC voicebank for UTAU, described as a clear, expressive voice suited to both introspective and confident singing.",
+      "Japanese monopitch CVVC voicebank for UTAU. The character profile describes a clear, expressive voice suited to both introspective and confident singing.",
     link: "voicebank.html?id=takismana",
     cover: "assets/img/covers/takismana.png",
     website: null,
@@ -348,18 +346,18 @@ const voicebanks = [
     wikiLabel: "Takismana UTAU Wiki",
     wiki: {
       overview:
-        "Takismana (タキスマナ) is a Japanese UTAU voicebank and a fictional spaceship pilot of presumed alien origin. Her voice is described as clear and expressive, with soft, introspective tones as well as strong, confident ones and a subtle otherworldly resonance. Her character profile describes a cool-headed, warm-hearted pilot with a sarcastic streak, accompanied by her glass-spider co-pilot Garasu Kumo (ガラス蜘蛛).",
+        "Takismana (タキスマナ) is a Japanese UTAU voicebank. The character is a spaceship pilot of presumed alien origin, accompanied by her glass-spider co-pilot Garasu Kumo (ガラス蜘蛛). Her profile describes her as cool-headed and warm-hearted, with a sarcastic streak.",
       features: [
         "Japanese CVVC reclist; Romaji-encoded with Kana aliases",
-        "Monopitch recording; published range F3–D4",
+        "Monopitch recording; Wiki Range field: F3–D4",
         "Optimum range C#3–A4; tempo 80–150 BPM",
         "Genre listed as Any",
-        "Character profile: female, 39 years old, 175 cm; spaceship pilot accompanied by Garasu Kumo",
+        "Character profile: 39 years old, 175 cm; spaceship pilot accompanied by Garasu Kumo",
       ],
       usage:
-        "Published genre: Any. The Wiki lists an optimum range of C#3–A4 and a tempo range of 80–150 BPM. It does not name a preferred resampler or phonemizer.",
+        "The Wiki lists Genre as Any, an optimum range of C#3–A4 and a tempo range of 80–150 BPM. It does not specify a preferred resampler or phonemizer.",
       recordingNotes:
-        "Japanese CVVC reclist, Romaji-encoded with Kana aliases, and a monopitch configuration. The Wiki's Range field is F3–D4. Julia Baranyuk is credited as creator and voice provider; Ilya Minin (Eli) as co-creator and illustrator; eikton for OTO / technical work. Sample rate and bit depth are not stated.",
+        "Japanese CVVC reclist, Romaji input with Kana aliases, and a monopitch configuration. The Wiki lists F3–D4 in its Range field. Julia Baranyuk is credited as creator and voice provider; Ilya Minin (Eli) as co-creator and illustrator; eikton for OTO / technical work. Sample rate and bit depth are not specified in the available source.",
       license:
         "R-18 content is allowed. Commercial use of the voicebank and of the character: contact the creator. The listed terms also apply to derivative characters / voices. The full terms of use are available by contacting the creator.",
     },
@@ -409,7 +407,7 @@ const voicebanks = [
     status: "released",
     statusText: "Released · 2026-10-05",
     description:
-      "SPIDER v1.0 is a Japanese CVVC voicebank for UTAU and OpenUtau, with Romaji and Kana aliases and three configured pitch subbanks.",
+      "Japanese CVVC voicebank for UTAU and OpenUtau, with Romaji input, Kana aliases and three configured pitch subbanks.",
     link: "voicebank.html?id=spider",
     cover: "assets/img/covers/SPIDER.png",
     website: "https://ilyaminineli.github.io/SPIDER/",
@@ -440,23 +438,13 @@ const voicebanks = [
     status: "production",
     statusText: "Pending",
     description:
-      "A voicebank in production. Recording, technical specifications and release details have not yet been published.",
+      "Voicebank in production.",
     link: "voicebank.html?id=nerami",
     cover: "assets/img/covers/nerami.png",
     website: null,
     wikiUrl: null,
-    wikiLabel: "Documentation not yet available",
     wiki: {
-      overview:
-        "ネラミ (Nerami) is an eli_lab voicebank in production. Technical and character details are not yet available.",
-      features: [
-        "In production",
-        "Japanese vocal synthesis",
-        "Voicebank in production",
-        "Technical specifications are not yet available",
-      ],
-      usage: "Usage recommendations are not yet available.",
-      recordingNotes: "Recording and technical details are not yet available.",
+      overview: "ネラミ (Nerami) is an eli_lab voicebank in production.",
       license:
         "Free for non-commercial voicebank use; contact the creator for commercial use. Character merchandise and logos require permission from creator and illustrator.",
     },
@@ -472,23 +460,13 @@ const voicebanks = [
     status: "production",
     statusText: "Pending",
     description:
-      "A voicebank in production. Character, recording format and release details have not yet been published.",
+      "Voicebank in production.",
     link: "voicebank.html?id=hiroshi-nitta",
     cover: "assets/img/covers/hiroshi_nitta.png",
     website: null,
     wikiUrl: null,
-    wikiLabel: "Documentation not yet available",
     wiki: {
-      overview:
-        "新田 弘 (Hiroshi Nitta) is an eli_lab voicebank in production. Technical details are not yet available.",
-      features: [
-        "Voicebank in production",
-        "In production",
-        "Technical specifications are not yet available",
-        "Release information is not yet available",
-      ],
-      usage: "Usage recommendations are not yet available.",
-      recordingNotes: "Recording and technical details are not yet available.",
+      overview: "新田 弘 (Hiroshi Nitta) is an eli_lab voicebank in production.",
       license:
         "Free for non-commercial voicebank use; contact the creator for commercial use. Character merchandise and logos require permission from creator and illustrator.",
     },

@@ -407,7 +407,7 @@ const voicebanks = [
     language: "Japanese",
     range: "To be announced",
     status: "production",
-    statusText: "In Production",
+    statusText: "Pending",
     description:
       "A voicebank in production. Recording, technical specifications and release details have not yet been published.",
     link: "voicebank.html?id=nerami",
@@ -439,7 +439,7 @@ const voicebanks = [
     language: "Japanese",
     range: "To be announced",
     status: "production",
-    statusText: "In Production",
+    statusText: "Pending",
     description:
       "A voicebank in production. Character, recording format and release details have not yet been published.",
     link: "voicebank.html?id=hiroshi-nitta",

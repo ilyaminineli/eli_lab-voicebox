@@ -602,6 +602,28 @@ function renderDetail() {
     const row = el?.closest("[data-optional-row]");
     if (row) row.hidden = !hasRenderableValue(value);
   };
+  const setOptionalSection = (id, value) => {
+    const el = document.getElementById(id);
+    if (!el) return;
+    const isUnpublishedNote =
+      vb.status !== "production" &&
+      /not yet available|not available/i.test(String(value || ""));
+    const visible = hasRenderableValue(value) && !isUnpublishedNote;
+    el.textContent = visible ? String(value).trim() : "";
+    el.hidden = !visible;
+    const heading =
+      document.getElementById(id + "-heading") ||
+      (el.previousElementSibling?.tagName === "H2" ? el.previousElementSibling : null);
+    if (heading) heading.hidden = !visible;
+  };
+  const setOptional = (id, value) => {
+    const el = document.getElementById(id);
+    if (!el) return;
+    const visible = hasRenderableValue(value);
+    el.textContent = visible ? String(value).trim() : "";
+    const row = el.closest("[data-optional-row]");
+    if (row) row.hidden = !visible;
+  };
 
   set("vb-name", vb.name);
   set("vb-version", vb.version);

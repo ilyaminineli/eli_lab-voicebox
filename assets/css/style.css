@@ -562,7 +562,6 @@ img {
 .credit-lines { white-space: pre-line; }
 @media (max-width: 480px) {
   body { padding: max(0.75rem, 3vw); }
-  body::before { top: max(0.75rem, 3vw); right: max(0.75rem, 3vw); bottom: max(0.75rem, 3vw); left: max(0.75rem, 3vw); }
   .vb-gallery-btn { width: 1.9rem; height: 1.9rem; }
   .vb-gallery-scroll { gap: 0.35rem; }
   .site-inner { min-height: calc(100vh - 2 * var(--frame-offset)); }

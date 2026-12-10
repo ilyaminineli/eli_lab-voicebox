@@ -472,6 +472,12 @@ const voicebanks = [
   },
 ];
 
+const hasCatalogueValue = (value) => {
+  if (value === null || value === undefined) return false;
+  const normalized = String(value).trim();
+  return normalized !== "" && !/^(?:[-–—―]|n\/?a)$/i.test(normalized);
+};
+
 const escapeHTML = (value) =>
   String(value ?? "").replace(
     /[&<>"']/g,
@@ -561,7 +567,8 @@ function renderVoicebanks() {
         ["Type", v.type],
         ["Language", v.language],
         ["Pitch map", v.range],
-      ].filter(([, value]) => value !== null && value !== undefined && String(value).trim());
+      ].filter(([, value]) => hasCatalogueValue(value));
+      const summary = hasCatalogueValue(v.description) ? v.description : "";
 
       return `
         <a href="${escapeHTML(v.link)}" class="voicebank-card">
@@ -572,7 +579,7 @@ function renderVoicebanks() {
             <span class="status-badge status-${escapeHTML(v.status)}">${escapeHTML(v.statusText)}</span>
           </div>
           ${meta.length ? `<div class="card-meta">${meta.map(([label, value]) => `<span>${escapeHTML(label)}: ${escapeHTML(value)}</span>`).join("")}</div>` : ""}
-          <p class="card-desc">${escapeHTML(v.description)}</p>
+          ${summary ? `<p class="card-desc">${escapeHTML(summary)}</p>` : ""}
         </a>`;
     })
     .join("");

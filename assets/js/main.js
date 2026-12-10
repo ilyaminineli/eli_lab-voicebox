@@ -582,16 +582,34 @@ function renderDetail() {
     return;
   }
   applyVoicebankMetadata(vb);
+  const hasRenderableValue = (value) => {
+    if (value === null || value === undefined) return false;
+    const normalized = String(value).trim();
+    return normalized !== "" && !/^(?:[-–—―]|n\/?a)$/i.test(normalized);
+  };
   const set = (id, value) => {
     const el = document.getElementById(id);
-    if (el) el.textContent = value || "—";
+    if (el) el.textContent = hasRenderableValue(value) ? String(value) : "—";
   };
   const setOptional = (id, value) => {
     const el = document.getElementById(id);
     if (!el) return;
-    el.textContent = value || "";
+    const visible = hasRenderableValue(value);
+    el.textContent = visible ? String(value).trim() : "";
     const row = el.closest("[data-optional-row]");
-    if (row) row.hidden = !value;
+    if (row) row.hidden = !visible;
+  };
+  const setOptionalSection = (id, value) => {
+    const el = document.getElementById(id);
+    if (!el) return;
+    const isUnpublishedNote =
+      vb.status !== "production" &&
+      /not yet available|not available/i.test(String(value || ""));
+    const visible = hasRenderableValue(value) && !isUnpublishedNote;
+    el.textContent = visible ? String(value).trim() : "";
+    el.hidden = !visible;
+    const heading = el.previousElementSibling;
+    if (heading?.tagName === "H2") heading.hidden = !visible;
   };
 
   set("vb-name", vb.name);
@@ -606,7 +624,7 @@ function renderDetail() {
     const creditLines = vb.credits
       ? [vb.credits.primary, vb.credits.secondary].filter(Boolean)
       : [];
-    creditNode.textContent = creditLines.join("\\n");
+    creditNode.textContent = creditLines.join("\n");
     const creditRow = creditNode.closest("[data-optional-row]");
     if (creditRow) creditRow.hidden = !creditLines.length;
   }
@@ -636,24 +654,14 @@ function renderDetail() {
     cover.alt = `${vb.name} cover artwork`;
     cover.loading = "eager";
   }
-  const hideUnpublished = (id, value) => {
-    const node = document.getElementById(id);
-    const heading = node?.previousElementSibling;
-    const unavailable = /not yet available|not available/i.test(value || "") && vb.status !== "production";
-    if (node) node.hidden = unavailable;
-    if (heading?.tagName === "H2") heading.hidden = unavailable;
-  };
-  hideUnpublished("vb-overview", vb.wiki?.overview);
-  hideUnpublished("vb-usage", vb.wiki?.usage);
-  hideUnpublished("vb-recording", vb.wiki?.recordingNotes);
-  hideUnpublished("vb-license", vb.wiki?.license);
-  set("vb-overview", vb.wiki?.overview);
-  set("vb-usage", vb.wiki?.usage);
-  set("vb-recording", vb.wiki?.recordingNotes);
-  set("vb-license", vb.wiki?.license);
+  setOptionalSection("vb-overview", vb.wiki?.overview);
+  setOptionalSection("vb-usage", vb.wiki?.usage);
+  setOptionalSection("vb-recording", vb.wiki?.recordingNotes);
+  setOptionalSection("vb-license", vb.wiki?.license);
 
   const visibleFeatures = (vb.wiki?.features || []).filter((item) =>
-    vb.status === "production" || !/not yet available|not available/i.test(item)
+    hasRenderableValue(item) &&
+    (vb.status === "production" || !/not yet available|not available/i.test(item))
   );
   const featureHeading = document.getElementById("vb-features")?.previousElementSibling;
   if (featureHeading?.tagName === "H2") featureHeading.hidden = visibleFeatures.length === 0;
@@ -685,10 +693,12 @@ function renderDetail() {
 
   const recommended = document.getElementById("vb-recommended-resamplers");
   if (recommended) {
-    const names = (vb.recommendedResamplers || []).join(" · ");
+    const names = (vb.recommendedResamplers || [])
+      .filter(hasRenderableValue)
+      .join(" · ");
     recommended.textContent = names;
     const row = recommended.closest("[data-optional-row]");
-    if (row) row.hidden = !names;
+    if (row) row.hidden = !hasRenderableValue(names);
   }
   const links = [
     ["vb-wiki-link", vb.wikiUrl, vb.wikiLabel || "Wiki"],

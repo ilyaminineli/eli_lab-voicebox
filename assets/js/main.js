@@ -627,9 +627,9 @@ function renderDetail() {
 
   set("vb-name", vb.name);
   set("vb-version", vb.version);
-  set("vb-type", vb.type);
-  set("vb-language", vb.language);
-  set("vb-range", vb.range);
+  setOptional("vb-type", vb.type);
+  setOptional("vb-language", vb.language);
+  setOptional("vb-range", vb.range);
   set("vb-status", vb.statusText);
   setOptionalSection("vb-desc", vb.description);
   const creditNode = document.getElementById("vb-credits");

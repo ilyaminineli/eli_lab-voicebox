@@ -488,12 +488,15 @@ footer {
   }
   .vb-gallery-track {
     width: auto;
-    max-width: none;
+    max-width: 100%;
+    flex: 1 1 auto;
+    min-width: 0;
   }
   .vb-gallery-item {
-    flex-basis: min(240px, 72vw);
-    width: min(240px, 72vw);
-    max-width: min(240px, 72vw);
+    flex: 0 0 min(240px, 100%);
+    flex-basis: min(240px, 100%);
+    width: min(240px, 100%);
+    max-width: min(240px, 100%);
   }
   .vb-gallery-item img {
     height: auto;

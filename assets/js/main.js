@@ -599,6 +599,8 @@ function renderDetail() {
   const set = (id, value) => {
     const el = document.getElementById(id);
     if (el) el.textContent = hasRenderableValue(value) ? String(value) : "";
+    const row = el?.closest("[data-optional-row]");
+    if (row) row.hidden = !hasRenderableValue(value);
   };
 
   set("vb-name", vb.name);

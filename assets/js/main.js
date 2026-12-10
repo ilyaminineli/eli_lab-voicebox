@@ -618,7 +618,7 @@ function renderDetail() {
   set("vb-language", vb.language);
   set("vb-range", vb.range);
   set("vb-status", vb.statusText);
-  set("vb-desc", vb.description);
+  setOptionalSection("vb-desc", vb.description);
   const creditNode = document.getElementById("vb-credits");
   if (creditNode) {
     const creditLines = vb.credits
@@ -666,10 +666,12 @@ function renderDetail() {
   const featureHeading = document.getElementById("vb-features")?.previousElementSibling;
   if (featureHeading?.tagName === "H2") featureHeading.hidden = visibleFeatures.length === 0;
   const features = document.getElementById("vb-features");
-  if (features)
+  if (features) {
     features.innerHTML = visibleFeatures
       .map((f) => `<li>${escapeHTML(f)}</li>`)
       .join("");
+    features.hidden = visibleFeatures.length === 0;
+  }
 
   const section = document.getElementById("vb-subbank-section");
   const tbody = document.getElementById("vb-subbanks");
@@ -712,10 +714,16 @@ function renderDetail() {
     const el = document.getElementById(id);
     if (el) {
       el.href = href || "#";
-      el.hidden = !href;
+      el.hidden = !hasRenderableValue(href);
       el.textContent = label;
     }
   });
+  const externalLinks = document.querySelector(".vb-external-links");
+  if (externalLinks) {
+    externalLinks.hidden = ![...externalLinks.querySelectorAll("a")].some(
+      (link) => !link.hidden,
+    );
+  }
   const related = document.getElementById("vb-related-project-link");
   if (related) {
     const relatedUrl = vb.relatedLinks?.find((url) => url !== vb.website);
@@ -733,6 +741,7 @@ function renderDetail() {
   }
   const gallery = document.getElementById("vb-gallery");
   if (gallery && vb.gallery?.length) {
+    gallery.hidden = false;
     gallery.innerHTML = `
       <h3>Gallery</h3>
       <div class="vb-gallery-scroll">
@@ -765,6 +774,19 @@ function renderDetail() {
       next.addEventListener("click", () => showGalleryImage(activeGalleryIndex + 1));
     }
     showGalleryImage(0);
+  } else if (gallery) {
+    gallery.hidden = true;
+  }
+
+  const wikiPanel = document.querySelector(".vb-wiki");
+  if (wikiPanel) {
+    const hasVisibleContent = [...wikiPanel.children].some((child) => {
+      if (child.hidden) return false;
+      if (child.id === "vb-gallery") return child.childElementCount > 0;
+      if (child.classList.contains("vb-external-links")) return !child.hidden;
+      return child.textContent.trim().length > 0;
+    });
+    wikiPanel.hidden = !hasVisibleContent;
   }
 }
 document.addEventListener("DOMContentLoaded", () => {

@@ -616,7 +616,7 @@ function renderDetail() {
   setOptional("vb-aliases", vb.aliases);
   setOptional("vb-pitch-configuration", vb.pitchConfiguration);
   setOptional("vb-genre", vb.genre);
-  setOptional("vb-credits", vb.credits);
+
   // Detailed bank-specific ranges remain on the individual project pages.
 
   setOptional("vb-tempo", vb.optimumTempo);

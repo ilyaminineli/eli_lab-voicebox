@@ -37,7 +37,7 @@ body {
   min-height: 100vh;
   margin: 0;
   position: relative;
-  padding: 3rem;
+  padding: var(--frame-offset);
   background: #ebebeb
     url("https://www.transparenttextures.com/patterns/sandpaper.png");
 }
@@ -55,23 +55,25 @@ main,
     url("https://www.transparenttextures.com/patterns/sandpaper.png");
 }
 
-/* Decorative frame belongs to the page, not to the viewport. Keep it behind content so it never overlays text or artwork. */
-body::before {
-  content: "";
-  position: absolute;
-  top: var(--frame-offset);
-  left: var(--frame-offset);
-  right: var(--frame-offset);
-  bottom: var(--frame-offset);
+.site-inner {
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100vh - 2 * var(--frame-offset));
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
   border: 1px solid #1a1a1a;
-  pointer-events: none;
-  z-index: 0;
-}
-body > header,
-body > main,
-body > footer {
   position: relative;
   z-index: 1;
+}
+.site-inner > header,
+.site-inner > main,
+.site-inner > footer {
+  position: relative;
+  z-index: 1;
+}
+.site-inner > footer {
+  margin-top: auto;
 }
 
 a {
@@ -414,27 +416,19 @@ footer {
 }
 .vb-gallery-track {
   display: flex;
-  gap: 1rem;
-  overflow-x: auto;
-  scroll-behavior: smooth;
-  scroll-snap-type: x mandatory;
-  padding: 0.2rem 0.2rem 0.6rem;
+  align-items: center;
+  justify-content: center;
   flex: 1 1 auto;
   min-width: 0;
   width: auto;
-}
-.vb-gallery-track::-webkit-scrollbar {
-  height: 6px;
-}
-.vb-gallery-track::-webkit-scrollbar-thumb {
-  background: #6b6b6b;
-  border-radius: 3px;
+  overflow: hidden;
+  padding: 0.2rem;
+  touch-action: pan-y;
 }
 .vb-gallery-item {
-  flex: 0 0 240px;
-  width: 240px;
-  max-width: 240px;
-  scroll-snap-align: start;
+  width: min(240px, 100%);
+  max-width: 100%;
+  margin: 0 auto;
   text-align: center;
 }
 .vb-gallery-item img {
@@ -485,18 +479,6 @@ footer {
     width: 100%;
     margin-left: 0;
     margin-right: 0;
-  }
-  .vb-gallery-track {
-    width: auto;
-    max-width: 100%;
-    flex: 1 1 auto;
-    min-width: 0;
-  }
-  .vb-gallery-item {
-    flex: 0 0 min(240px, 100%);
-    flex-basis: min(240px, 100%);
-    width: min(240px, 100%);
-    max-width: min(240px, 100%);
   }
   .vb-gallery-item img {
     height: auto;
@@ -583,5 +565,9 @@ img {
   body::before { top: max(0.75rem, 3vw); right: max(0.75rem, 3vw); bottom: max(0.75rem, 3vw); left: max(0.75rem, 3vw); }
   .vb-gallery-btn { width: 1.9rem; height: 1.9rem; }
   .vb-gallery-scroll { gap: 0.35rem; }
+  .site-inner { min-height: calc(100vh - 2 * var(--frame-offset)); }
+  .site-inner > header { padding: 2.5rem 0 1.75rem; }
+  .site-inner > main { padding-top: 1.25rem; }
+  .site-inner > footer { padding-bottom: 1.25rem; }
   .vb-subbank-table th, .vb-subbank-table td { padding: 0.45rem 0.35rem; }
 }

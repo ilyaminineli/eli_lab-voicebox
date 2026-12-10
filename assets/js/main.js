@@ -99,7 +99,7 @@ const voicebanks = [
     wikiLabel: "Iirai Wiki / Original Reference",
     wiki: {
       overview:
-        "茜音イーライ is the updated version of the original イーライ. Its manual describes clearer phonemes, a warm low register and a more defined upper range.",
+        "茜音イーライ is the second generation of the original イーライ. Its manual describes clearer phonemes, a warm low register and a more defined upper range.",
       features: [
         "Three pitches: A3 / F3 / C3",
         "Improved phoneme clarity compared with the first iteration",
@@ -598,27 +598,7 @@ function renderDetail() {
   };
   const set = (id, value) => {
     const el = document.getElementById(id);
-    if (el) el.textContent = hasRenderableValue(value) ? String(value) : "—";
-  };
-  const setOptional = (id, value) => {
-    const el = document.getElementById(id);
-    if (!el) return;
-    const visible = hasRenderableValue(value);
-    el.textContent = visible ? String(value).trim() : "";
-    const row = el.closest("[data-optional-row]");
-    if (row) row.hidden = !visible;
-  };
-  const setOptionalSection = (id, value) => {
-    const el = document.getElementById(id);
-    if (!el) return;
-    const isUnpublishedNote =
-      vb.status !== "production" &&
-      /not yet available|not available/i.test(String(value || ""));
-    const visible = hasRenderableValue(value) && !isUnpublishedNote;
-    el.textContent = visible ? String(value).trim() : "";
-    el.hidden = !visible;
-    const heading = el.previousElementSibling;
-    if (heading?.tagName === "H2") heading.hidden = !visible;
+    if (el) el.textContent = hasRenderableValue(value) ? String(value) : "";
   };
 
   set("vb-name", vb.name);

@@ -3,7 +3,7 @@ const voicebanks = [
   {
     id: "iirai-v1",
     name: "イーライ (Iirai)",
-    version: "v1.5 · Gen1",
+    version: "Gen1",
     type: "Japanese CVVC",
     language: "Japanese",
     range: "C1–B7 · 1 subbank",
@@ -11,16 +11,16 @@ const voicebanks = [
     recordingMethod: "Japanese CVVC",
     encoding: "Not specified in the available release notes",
     subbanks: [{ suffix: "_C4", range: "C1–B7" }],
-    releaseDate: "2026-03-02",
+    releaseDate: "2025-03-02",
     releaseUrl:
       "https://github.com/ilyaminineli/Iirai/releases/tag/%E3%82%A4%E3%83%BC%E3%83%A9%E3%82%A4",
     bowlrollUrl: "https://bowlroll.net/file/349204",
     packageName: "JPN.v_1.5.zip",
     packageSize: "38,271,335 bytes (ZIP)",
-    technicalNote:
-      "The C1–B7 range is the maintained project map; the public release notes do not list its endpoints.",
+    // technicalNote:
+    //   "The C1–B7 range is the maintained project map; the public release notes do not list its endpoints.",
     status: "archived",
-    statusText: "Legacy / Archived",
+    statusText: "Released · 2025-01-12",
     description:
       "The original Japanese CVVC release, maintained as a separate download for older projects and reference.",
     link: "voicebank.html?id=iirai-v1",
@@ -75,10 +75,10 @@ const voicebanks = [
     packageName: "Akane_Iirai_JPN.zip",
     packageSize: "105,058,603 bytes (ZIP)",
     recommendedResamplers: ["TIPS", "Moresampler", "WORLDLINE-R"],
-    technicalNote:
-      "The release notes confirm the three pitch labels. The per-subbank endpoints are the maintainer-confirmed map in the project's current technical specification.",
+    // technicalNote:
+    //   "The release notes confirm the three pitch labels. The per-subbank endpoints are the maintainer-confirmed map in the project's current technical specification.",
     status: "released",
-    statusText: "Released",
+    statusText: "Released · 2026-03-13",
     description:
       "Updated version of the original イーライ, with three pitches, clearer phonemes and a more defined upper range.",
     link: "voicebank.html?id=iirai-v2",
@@ -113,7 +113,7 @@ const voicebanks = [
   {
     id: "iirai-akatsuki",
     name: "茜音イーライ・暁 (Akane Iirai · Akatsuki)",
-    version: "v3.0 · Gen3",
+    version: "Gen3",
     type: "Japanese CVVC",
     language: "Japanese",
     range: "4 pitch layers",
@@ -127,7 +127,7 @@ const voicebanks = [
       { suffix: "_C3", range: "C1–C#3" },
     ],
     sampleFormat: "44.1 kHz / 16-bit",
-    approximateSampleSize: "~500 MB (generation-manifest figure)",
+    approximateSampleSize: "~300 MB",
     releaseDate: "2026-10-05",
     releaseUrl:
       "https://github.com/ilyaminineli/Iirai/releases/tag/%E8%8C%9C%E9%9F%B3%E3%82%A4%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%BB%E6%9A%81",
@@ -136,8 +136,8 @@ const voicebanks = [
     packageSize: "139,705,502 bytes (ZIP)",
     recommendedResamplers: ["Moresampler", "TIPS", "WORLDLINE-R"],
     recommendedBassSetup: "g-30 MG40 Mb20",
-    technicalNote:
-      "The four ranges and sample specifications are recorded in the generation manifest committed with the v3.0 release. The ~500 MB figure is distinct from the compressed ZIP size.",
+    // technicalNote:
+    //   "The four ranges and sample specifications are recorded in the generation manifest committed with the v3.0 release.",
     status: "released",
     statusText: "Released · 2026-10-05",
     description:
@@ -157,8 +157,8 @@ const voicebanks = [
         "Recording for the new voicebank",
         "Technical specifications not yet available",
       ],
-      usage: "Release information and usage notes are not yet available.",
-      recordingNotes: "Recording details are not yet available.",
+      // usage: "Release information and usage notes are not yet available.",
+      // recordingNotes: "Recording details are not yet available.",
       license:
         "Free for non-commercial voicebank use; contact the creator for commercial use. Character merchandise and logos require permission from creator and illustrator.",
     },
@@ -196,8 +196,8 @@ const voicebanks = [
       "WORLDLINE-R",
       "wavtool4vcv",
     ],
-    technicalNote:
-      "The creator-confirmed specification records the third suffix as F3 (without an underscore); the public release summary labels it _F3. The original archive metadata is not tracked in the repository, so this spelling difference remains unresolved. The old aggregate range G#3–D3 is not a valid substitute for the three subbank ranges.",
+    // technicalNote:
+    //   "The creator-confirmed specification records the third suffix as F3 (without an underscore); the public release summary labels it _F3. The original archive metadata is not tracked in the repository, so this spelling difference remains unresolved. The old aggregate range G#3–D3 is not a valid substitute for the three subbank ranges.",
     status: "released",
     statusText: "Released · 2026-06-12",
     description:
@@ -228,7 +228,7 @@ const voicebanks = [
   {
     id: "eugene-re",
     name: "友人RE (Eugene RE)",
-    version: "v2.0 · Gen2",
+    version: "Gen2",
     type: "Japanese CVVC",
     language: "Japanese",
     range: "3 subbanks",
@@ -241,15 +241,15 @@ const voicebanks = [
       { suffix: "_B2", range: "C1–D3" },
     ],
     sampleFormat: "44.1 kHz / 16-bit",
-    approximateSampleSize: "~500 MB",
+    approximateSampleSize: "~100 MB",
     releaseDate: "2026-10-05",
     releaseUrl:
       "https://github.com/ilyaminineli/eugene-utau/releases/tag/%E5%8F%8B%E4%BA%BARE",
     bowlrollUrl: "https://bowlroll.net/file/361801",
     recommendedResamplers: ["Moresampler", "TIPS", "WORLDLINE-R"],
     recommendedSetup: "OpenUtau 0.10+ · Windows/Linux · 4 GB+ RAM",
-    technicalNote:
-      "Subbank suffixes and ranges are confirmed against the v2.0 package's character.yaml and readme.txt. Audio folder names omit the leading underscore; the table uses the configured metadata suffixes.",
+    // technicalNote:
+    //   "Subbank suffixes and ranges are confirmed against the v2.0 package's character.yaml and readme.txt. Audio folder names omit the leading underscore; the table uses the configured metadata suffixes.",
     status: "released",
     statusText: "Released · 2026-10-05",
     description:
@@ -284,7 +284,7 @@ const voicebanks = [
   {
     id: "takismana",
     name: "タキスマナ (Takismana)",
-    version: "v1.0 · Monopitch",
+    version: "v1.0",
     type: "Japanese CVVC",
     language: "Japanese",
     range: "F3–D4 · Monopitch",
@@ -308,8 +308,8 @@ const voicebanks = [
       "SHA-256 4c16277f9d0e40085c5875314010db9f8d1fc6b01e0f913334368c0363806994",
     credits:
       "Creators: Julia Baranyuk and Ilya Minin (Eli) · Illustrator: Ilya Minin (Eli) · Voice provider: Julia Baranyuk · OTO / technical: eikton",
-    technicalNote:
-      "The Wiki lists F3–D4 as the bank's Range and C#3–A4 as its Optimum range; these are distinct fields. The bank is categorized as Monopitch. GitHub Release metadata confirms the CVVC.zip asset size and SHA-256. Sample rate, bit depth, phonemizer and recommended resampler are not stated in the Wiki. The internal readme referenced by the repository README was not independently inspected in this pass.",
+    // technicalNote:
+    //   "The Wiki lists F3–D4 as the bank's Range and C#3–A4 as its Optimum range; these are distinct fields. The bank is categorized as Monopitch. GitHub Release metadata confirms the CVVC.zip asset size and SHA-256. Sample rate, bit depth, phonemizer and recommended resampler are not stated in the Wiki. The internal readme referenced by the repository README was not independently inspected in this pass.",
     status: "released",
     statusText: "Released · 2026-04-12",
     description:
@@ -364,7 +364,7 @@ const voicebanks = [
     phonemizer: "Japanese Presamp (OpenUtau)",
     textEncoding: "Shift-JIS",
     approximateSampleSize:
-      "~500 MB installed-size estimate; not independently measured",
+      "~100 MB",
     packageName: "SPIDER.zip",
     packageSize: "57,145,747 bytes (about 54.5 MiB compressed)",
     releaseDate: "2026-10-05",
@@ -373,8 +373,8 @@ const voicebanks = [
     checksum:
       "SHA-256 3d84cd9e13e0dd9fbbe2a530848993eb820ec87a2f62250d0c6efe2f7a057f10",
     recommendedResamplers: ["Moresampler", "TIPS", "WORLDLINE-R"],
-    technicalNote:
-      "The three subbank ranges come from character.yaml. The manual separately prints a whole-bank recording range of F2–D3, optimum range of C#2–A3, tempo of 80–150 BPM and a separate Range field of n/a. Sample rate and bit depth are not verified because WAV headers were not supplied.",
+    // technicalNote:
+    //   "The three subbank ranges come from character.yaml. The manual separately prints a whole-bank recording range of F2–D3, optimum range of C#2–A3, tempo of 80–150 BPM and a separate Range field of n/a. Sample rate and bit depth are not verified because WAV headers were not supplied.",
     status: "released",
     statusText: "Released · 2026-10-05",
     description:
@@ -385,14 +385,14 @@ const voicebanks = [
     wikiUrl: null,
     wikiLabel: "SPIDER project documentation",
     wiki: {
-      overview:
-        "SPIDER is an experimental voicebank in development. Technical details are not yet available.",
-      features: [
-        "Experimental voicebank in development",
-        "Technical specifications are not yet available",
-      ],
-      usage: "Usage information is not yet available.",
-      recordingNotes: "Recording details are not yet available.",
+      // overview:
+      //   "SPIDER is an experimental voicebank in development. Technical details are not yet available.",
+      // features: [
+      //   "Experimental voicebank in development",
+      //   "Technical specifications are not yet available",
+      // ],
+      // usage: "Usage information is not yet available.",
+      // recordingNotes: "Recording details are not yet available.",
       license:
         "Free for non-commercial voicebank use; contact the creator for commercial use. Character merchandise and logos require permission from creator and illustrator.",
     },
@@ -662,7 +662,7 @@ function renderDetail() {
   const links = [
     ["vb-wiki-link", vb.wikiUrl, vb.wikiLabel || "Wiki"],
     ["vb-release-link", vb.releaseUrl, "GitHub release"],
-    ["vb-project-link", vb.website, "Project site"],
+    // ["vb-project-link", vb.website, "Project site"],
     ["vb-repository-link", vb.repositoryUrl, "Source repository"],
     ["vb-bowlroll-link", vb.bowlrollUrl, "BowlRoll"],
     ["vb-archive-link", vb.archiveUrl, "JIHANKI archive"],

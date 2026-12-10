@@ -259,7 +259,7 @@ main {
 footer {
   text-align: center;
   padding: 3rem 2rem;
-  border-top: var(--border-subtle);
+  /* border-top: var(--border-subtle); */
   margin-top: 3rem;
   font-size: 0.85rem;
   color: #6b6b6b;

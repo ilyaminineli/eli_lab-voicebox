@@ -678,6 +678,7 @@ function renderDetail() {
         !/not yet available|not available/i.test(item)),
   );
   const featureHeading =
+    document.getElementById("vb-features-heading") ||
     document.getElementById("vb-features")?.previousElementSibling;
   if (featureHeading?.tagName === "H2")
     featureHeading.hidden = visibleFeatures.length === 0;

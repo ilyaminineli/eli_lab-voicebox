@@ -568,32 +568,85 @@ img {
   top: 1rem;
 }
 
-
 /* Small screens: keep the page frame and nested content inside the paper. */
-.about-copy { max-width: 650px; margin: 0 auto; line-height: 1.9; }
-.about-copy p + p { margin-top: 1.2rem; }
-.about-contact-heading { font-family: var(--font-heading); font-size: 1.1rem; margin: 2rem 0 1rem; }
-.vb-detail, .vb-detail > *, .vb-wiki, .vb-info, .vb-cover,
-.vb-gallery-scroll, .vb-gallery-track { min-width: 0; max-width: 100%; }
-.vb-gallery-scroll { gap: 0.45rem; }
-.vb-gallery-item { flex-basis: min(240px, 100%); width: min(240px, 100%); max-width: min(240px, 100%); }
-.vb-subbank-table { table-layout: fixed; overflow-wrap: anywhere; }
-.vb-external-links a, .vb-info dd { overflow-wrap: anywhere; }
-.credit-lines { white-space: pre-line; }
+.about-copy {
+  max-width: 650px;
+  margin: 0 auto;
+  line-height: 1.9;
+}
+.about-copy p + p {
+  margin-top: 1.2rem;
+}
+.about-contact-heading {
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  margin: 2rem 0 1rem;
+}
+.vb-detail,
+.vb-detail > *,
+.vb-wiki,
+.vb-info,
+.vb-cover,
+.vb-gallery-scroll,
+.vb-gallery-track {
+  min-width: 0;
+  max-width: 100%;
+}
+.vb-gallery-scroll {
+  gap: 0.45rem;
+}
+.vb-gallery-item {
+  flex-basis: min(240px, 100%);
+  width: min(240px, 100%);
+  max-width: min(240px, 100%);
+}
+.vb-subbank-table {
+  table-layout: fixed;
+  overflow-wrap: anywhere;
+}
+.vb-external-links a,
+.vb-info dd {
+  overflow-wrap: anywhere;
+}
+.credit-lines {
+  white-space: pre-line;
+}
 @media (max-width: 480px) {
-  body { padding: max(0.75rem, 3vw); }
-  .vb-gallery-btn { width: 1.9rem; height: 1.9rem; }
-  .vb-gallery-scroll { gap: 0.35rem; }
-  .site-inner { min-height: calc(100vh - 2 * var(--frame-offset)); }
-  .site-inner > header { padding: 2.5rem 0 1.75rem; }
-  .site-inner > main { padding-top: 1.25rem; }
-  .site-inner > footer { padding-bottom: 1.25rem; }
-  .vb-subbank-table th, .vb-subbank-table td { padding: 0.45rem 0.35rem; }
+  body {
+    padding: max(0.75rem, 3vw);
+  }
+  .vb-gallery-btn {
+    width: 1.9rem;
+    height: 1.9rem;
+  }
+  .vb-gallery-scroll {
+    gap: 0.35rem;
+  }
+  .site-inner {
+    min-height: calc(100vh - 2 * var(--frame-offset));
+  }
+  .site-inner > header {
+    padding: 2.5rem 0 1.75rem;
+  }
+  .site-inner > main {
+    padding-top: 1.25rem;
+  }
+  .site-inner > footer {
+    padding-bottom: 1.25rem;
+  }
+  .vb-subbank-table th,
+  .vb-subbank-table td {
+    padding: 0.45rem 0.35rem;
+  }
   .vb-specs > div {
     grid-template-columns: minmax(5.75rem, 0.95fr) minmax(0, 1.25fr);
     column-gap: 0.7rem;
     padding: 0.42rem 0;
   }
-  .vb-info { margin-top: 0.35rem; }
-  .vb-desc { margin: 1rem 0; }
+  .vb-info {
+    margin-top: 0.35rem;
+  }
+  .vb-desc {
+    margin: 1rem 0;
+  }
 }

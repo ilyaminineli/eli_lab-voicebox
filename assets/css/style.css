@@ -347,17 +347,35 @@ footer {
   padding: 0.2rem 0.6rem;
   margin: 0 0 1.5rem;
 }
-.vb-specs dl {
+.vb-specs {
+  display: block;
+  width: 100%;
+  margin: 1.1rem 0 1.5rem;
+}
+.vb-specs > div {
   display: grid;
-  grid-template-columns: auto 1fr;
-  gap: 0.5rem 1.5rem;
-  margin: 1.5rem 0;
+  grid-template-columns: minmax(6.25rem, 0.9fr) minmax(0, 1.4fr);
+  align-items: start;
+  column-gap: 1rem;
+  padding: 0.38rem 0;
+}
+.vb-specs dt,
+.vb-specs dd {
+  min-width: 0;
+  line-height: 1.6;
 }
 .vb-specs dt {
   color: #6b6b6b;
 }
 .vb-specs dd {
   margin: 0;
+  overflow-wrap: anywhere;
+}
+.vb-specs > [hidden] {
+  display: none !important;
+}
+.vb-wiki [hidden] {
+  display: none !important;
 }
 .vb-desc {
   margin: 1.5rem 0;
@@ -569,4 +587,11 @@ img {
   .site-inner > main { padding-top: 1.25rem; }
   .site-inner > footer { padding-bottom: 1.25rem; }
   .vb-subbank-table th, .vb-subbank-table td { padding: 0.45rem 0.35rem; }
+  .vb-specs > div {
+    grid-template-columns: minmax(5.75rem, 0.95fr) minmax(0, 1.25fr);
+    column-gap: 0.7rem;
+    padding: 0.42rem 0;
+  }
+  .vb-info { margin-top: 0.35rem; }
+  .vb-desc { margin: 1rem 0; }
 }

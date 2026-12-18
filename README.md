@@ -1,6 +1,6 @@
 # eli_lab voicebox
 
-The ELI LAB catalogue for UTAU and OpenUtau voicebanks, with release-specific technical information and links to the source projects.
+The eli_lab catalogue for UTAU and OpenUtau voicebanks, with release-specific technical information and links to the source projects.
 
 Each generation is listed separately. Pitch ranges belong to individual subbanks; a combined minimum-to-maximum figure should not be used as a substitute for the subbank map.
 
